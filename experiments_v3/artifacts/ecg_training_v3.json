@@ -1,0 +1,676 @@
+{
+  "detector": "xqrs_quality",
+  "mode": "RESEARCH_EXPERIMENT_NOT_RELEASED",
+  "train_records": [
+    [
+      "mitdb",
+      "100"
+    ],
+    [
+      "mitdb",
+      "101"
+    ],
+    [
+      "mitdb",
+      "102"
+    ],
+    [
+      "mitdb",
+      "105"
+    ],
+    [
+      "mitdb",
+      "107"
+    ],
+    [
+      "mitdb",
+      "108"
+    ],
+    [
+      "mitdb",
+      "109"
+    ],
+    [
+      "mitdb",
+      "111"
+    ],
+    [
+      "mitdb",
+      "112"
+    ],
+    [
+      "mitdb",
+      "113"
+    ],
+    [
+      "mitdb",
+      "114"
+    ],
+    [
+      "mitdb",
+      "115"
+    ],
+    [
+      "mitdb",
+      "116"
+    ],
+    [
+      "mitdb",
+      "117"
+    ],
+    [
+      "mitdb",
+      "121"
+    ],
+    [
+      "mitdb",
+      "122"
+    ],
+    [
+      "mitdb",
+      "123"
+    ],
+    [
+      "mitdb",
+      "124"
+    ],
+    [
+      "mitdb",
+      "200"
+    ],
+    [
+      "mitdb",
+      "201"
+    ],
+    [
+      "mitdb",
+      "202"
+    ],
+    [
+      "mitdb",
+      "205"
+    ],
+    [
+      "mitdb",
+      "207"
+    ],
+    [
+      "mitdb",
+      "210"
+    ],
+    [
+      "mitdb",
+      "212"
+    ],
+    [
+      "mitdb",
+      "213"
+    ],
+    [
+      "mitdb",
+      "214"
+    ],
+    [
+      "mitdb",
+      "215"
+    ],
+    [
+      "mitdb",
+      "219"
+    ],
+    [
+      "mitdb",
+      "221"
+    ],
+    [
+      "mitdb",
+      "228"
+    ],
+    [
+      "mitdb",
+      "231"
+    ],
+    [
+      "mitdb",
+      "233"
+    ],
+    [
+      "svdb_external",
+      "801"
+    ],
+    [
+      "svdb_external",
+      "802"
+    ],
+    [
+      "svdb_external",
+      "803"
+    ],
+    [
+      "svdb_external",
+      "804"
+    ],
+    [
+      "svdb_external",
+      "805"
+    ],
+    [
+      "svdb_external",
+      "807"
+    ],
+    [
+      "svdb_external",
+      "808"
+    ],
+    [
+      "svdb_external",
+      "809"
+    ],
+    [
+      "svdb_external",
+      "810"
+    ],
+    [
+      "svdb_external",
+      "811"
+    ],
+    [
+      "svdb_external",
+      "820"
+    ],
+    [
+      "svdb_external",
+      "821"
+    ],
+    [
+      "svdb_external",
+      "822"
+    ],
+    [
+      "svdb_external",
+      "823"
+    ],
+    [
+      "svdb_external",
+      "824"
+    ],
+    [
+      "svdb_external",
+      "826"
+    ],
+    [
+      "svdb_external",
+      "827"
+    ],
+    [
+      "svdb_external",
+      "828"
+    ],
+    [
+      "svdb_external",
+      "829"
+    ],
+    [
+      "svdb_external",
+      "840"
+    ],
+    [
+      "svdb_external",
+      "842"
+    ],
+    [
+      "svdb_external",
+      "843"
+    ],
+    [
+      "svdb_external",
+      "844"
+    ],
+    [
+      "svdb_external",
+      "845"
+    ],
+    [
+      "svdb_external",
+      "846"
+    ],
+    [
+      "svdb_external",
+      "848"
+    ],
+    [
+      "svdb_external",
+      "849"
+    ],
+    [
+      "svdb_external",
+      "850"
+    ],
+    [
+      "svdb_external",
+      "851"
+    ],
+    [
+      "svdb_external",
+      "852"
+    ],
+    [
+      "svdb_external",
+      "854"
+    ],
+    [
+      "svdb_external",
+      "855"
+    ],
+    [
+      "svdb_external",
+      "856"
+    ],
+    [
+      "svdb_external",
+      "857"
+    ],
+    [
+      "svdb_external",
+      "858"
+    ],
+    [
+      "svdb_external",
+      "860"
+    ],
+    [
+      "svdb_external",
+      "861"
+    ],
+    [
+      "svdb_external",
+      "862"
+    ],
+    [
+      "svdb_external",
+      "863"
+    ],
+    [
+      "svdb_external",
+      "864"
+    ],
+    [
+      "svdb_external",
+      "866"
+    ],
+    [
+      "svdb_external",
+      "867"
+    ],
+    [
+      "svdb_external",
+      "868"
+    ],
+    [
+      "svdb_external",
+      "869"
+    ],
+    [
+      "svdb_external",
+      "870"
+    ],
+    [
+      "svdb_external",
+      "872"
+    ],
+    [
+      "svdb_external",
+      "873"
+    ],
+    [
+      "svdb_external",
+      "874"
+    ],
+    [
+      "svdb_external",
+      "875"
+    ],
+    [
+      "svdb_external",
+      "876"
+    ],
+    [
+      "svdb_external",
+      "878"
+    ],
+    [
+      "svdb_external",
+      "879"
+    ],
+    [
+      "svdb_external",
+      "880"
+    ],
+    [
+      "svdb_external",
+      "881"
+    ],
+    [
+      "svdb_external",
+      "882"
+    ],
+    [
+      "svdb_external",
+      "884"
+    ],
+    [
+      "svdb_external",
+      "885"
+    ],
+    [
+      "svdb_external",
+      "886"
+    ],
+    [
+      "svdb_external",
+      "887"
+    ],
+    [
+      "svdb_external",
+      "888"
+    ],
+    [
+      "svdb_external",
+      "890"
+    ],
+    [
+      "svdb_external",
+      "891"
+    ],
+    [
+      "svdb_external",
+      "892"
+    ],
+    [
+      "svdb_external",
+      "893"
+    ],
+    [
+      "svdb_external",
+      "894"
+    ]
+  ],
+  "validation_records": [
+    [
+      "mitdb",
+      "104"
+    ],
+    [
+      "mitdb",
+      "106"
+    ],
+    [
+      "mitdb",
+      "118"
+    ],
+    [
+      "mitdb",
+      "203"
+    ],
+    [
+      "mitdb",
+      "208"
+    ],
+    [
+      "mitdb",
+      "209"
+    ],
+    [
+      "mitdb",
+      "232"
+    ],
+    [
+      "mitdb",
+      "234"
+    ],
+    [
+      "svdb_external",
+      "800"
+    ],
+    [
+      "svdb_external",
+      "806"
+    ],
+    [
+      "svdb_external",
+      "812"
+    ],
+    [
+      "svdb_external",
+      "825"
+    ],
+    [
+      "svdb_external",
+      "841"
+    ],
+    [
+      "svdb_external",
+      "847"
+    ],
+    [
+      "svdb_external",
+      "853"
+    ],
+    [
+      "svdb_external",
+      "859"
+    ],
+    [
+      "svdb_external",
+      "865"
+    ],
+    [
+      "svdb_external",
+      "871"
+    ],
+    [
+      "svdb_external",
+      "877"
+    ],
+    [
+      "svdb_external",
+      "883"
+    ],
+    [
+      "svdb_external",
+      "889"
+    ]
+  ],
+  "historical_test_records": [
+    [
+      "mitdb",
+      "103"
+    ],
+    [
+      "mitdb",
+      "119"
+    ],
+    [
+      "mitdb",
+      "217"
+    ],
+    [
+      "mitdb",
+      "220"
+    ],
+    [
+      "mitdb",
+      "222"
+    ],
+    [
+      "mitdb",
+      "223"
+    ],
+    [
+      "mitdb",
+      "230"
+    ]
+  ],
+  "blind_external_database": "INCART",
+  "training_rows": 131178,
+  "class_counts": {
+    "N_family": 105699,
+    "supraventricular": 9833,
+    "ventricular": 11286,
+    "fusion": 431,
+    "paced": 3929
+  },
+  "corrections": [
+    "! flutter waves removed",
+    "Q/? not training targets",
+    "paced separate from ectopy"
+  ],
+  "model_results": {
+    "subtype_matched_abnormal_confusion_validation": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4226,
+        395,
+        2,
+        0
+      ],
+      [
+        0,
+        167,
+        2661,
+        4,
+        0
+      ],
+      [
+        0,
+        28,
+        294,
+        51,
+        0
+      ],
+      [
+        0,
+        1026,
+        402,
+        4,
+        591
+      ]
+    ],
+    "confirmation": {
+      "threshold": 0.1,
+      "validation": {
+        "mitdb": {
+          "strict_end_to_end_accuracy": 0.7445361340335084,
+          "legacy_alert_accuracy": 0.7460230115057529,
+          "abnormal_sensitivity": 0.5111217032094058,
+          "abnormal_precision": 0.616637914510255,
+          "normal_recall": 0.8560739436619719,
+          "macro_f1_strict": 0.6965554407385695,
+          "legacy_macro_f1": 0.6903046452894934,
+          "qrs_sensitivity": 0.9784201545719161,
+          "qrs_precision": 0.9964732941477128,
+          "counts": {
+            "TN": 11670,
+            "TP": 3217,
+            "FP": 1936,
+            "FN": 2673,
+            "missed_normal": 26,
+            "missed_abnormal": 404,
+            "extra_normal": 5,
+            "extra_abnormal": 64,
+            "matched": 19496,
+            "references": 19926,
+            "detections": 19565
+          }
+        },
+        "svdb_external": {
+          "strict_end_to_end_accuracy": 0.9270482603815937,
+          "legacy_alert_accuracy": 0.9282189169871686,
+          "abnormal_sensitivity": 0.9133266533066132,
+          "abnormal_precision": 0.6740617489369569,
+          "normal_recall": 0.9311459894313432,
+          "macro_f1_strict": 0.8667083203257784,
+          "legacy_macro_f1": 0.8664680624120327,
+          "qrs_sensitivity": 0.9984667802385009,
+          "qrs_precision": 0.998194699911438,
+          "counts": {
+            "TN": 23612,
+            "TP": 3646,
+            "FP": 1732,
+            "FN": 315,
+            "missed_normal": 14,
+            "missed_abnormal": 31,
+            "extra_normal": 22,
+            "extra_abnormal": 31,
+            "matched": 29305,
+            "references": 29350,
+            "detections": 29358
+          }
+        }
+      },
+      "balanced_macro_f1": 0.7816318805321739
+    },
+    "rapid": {
+      "threshold": 0.1,
+      "validation": {
+        "mitdb": {
+          "strict_end_to_end_accuracy": 0.7550887721930483,
+          "legacy_alert_accuracy": 0.7567675756817613,
+          "abnormal_sensitivity": 0.5317762948840166,
+          "abnormal_precision": 0.63619083824368,
+          "normal_recall": 0.8620158450704225,
+          "macro_f1_strict": 0.7102981910064075,
+          "legacy_macro_f1": 0.7041223480903251,
+          "qrs_sensitivity": 0.9784201545719161,
+          "qrs_precision": 0.9964732941477128,
+          "counts": {
+            "TN": 11751,
+            "TP": 3347,
+            "FP": 1855,
+            "FN": 2543,
+            "missed_normal": 26,
+            "missed_abnormal": 404,
+            "extra_normal": 10,
+            "extra_abnormal": 59,
+            "matched": 19496,
+            "references": 19926,
+            "detections": 19565
+          }
+        },
+        "svdb_external": {
+          "strict_end_to_end_accuracy": 0.9144645104241064,
+          "legacy_alert_accuracy": 0.9153453555631167,
+          "abnormal_sensitivity": 0.8228957915831663,
+          "abnormal_precision": 0.6484405842874063,
+          "normal_recall": 0.9307910718510923,
+          "macro_f1_strict": 0.8380505534768996,
+          "legacy_macro_f1": 0.8376437332482713,
+          "qrs_sensitivity": 0.9984667802385009,
+          "qrs_precision": 0.998194699911438,
+          "counts": {
+            "TN": 23603,
+            "TP": 3285,
+            "FP": 1741,
+            "FN": 676,
+            "missed_normal": 14,
+            "missed_abnormal": 31,
+            "extra_normal": 13,
+            "extra_abnormal": 40,
+            "matched": 29305,
+            "references": 29350,
+            "detections": 29358
+          }
+        }
+      },
+      "balanced_macro_f1": 0.7741743722416535
+    }
+  },
+  "seconds": 443.76018709999335
+}

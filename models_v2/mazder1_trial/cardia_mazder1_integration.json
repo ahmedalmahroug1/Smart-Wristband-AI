@@ -1,0 +1,837 @@
+{
+  "experiment": "Cardia Pan-Tompkins detector + Mazder1 binary fusion classifier",
+  "test_records": [
+    "217",
+    "222",
+    "119",
+    "220",
+    "223",
+    "230",
+    "103"
+  ],
+  "test_record_count": 7,
+  "test_beats_with_full_2000_sample_window": 15623,
+  "test_label_support": {
+    "normal": 12356,
+    "abnormal": 3267
+  },
+  "manual_window_reproduction": {
+    "manual_windows_vs_upstream_loader_max_absolute_difference_by_record": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "manual_window_count": 15623,
+    "label_mismatches_vs_upstream_loader": 0,
+    "prediction_mismatches_vs_upstream_loader": 0,
+    "manual_window_accuracy": 0.9665237150355246,
+    "note": "Checks that automatic-window inference uses the same filtering, labels and training-only global normalization as the published checkpoint evaluation."
+  },
+  "sampling_rate_hz": 360,
+  "model_window": {
+    "samples": 2000,
+    "before_r_peak": 1000,
+    "after_r_peak": 1000
+  },
+  "mazder1_annotation_centered_baseline": {
+    "accuracy": 0.9665237150355246,
+    "macro_f1": 0.9495271953267939,
+    "abnormal_sensitivity": 0.9234771962044689,
+    "abnormal_precision": 0.9170212765957447,
+    "support": {
+      "normal": 12356,
+      "abnormal": 3267
+    }
+  },
+  "qrs_detection": {
+    "Cardia lead 1": {
+      "detections": 15858,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 15825,
+        "matched_beats": 15344,
+        "sensitivity": 0.9821417141394099,
+        "positive_predictivity": 0.969605055292259,
+        "false_positives": 481,
+        "missed_beats": 279
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 15825,
+        "matched_beats": 15604,
+        "sensitivity": 0.9987838443320745,
+        "positive_predictivity": 0.9860347551342812,
+        "false_positives": 221,
+        "missed_beats": 19
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2201,
+          "matched_beats": 2197,
+          "sensitivity": 0.9977293369663942,
+          "positive_predictivity": 0.9981826442526125,
+          "false_positives": 4,
+          "missed_beats": 5
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2671,
+          "matched_beats": 2202,
+          "sensitivity": 0.8896969696969697,
+          "positive_predictivity": 0.8244103332085362,
+          "false_positives": 469,
+          "missed_beats": 273
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 1988,
+          "matched_beats": 1981,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9964788732394366,
+          "false_positives": 7,
+          "missed_beats": 0
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2041,
+          "matched_beats": 2041,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2598,
+          "matched_beats": 2597,
+          "sensitivity": 0.9996150885296382,
+          "positive_predictivity": 0.9996150885296382,
+          "false_positives": 1,
+          "missed_beats": 1
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2248,
+          "matched_beats": 2248,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2078,
+          "matched_beats": 2078,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        }
+      }
+    },
+    "Cardia lead 2": {
+      "detections": 16056,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16025,
+        "matched_beats": 15515,
+        "sensitivity": 0.9930871151507393,
+        "positive_predictivity": 0.9681747269890796,
+        "false_positives": 510,
+        "missed_beats": 108
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16025,
+        "matched_beats": 15543,
+        "sensitivity": 0.9948793445561032,
+        "positive_predictivity": 0.9699219968798752,
+        "false_positives": 482,
+        "missed_beats": 80
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2390,
+          "matched_beats": 2197,
+          "sensitivity": 0.9977293369663942,
+          "positive_predictivity": 0.9192468619246862,
+          "false_positives": 193,
+          "missed_beats": 5
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2489,
+          "matched_beats": 2470,
+          "sensitivity": 0.997979797979798,
+          "positive_predictivity": 0.9923664122137404,
+          "false_positives": 19,
+          "missed_beats": 5
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 1997,
+          "matched_beats": 1981,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9919879819729595,
+          "false_positives": 16,
+          "missed_beats": 0
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2041,
+          "matched_beats": 2041,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2585,
+          "matched_beats": 2577,
+          "sensitivity": 0.9919168591224018,
+          "positive_predictivity": 0.9969052224371373,
+          "false_positives": 8,
+          "missed_beats": 21
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2249,
+          "matched_beats": 2248,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9995553579368608,
+          "false_positives": 1,
+          "missed_beats": 0
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2274,
+          "matched_beats": 2001,
+          "sensitivity": 0.9629451395572666,
+          "positive_predictivity": 0.8799472295514512,
+          "false_positives": 273,
+          "missed_beats": 77
+        }
+      }
+    },
+    "Cardia lead 2 + primary-lead local refinement": {
+      "detections": 16056,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16025,
+        "matched_beats": 15527,
+        "sensitivity": 0.9938552134673239,
+        "positive_predictivity": 0.9689235569422777,
+        "false_positives": 498,
+        "missed_beats": 96
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16025,
+        "matched_beats": 15544,
+        "sensitivity": 0.9949433527491519,
+        "positive_predictivity": 0.969984399375975,
+        "false_positives": 481,
+        "missed_beats": 79
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2390,
+          "matched_beats": 2197,
+          "sensitivity": 0.9977293369663942,
+          "positive_predictivity": 0.9192468619246862,
+          "false_positives": 193,
+          "missed_beats": 5
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2489,
+          "matched_beats": 2470,
+          "sensitivity": 0.997979797979798,
+          "positive_predictivity": 0.9923664122137404,
+          "false_positives": 19,
+          "missed_beats": 5
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 1997,
+          "matched_beats": 1981,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9919879819729595,
+          "false_positives": 16,
+          "missed_beats": 0
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2041,
+          "matched_beats": 2041,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2585,
+          "matched_beats": 2579,
+          "sensitivity": 0.9926866820631255,
+          "positive_predictivity": 0.997678916827853,
+          "false_positives": 6,
+          "missed_beats": 19
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2249,
+          "matched_beats": 2248,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9995553579368608,
+          "false_positives": 1,
+          "missed_beats": 0
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2274,
+          "matched_beats": 2011,
+          "sensitivity": 0.9677574590952839,
+          "positive_predictivity": 0.8843447669305189,
+          "false_positives": 263,
+          "missed_beats": 67
+        }
+      }
+    },
+    "Cardia dual-lead merged": {
+      "detections": 16678,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16644,
+        "matched_beats": 15622,
+        "sensitivity": 0.9999359918069513,
+        "positive_predictivity": 0.9385964912280702,
+        "false_positives": 1022,
+        "missed_beats": 1
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16644,
+        "matched_beats": 15623,
+        "sensitivity": 1.0,
+        "positive_predictivity": 0.9386565729391974,
+        "false_positives": 1021,
+        "missed_beats": 0
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2402,
+          "matched_beats": 2202,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9167360532889259,
+          "false_positives": 200,
+          "missed_beats": 0
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2979,
+          "matched_beats": 2474,
+          "sensitivity": 0.9995959595959596,
+          "positive_predictivity": 0.8304800268546492,
+          "false_positives": 505,
+          "missed_beats": 1
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 1999,
+          "matched_beats": 1981,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9909954977488744,
+          "false_positives": 18,
+          "missed_beats": 0
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2041,
+          "matched_beats": 2041,
+          "sensitivity": 1.0,
+          "positive_predictivity": 1.0,
+          "false_positives": 0,
+          "missed_beats": 0
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2610,
+          "matched_beats": 2598,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9954022988505747,
+          "false_positives": 12,
+          "missed_beats": 0
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2249,
+          "matched_beats": 2248,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9995553579368608,
+          "false_positives": 1,
+          "missed_beats": 0
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2364,
+          "matched_beats": 2078,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.8790186125211505,
+          "false_positives": 286,
+          "missed_beats": 0
+        }
+      }
+    },
+    "Existing dual-lead XQRS (8 s blocks)": {
+      "detections": 15808,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 15784,
+        "matched_beats": 15340,
+        "sensitivity": 0.981885681367215,
+        "positive_predictivity": 0.9718702483527623,
+        "false_positives": 444,
+        "missed_beats": 283
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 15784,
+        "matched_beats": 15346,
+        "sensitivity": 0.9822697305255073,
+        "positive_predictivity": 0.972250380131779,
+        "false_positives": 438,
+        "missed_beats": 277
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2186,
+          "matched_beats": 2158,
+          "sensitivity": 0.9800181653042689,
+          "positive_predictivity": 0.9871912168344007,
+          "false_positives": 28,
+          "missed_beats": 44
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2444,
+          "matched_beats": 2441,
+          "sensitivity": 0.9862626262626263,
+          "positive_predictivity": 0.9987725040916531,
+          "false_positives": 3,
+          "missed_beats": 34
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 2177,
+          "matched_beats": 1949,
+          "sensitivity": 0.9838465421504291,
+          "positive_predictivity": 0.8952687184198438,
+          "false_positives": 228,
+          "missed_beats": 32
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2012,
+          "matched_beats": 2010,
+          "sensitivity": 0.984811366976972,
+          "positive_predictivity": 0.9990059642147118,
+          "false_positives": 2,
+          "missed_beats": 31
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2540,
+          "matched_beats": 2528,
+          "sensitivity": 0.9730561970746728,
+          "positive_predictivity": 0.9952755905511811,
+          "false_positives": 12,
+          "missed_beats": 70
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2202,
+          "matched_beats": 2201,
+          "sensitivity": 0.9790925266903915,
+          "positive_predictivity": 0.9995458673932789,
+          "false_positives": 1,
+          "missed_beats": 47
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2223,
+          "matched_beats": 2053,
+          "sensitivity": 0.9879692011549567,
+          "positive_predictivity": 0.9235267656320288,
+          "false_positives": 170,
+          "missed_beats": 25
+        }
+      }
+    },
+    "Cardia + XQRS union": {
+      "detections": 16798,
+      "100ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16747,
+        "matched_beats": 15623,
+        "sensitivity": 1.0,
+        "positive_predictivity": 0.9328835015226608,
+        "false_positives": 1124,
+        "missed_beats": 0
+      },
+      "150ms": {
+        "reference_beats": 15623,
+        "detected_beats": 16747,
+        "matched_beats": 15623,
+        "sensitivity": 1.0,
+        "positive_predictivity": 0.9328835015226608,
+        "false_positives": 1124,
+        "missed_beats": 0
+      },
+      "per_record_100ms": {
+        "217": {
+          "reference_beats": 2202,
+          "detected_beats": 2423,
+          "matched_beats": 2202,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9087907552620718,
+          "false_positives": 221,
+          "missed_beats": 0
+        },
+        "222": {
+          "reference_beats": 2475,
+          "detected_beats": 2981,
+          "matched_beats": 2475,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.8302583025830258,
+          "false_positives": 506,
+          "missed_beats": 0
+        },
+        "119": {
+          "reference_beats": 1981,
+          "detected_beats": 2022,
+          "matched_beats": 1981,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9797230464886251,
+          "false_positives": 41,
+          "missed_beats": 0
+        },
+        "220": {
+          "reference_beats": 2041,
+          "detected_beats": 2043,
+          "matched_beats": 2041,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9990210474791973,
+          "false_positives": 2,
+          "missed_beats": 0
+        },
+        "223": {
+          "reference_beats": 2598,
+          "detected_beats": 2619,
+          "matched_beats": 2598,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9919816723940436,
+          "false_positives": 21,
+          "missed_beats": 0
+        },
+        "230": {
+          "reference_beats": 2248,
+          "detected_beats": 2250,
+          "matched_beats": 2248,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.9991111111111111,
+          "false_positives": 2,
+          "missed_beats": 0
+        },
+        "103": {
+          "reference_beats": 2078,
+          "detected_beats": 2409,
+          "matched_beats": 2078,
+          "sensitivity": 1.0,
+          "positive_predictivity": 0.8625985886259859,
+          "false_positives": 331,
+          "missed_beats": 0
+        }
+      }
+    }
+  },
+  "end_to_end_classification": {
+    "Cardia lead 1": {
+      "accuracy_with_extra_abnormal_detections": 0.6978032473734479,
+      "macro_f1": 0.6672487438155066,
+      "abnormal_sensitivity": 0.9488827670645853,
+      "abnormal_precision_including_extra_alerts": 0.40369839822893605,
+      "normal_specificity": 0.6318539958192635,
+      "confusion_counts": {
+        "TN": 7859,
+        "FP_on_references": 4497,
+        "FP_extra_detection_alerts": 82,
+        "FP_total": 4579,
+        "FN": 167,
+        "TP": 3100
+      },
+      "reference_only_accuracy": 0.7014657876208155,
+      "abnormal_false_alerts_from_extra_detections": 82,
+      "detector_windows_classified": 15825,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.7004040667361835,
+      "matched_reference_count": 15344,
+      "matched_peak_offset_ms": {
+        "median_signed": 8.333333333333332,
+        "median_absolute": 8.333333333333332,
+        "p95_absolute": 63.888888888888886
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.8571428571428571
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.9545875810936052
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.8571428571428571
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.965478841870824
+        }
+      }
+    },
+    "Cardia lead 2": {
+      "accuracy_with_extra_abnormal_detections": 0.7563083522583901,
+      "macro_f1": 0.7189864402941231,
+      "abnormal_sensitivity": 0.950719314355678,
+      "abnormal_precision_including_extra_alerts": 0.4562279670975323,
+      "normal_specificity": 0.7058402860548272,
+      "confusion_counts": {
+        "TN": 8883,
+        "FP_on_references": 3473,
+        "FP_extra_detection_alerts": 229,
+        "FP_total": 3702,
+        "FN": 161,
+        "TP": 3106
+      },
+      "reference_only_accuracy": 0.767394226460987,
+      "abnormal_false_alerts_from_extra_detections": 229,
+      "detector_windows_classified": 16025,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.7764743796326136,
+      "matched_reference_count": 15515,
+      "matched_peak_offset_ms": {
+        "median_signed": 13.88888888888889,
+        "median_absolute": 13.88888888888889,
+        "p95_absolute": 36.11111111111111
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.8677248677248677
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.9443929564411492
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.7142857142857143
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.9738307349665924
+        }
+      }
+    },
+    "Cardia lead 2 + primary-lead local refinement": {
+      "accuracy_with_extra_abnormal_detections": 0.9176396339539287,
+      "macro_f1": 0.8837408401893256,
+      "abnormal_sensitivity": 0.9158249158249159,
+      "abnormal_precision_including_extra_alerts": 0.7439085032322228,
+      "normal_specificity": 0.9181109874383845,
+      "confusion_counts": {
+        "TN": 11548,
+        "FP_on_references": 808,
+        "FP_extra_detection_alerts": 222,
+        "FP_total": 1030,
+        "FN": 275,
+        "TP": 2992
+      },
+      "reference_only_accuracy": 0.9306791269282468,
+      "abnormal_false_alerts_from_extra_detections": 222,
+      "detector_windows_classified": 16025,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.9538867778708057,
+      "matched_reference_count": 15527,
+      "matched_peak_offset_ms": {
+        "median_signed": -2.7777777777777777,
+        "median_absolute": 2.7777777777777777,
+        "p95_absolute": 13.88888888888889
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.7857142857142857
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.9369786839666358
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.5714285714285714
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.933184855233853
+        }
+      }
+    },
+    "Cardia dual-lead merged": {
+      "accuracy_with_extra_abnormal_detections": 0.6542636631737466,
+      "macro_f1": 0.6277806096592424,
+      "abnormal_sensitivity": 0.9452096724823997,
+      "abnormal_precision_including_extra_alerts": 0.3667894049174486,
+      "normal_specificity": 0.5792423046566693,
+      "confusion_counts": {
+        "TN": 7339,
+        "FP_on_references": 5017,
+        "FP_extra_detection_alerts": 314,
+        "FP_total": 5331,
+        "FN": 179,
+        "TP": 3088
+      },
+      "reference_only_accuracy": 0.6674134289189017,
+      "abnormal_false_alerts_from_extra_detections": 314,
+      "detector_windows_classified": 16644,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.6796184867494559,
+      "matched_reference_count": 15622,
+      "matched_peak_offset_ms": {
+        "median_signed": 11.11111111111111,
+        "median_absolute": 11.11111111111111,
+        "p95_absolute": 33.33333333333333
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.8412698412698413
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.9481000926784059
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.42857142857142855
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.9693763919821826
+        }
+      }
+    },
+    "Existing dual-lead XQRS (8 s blocks)": {
+      "accuracy_with_extra_abnormal_detections": 0.7198009824914977,
+      "macro_f1": 0.6850977256491976,
+      "abnormal_sensitivity": 0.9424548515457606,
+      "abnormal_precision_including_extra_alerts": 0.4194822888283379,
+      "normal_specificity": 0.6621203711045912,
+      "confusion_counts": {
+        "TN": 8350,
+        "FP_on_references": 4006,
+        "FP_extra_detection_alerts": 255,
+        "FP_total": 4261,
+        "FN": 188,
+        "TP": 3079
+      },
+      "reference_only_accuracy": 0.7315496383537092,
+      "abnormal_false_alerts_from_extra_detections": 255,
+      "detector_windows_classified": 15784,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.733116036505867,
+      "matched_reference_count": 15340,
+      "matched_peak_offset_ms": {
+        "median_signed": 2.7777777777777777,
+        "median_absolute": 5.555555555555555,
+        "p95_absolute": 16.666666666666664
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.8677248677248677
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.9416126042632067
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.5714285714285714
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.9615812917594655
+        }
+      }
+    },
+    "Cardia + XQRS union": {
+      "accuracy_with_extra_abnormal_detections": 0.6745132410943467,
+      "macro_f1": 0.6455218774072773,
+      "abnormal_sensitivity": 0.9498010407101316,
+      "abnormal_precision_including_extra_alerts": 0.3812976161218973,
+      "normal_specificity": 0.6037305210136943,
+      "confusion_counts": {
+        "TN": 7671,
+        "FP_on_references": 4685,
+        "FP_extra_detection_alerts": 350,
+        "FP_total": 5035,
+        "FN": 164,
+        "TP": 3103
+      },
+      "reference_only_accuracy": 0.6896242719068041,
+      "abnormal_false_alerts_from_extra_detections": 350,
+      "detector_windows_classified": 16747,
+      "matched_prediction_agreement_with_annotation_centered_mazder": 0.7001856237598413,
+      "matched_reference_count": 15623,
+      "matched_peak_offset_ms": {
+        "median_signed": 8.333333333333332,
+        "median_absolute": 8.333333333333332,
+        "p95_absolute": 19.444444444444443
+      },
+      "original_subtype_abnormal_recall": {
+        "S": {
+          "support": 378,
+          "recall": 0.873015873015873
+        },
+        "V": {
+          "support": 1079,
+          "recall": 0.943466172381835
+        },
+        "F": {
+          "support": 14,
+          "recall": 0.6428571428571429
+        },
+        "Q": {
+          "support": 1796,
+          "recall": 0.9721603563474388
+        }
+      }
+    }
+  },
+  "evaluation_notes": [
+    "Cardia detector is translated from its MIT-licensed C implementation; a single-record check reproduces Cardia's published record-222 PPV of about 92.08% on lead 1 at 150 ms tolerance.",
+    "Cardia lead 1 and lead 2 are also run separately; the dual-lead variant merges detections within 80 ms, which is an adaptation for this test, not Cardia's reported single-lead configuration.",
+    "The refined variant runs Cardia on lead 2, then snaps each candidate to the strongest local absolute extremum on lead 1 after a 5\u201315 Hz filter, within \u00b118 samples. This is an automatic signal-based correction, not annotation-based centering.",
+    "The XQRS baseline uses the wristband project's existing dual-lead 8-second-block procedure.",
+    "All detector variants are measured on the same seven Mazder1 test records, with one-to-one matching at 100 ms and 150 ms.",
+    "Integrated classifier windows are centered on automatically detected peaks and use the Mazder1 training-split global normalization. Missed reference beats default to Normal; extra unmatched detections count as false arrhythmia alerts only when Mazder1 calls them Abnormal.",
+    "This test uses MIT-BIH at 360 Hz, not raw wristband recordings at 125 Hz. The model is beat-level, and this remains a research evaluation."
+  ]
+}

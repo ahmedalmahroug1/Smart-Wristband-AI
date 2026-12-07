@@ -1,0 +1,179 @@
+{
+  "records_not_used_to_choose_refinement": [
+    "217",
+    "220",
+    "223",
+    "230",
+    "103"
+  ],
+  "method": "Cardia on lead 2, snap each candidate to local max abs 5-15 Hz on lead 1 within +/-18 samples, then Mazder1 Fusion two-lead classifier.",
+  "automatic_pipeline_metrics": {
+    "accuracy_with_extra_abnormal_detections": 0.9089869855786141,
+    "macro_f1": 0.8804911227748553,
+    "abnormal_sensitivity": 0.9147227533460803,
+    "abnormal_precision_including_extra_alerts": 0.7465667915106118,
+    "normal_specificity": 0.9072741806554756,
+    "confusion_counts": {
+      "TN": 7945,
+      "FP_on_references": 607,
+      "FP_extra_detection_alerts": 205,
+      "FP_total": 812,
+      "FN": 223,
+      "TP": 2392
+    }
+  },
+  "simulated_125hz_pipeline_metrics": {
+    "accuracy_with_extra_abnormal_detections": 0.9145825995068686,
+    "macro_f1": 0.8870328701313044,
+    "abnormal_sensitivity": 0.9135755258126195,
+    "abnormal_precision_including_extra_alerts": 0.7625279285030322,
+    "normal_specificity": 0.9148838805628646,
+    "confusion_counts": {
+      "TN": 7997,
+      "FP_on_references": 555,
+      "FP_extra_detection_alerts": 189,
+      "FP_total": 744,
+      "FN": 226,
+      "TP": 2389
+    }
+  },
+  "simulation": "MIT-BIH 360 Hz was downsampled to 125 Hz and then upsampled to 360 Hz before Cardia and Mazder1; this is a signal-rate simulation, not a recording from the wristband.",
+  "per_record": [
+    {
+      "record": "217",
+      "support": {
+        "normal": 244,
+        "abnormal": 1958
+      },
+      "expert_center_accuracy": 0.9459582198001817,
+      "refined_auto_accuracy_including_extra_alerts": 0.8649100794646591,
+      "refined_auto_macro_f1_including_extra_alerts": 0.7568381430363864,
+      "refined_auto_abnormal_sensitivity": 0.9351378958120531,
+      "refined_auto_abnormal_precision_including_extra_alerts": 0.903305377405032,
+      "extra_abnormal_alerts": 189,
+      "qrs_sensitivity_100ms": 0.9977293369663942,
+      "qrs_ppv_100ms": 0.9192468619246862,
+      "matched_beats": 2197,
+      "median_absolute_center_error_ms": 8.333333333333334,
+      "simulated_125hz": {
+        "accuracy_including_extra_alerts": 0.8702611625947767,
+        "macro_f1": 0.7642389982369321,
+        "abnormal_sensitivity": 0.9341164453524005,
+        "abnormal_precision_including_extra_alerts": 0.9108565737051793,
+        "qrs_sensitivity_100ms": 0.9977293369663942,
+        "qrs_ppv_100ms": 0.9258322798145807,
+        "extra_abnormal_alerts": 172,
+        "median_absolute_center_error_ms": 8.333333333333334
+      }
+    },
+    {
+      "record": "220",
+      "support": {
+        "normal": 1947,
+        "abnormal": 94
+      },
+      "expert_center_accuracy": 0.9877511024007839,
+      "refined_auto_accuracy_including_extra_alerts": 0.9392454679078883,
+      "refined_auto_macro_f1_including_extra_alerts": 0.75907225052739,
+      "refined_auto_abnormal_sensitivity": 0.8085106382978723,
+      "refined_auto_abnormal_precision_including_extra_alerts": 0.4175824175824176,
+      "extra_abnormal_alerts": 0,
+      "qrs_sensitivity_100ms": 1.0,
+      "qrs_ppv_100ms": 1.0,
+      "matched_beats": 2041,
+      "median_absolute_center_error_ms": 2.7777777777777777,
+      "simulated_125hz": {
+        "accuracy_including_extra_alerts": 0.9559039686428221,
+        "macro_f1": 0.8023308367768596,
+        "abnormal_sensitivity": 0.8085106382978723,
+        "abnormal_precision_including_extra_alerts": 0.5135135135135135,
+        "qrs_sensitivity_100ms": 1.0,
+        "qrs_ppv_100ms": 1.0,
+        "extra_abnormal_alerts": 0,
+        "median_absolute_center_error_ms": 2.7777777777777777
+      }
+    },
+    {
+      "record": "223",
+      "support": {
+        "normal": 2038,
+        "abnormal": 560
+      },
+      "expert_center_accuracy": 0.9591993841416474,
+      "refined_auto_accuracy_including_extra_alerts": 0.8285274894271434,
+      "refined_auto_macro_f1_including_extra_alerts": 0.7834212558380593,
+      "refined_auto_abnormal_sensitivity": 0.8642857142857143,
+      "refined_auto_abnormal_precision_including_extra_alerts": 0.5667447306791569,
+      "extra_abnormal_alerts": 3,
+      "qrs_sensitivity_100ms": 0.9926866820631255,
+      "qrs_ppv_100ms": 0.997678916827853,
+      "matched_beats": 2579,
+      "median_absolute_center_error_ms": 2.7777777777777777,
+      "simulated_125hz": {
+        "accuracy_including_extra_alerts": 0.8350634371395617,
+        "macro_f1": 0.7898929815196116,
+        "abnormal_sensitivity": 0.8625,
+        "abnormal_precision_including_extra_alerts": 0.578443113772455,
+        "qrs_sensitivity_100ms": 0.9926866820631255,
+        "qrs_ppv_100ms": 0.997678916827853,
+        "extra_abnormal_alerts": 3,
+        "median_absolute_center_error_ms": 2.7777777777777777
+      }
+    },
+    {
+      "record": "230",
+      "support": {
+        "normal": 2247,
+        "abnormal": 1
+      },
+      "expert_center_accuracy": 0.9959964412811388,
+      "refined_auto_accuracy_including_extra_alerts": 0.9443950177935944,
+      "refined_auto_macro_f1_including_extra_alerts": 0.4935686827198786,
+      "refined_auto_abnormal_sensitivity": 1.0,
+      "refined_auto_abnormal_precision_including_extra_alerts": 0.007936507936507936,
+      "extra_abnormal_alerts": 0,
+      "qrs_sensitivity_100ms": 1.0,
+      "qrs_ppv_100ms": 0.9995553579368608,
+      "matched_beats": 2248,
+      "median_absolute_center_error_ms": 5.555555555555555,
+      "simulated_125hz": {
+        "accuracy_including_extra_alerts": 0.9448398576512456,
+        "macro_f1": 0.49374886491591297,
+        "abnormal_sensitivity": 1.0,
+        "abnormal_precision_including_extra_alerts": 0.008,
+        "qrs_sensitivity_100ms": 1.0,
+        "qrs_ppv_100ms": 0.9995553579368608,
+        "extra_abnormal_alerts": 0,
+        "median_absolute_center_error_ms": 5.555555555555555
+      }
+    },
+    {
+      "record": "103",
+      "support": {
+        "normal": 2076,
+        "abnormal": 2
+      },
+      "expert_center_accuracy": 0.9975938402309913,
+      "refined_auto_accuracy_including_extra_alerts": 0.991869918699187,
+      "refined_auto_macro_f1_including_extra_alerts": 0.49795918367346936,
+      "refined_auto_abnormal_sensitivity": 0.0,
+      "refined_auto_abnormal_precision_including_extra_alerts": 0.0,
+      "extra_abnormal_alerts": 13,
+      "qrs_sensitivity_100ms": 0.9677574590952839,
+      "qrs_ppv_100ms": 0.8843447669305189,
+      "matched_beats": 2011,
+      "median_absolute_center_error_ms": 0.0,
+      "simulated_125hz": {
+        "accuracy_including_extra_alerts": 0.9909177820267686,
+        "macro_f1": 0.497719087635054,
+        "abnormal_sensitivity": 0.0,
+        "abnormal_precision_including_extra_alerts": 0.0,
+        "qrs_sensitivity_100ms": 0.9677574590952839,
+        "qrs_ppv_100ms": 0.8843447669305189,
+        "extra_abnormal_alerts": 14,
+        "median_absolute_center_error_ms": 0.0
+      }
+    }
+  ],
+  "note": "These five records were not used to choose the local-refinement rule. No annotations are supplied to the inference path; annotations are used only for scoring."
+}

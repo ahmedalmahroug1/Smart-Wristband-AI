@@ -1,0 +1,135 @@
+{
+  "protocol": "Both models use the same legacy record split, beat sampling, expert-derived per-record templates, LightGBM recipe, and fixed threshold 0.45.",
+  "split_records": {
+    "train": [
+      "108",
+      "103",
+      "106",
+      "221",
+      "213",
+      "114",
+      "118",
+      "232",
+      "116",
+      "109",
+      "117",
+      "208",
+      "212",
+      "233",
+      "100",
+      "210",
+      "209",
+      "105",
+      "112",
+      "214",
+      "101",
+      "231",
+      "123",
+      "102",
+      "217",
+      "215",
+      "200",
+      "223",
+      "111",
+      "124",
+      "119",
+      "234",
+      "122",
+      "107",
+      "228",
+      "115",
+      "207",
+      "220"
+    ],
+    "validation": [
+      "203",
+      "202",
+      "201",
+      "230",
+      "113"
+    ],
+    "test": [
+      "104",
+      "222",
+      "219",
+      "205",
+      "121"
+    ]
+  },
+  "same_test_support": 4833,
+  "fixed_threshold": 0.45,
+  "feature_count": {
+    "one_lead": 56,
+    "two_leads": 105,
+    "lead2_only": 56
+  },
+  "validation_pr_auc": {
+    "one_lead": 0.7897494244192554,
+    "two_leads": 0.815923119900913
+  },
+  "test_metrics": {
+    "one_lead": {
+      "accuracy": 0.8890957997103248,
+      "precision_abnormal": 0.739097169089518,
+      "sensitivity_abnormal": 0.8320413436692506,
+      "specificity_normal": 0.9071350762527233,
+      "f1_abnormal": 0.7828200972447326,
+      "roc_auc": 0.9546267210109233,
+      "pr_auc_average_precision": 0.8754074920506423
+    },
+    "two_leads": {
+      "accuracy": 0.8638526794951376,
+      "precision_abnormal": 0.689811320754717,
+      "sensitivity_abnormal": 0.7872523686477175,
+      "specificity_normal": 0.8880718954248366,
+      "f1_abnormal": 0.7353177795655672,
+      "roc_auc": 0.9075115547223769,
+      "pr_auc_average_precision": 0.6783546551352413
+    },
+    "lead2_only": {
+      "accuracy": 0.702462238775088,
+      "precision_abnormal": 0.30896551724137933,
+      "sensitivity_abnormal": 0.1929371231696813,
+      "specificity_normal": 0.863562091503268,
+      "f1_abnormal": 0.23753976670201485,
+      "roc_auc": 0.7603660590468363,
+      "pr_auc_average_precision": 0.4469663143685222
+    }
+  },
+  "two_lead_minus_one_lead_percentage_points": {
+    "accuracy": -2.5243120215187265,
+    "precision_abnormal": -4.928584833480098,
+    "sensitivity_abnormal": -4.478897502153312,
+    "specificity_normal": -1.9063180827886717,
+    "f1_abnormal": -4.750231767916535,
+    "roc_auc": -4.711516628854639,
+    "pr_auc_average_precision": -19.7052836915401
+  },
+  "confusion_matrices": {
+    "one_lead": {
+      "TN": 3331,
+      "FP": 341,
+      "FN": 195,
+      "TP": 966
+    },
+    "two_leads": {
+      "TN": 3261,
+      "FP": 411,
+      "FN": 247,
+      "TP": 914
+    },
+    "lead2_only": {
+      "TN": 3171,
+      "FP": 501,
+      "FN": 937,
+      "TP": 224
+    }
+  },
+  "interpretation": "Lead 1 alone performed best. Lead 2 alone performed poorly, and adding it to lead 1 reduced held-out metrics slightly. The two-lead model nevertheless assigned substantial split importance to lead-2 features, consistent with unstable record-specific signal patterns.",
+  "threshold_tuning_result": {
+    "validation_selected_threshold": 0.8025458372946435,
+    "validation_accuracy": 0.9627329192546584,
+    "test_accuracy": 0.7717773639561349,
+    "test_abnormal_sensitivity": 0.06029285099052541
+  }
+}

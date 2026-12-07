@@ -1,0 +1,56 @@
+{
+  "full_candidate_passed": false,
+  "active_release": "V2_UNCHANGED",
+  "v2_hashes_match_backup": true,
+  "checks": {
+    "historical_five_confirmation": {
+      "passed": true,
+      "v2": 0.966740971912617,
+      "v3": 0.9690213985137434
+    },
+    "historical_five_rapid": {
+      "passed": true,
+      "v2": 0.9712556732223904,
+      "v3": 0.976721282120154
+    },
+    "historical_seven_confirmation": {
+      "passed": true,
+      "v2": 0.8917006476373232,
+      "v3": 0.948288
+    },
+    "historical_seven_rapid": {
+      "passed": true,
+      "v2": 0.906061701614847,
+      "v3": 0.955648
+    },
+    "independent_external": {
+      "passed": false,
+      "v2_macro_f1": 0.7994581797184884,
+      "v3_macro_f1": 0.9189122808849209,
+      "v2_sensitivity": 0.9312339041250621,
+      "v3_sensitivity": 0.910586002801247
+    },
+    "bp_SBP": {
+      "passed": true,
+      "v2": 25.673512510166734,
+      "v3": 23.919797432079385
+    },
+    "bp_DBP": {
+      "passed": true,
+      "v2": 16.768452128256385,
+      "v3": 14.680018784594052
+    },
+    "bp_coverage": {
+      "passed": true,
+      "v2": 635,
+      "v3": 635
+    },
+    "real_time": {
+      "passed": true,
+      "delay_p95": 1.6444,
+      "compute_p95": 0.42810791999800113
+    }
+  },
+  "clinical_or_hardware_validation": false,
+  "action": "Retain V2; preserve V3 artifacts for research"
+}

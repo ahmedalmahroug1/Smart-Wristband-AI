@@ -1,0 +1,10 @@
+{
+  "selected": "candidate",
+  "artifact": "ecg_candidate.joblib",
+  "reason": "The validation-selected candidate improves both the historical alert accuracy and strict end-to-end accuracy, abnormal sensitivity, precision and macro-F1 on the same five- and seven-record historical MIT-BIH benchmarks. This is a research selection, not a clinical claim.",
+  "historical_test_is_not_virgin": true,
+  "comparison_metric": "strict_end_to_end_accuracy",
+  "legacy_retained": true,
+  "external_validation_is_material": true,
+  "external_validation_note": "The frozen candidate also improved the historical SVDB alert metric, sensitivity and positive predictive value. External precision remains only 41.01%; clinical/device validation is not established."
+}

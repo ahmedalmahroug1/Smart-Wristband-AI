@@ -1,0 +1,201 @@
+{
+  "title": "Expert-annotation-assisted ECG beat classification comparison",
+  "evaluation_unit": "same expert-marked beats from the same subject-separated validation and test records",
+  "split_records": {
+    "train": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "105",
+      "107",
+      "108",
+      "109",
+      "111",
+      "115",
+      "118",
+      "119",
+      "122",
+      "123",
+      "124",
+      "200",
+      "208",
+      "209",
+      "210",
+      "212",
+      "214",
+      "217",
+      "220",
+      "221",
+      "228",
+      "230",
+      "232",
+      "233",
+      "234"
+    ],
+    "validation": [
+      "106",
+      "112",
+      "114",
+      "116",
+      "117",
+      "213",
+      "215",
+      "223"
+    ],
+    "test": [
+      "104",
+      "113",
+      "121",
+      "201",
+      "202",
+      "203",
+      "205",
+      "207",
+      "219",
+      "222",
+      "231"
+    ]
+  },
+  "matched_beats": {
+    "validation": 6042,
+    "test": 8179
+  },
+  "training_examples": {
+    "legacy_retrained": 28435,
+    "v2_saved": 52937
+  },
+  "matched_positive_beats": {
+    "validation": 552,
+    "test": 1330
+  },
+  "models": {
+    "legacy_retrained": {
+      "algorithm": "LightGBM, 700-tree configuration from the old notebook",
+      "input": "one ECG lead; manual RR, morphology and 40-point beat features",
+      "expert_template": "recreated; uses expert-labeled normal beats from each evaluated record"
+    },
+    "v2_saved": {
+      "algorithm": "saved ExtraTrees model",
+      "input": "two ECG leads; per-lead morphology, RR features and cross-lead features",
+      "expert_template": "none"
+    }
+  },
+  "threshold_selection": "Both models select thresholds on the same expert-marked validation beats by maximizing F2; one threshold has validation specificity >=80%, the other has no specificity constraint.",
+  "test_metrics": {
+    "legacy_retrained": {
+      "high_specificity": {
+        "threshold": 0.5926371828114063,
+        "accuracy": 0.8592737498471695,
+        "sensitivity": 0.7849624060150376,
+        "specificity": 0.873704190392758,
+        "precision": 0.5468831849135674,
+        "f1": 0.644643408459401,
+        "f2": 0.7220915755982847,
+        "roc_auc": 0.922082912054556,
+        "pr_auc_average_precision": 0.7846369234390986,
+        "TN": 5984,
+        "FP": 865,
+        "FN": 286,
+        "TP": 1044
+      },
+      "max_f2_unconstrained": {
+        "threshold": 0.5926371828114063,
+        "accuracy": 0.8592737498471695,
+        "sensitivity": 0.7849624060150376,
+        "specificity": 0.873704190392758,
+        "precision": 0.5468831849135674,
+        "f1": 0.644643408459401,
+        "f2": 0.7220915755982847,
+        "roc_auc": 0.922082912054556,
+        "pr_auc_average_precision": 0.7846369234390986,
+        "TN": 5984,
+        "FP": 865,
+        "FN": 286,
+        "TP": 1044
+      }
+    },
+    "v2_saved": {
+      "high_specificity": {
+        "threshold": 0.4642017893663575,
+        "accuracy": 0.8581733708277296,
+        "sensitivity": 0.7676691729323308,
+        "specificity": 0.8757482844210833,
+        "precision": 0.5454059829059829,
+        "f1": 0.6377264209868831,
+        "f2": 0.7098164627363738,
+        "roc_auc": 0.9017153593576583,
+        "pr_auc_average_precision": 0.7628811625653059,
+        "TN": 5998,
+        "FP": 851,
+        "FN": 309,
+        "TP": 1021
+      },
+      "max_f2_unconstrained": {
+        "threshold": 0.4642017893663575,
+        "accuracy": 0.8581733708277296,
+        "sensitivity": 0.7676691729323308,
+        "specificity": 0.8757482844210833,
+        "precision": 0.5454059829059829,
+        "f1": 0.6377264209868831,
+        "f2": 0.7098164627363738,
+        "roc_auc": 0.9017153593576583,
+        "pr_auc_average_precision": 0.7628811625653059,
+        "TN": 5998,
+        "FP": 851,
+        "FN": 309,
+        "TP": 1021
+      }
+    }
+  },
+  "limits": [
+    "This oracle comparison supplies expert beat locations, so it does not include automatic QRS detector misses.",
+    "The old model also uses expert labels from each validation/test record to construct a normal template; that is information unavailable to the wearable and gives the old model an advantage.",
+    "The result evaluates abnormal-beat classification, not diagnosis of a specific disease or clinical validation on the wristband."
+  ],
+  "old_notebook_published_result": {
+    "accuracy": 0.8901,
+    "sensitivity": 0.845,
+    "specificity": 0.9044,
+    "precision": 0.7365,
+    "f1": 0.787,
+    "roc_auc": 0.9522,
+    "test_beats": 4833,
+    "threshold": 0.45,
+    "note": "Notebook's published result on its own record-level split; not the matched-split comparison above."
+  },
+  "current_production_end_to_end": {
+    "high_specificity_window_metrics": {
+      "accuracy": 0.7832452216348109,
+      "precision_abnormal": 0.7742616033755274,
+      "recall_abnormal": 0.46279949558638084,
+      "f1_abnormal": 0.579321231254933,
+      "f2_abnormal": 0.5032912781130006,
+      "specificity_normal": 0.9357743097238895,
+      "balanced_accuracy": 0.6992869026551352,
+      "TN": 1559,
+      "FP": 107,
+      "FN": 426,
+      "TP": 367,
+      "ROC_AUC": 0.8632913442804613,
+      "PR_AUC_average_precision": 0.7796687944902388
+    },
+    "high_sensitivity_window_metrics": {
+      "accuracy": 0.5416836112240748,
+      "precision_abnormal": 0.4106951871657754,
+      "recall_abnormal": 0.9684741488020177,
+      "f1_abnormal": 0.5767930904994367,
+      "f2_abnormal": 0.761602538675129,
+      "specificity_normal": 0.3385354141656663,
+      "balanced_accuracy": 0.653504781483842,
+      "TN": 564,
+      "FP": 1102,
+      "FN": 25,
+      "TP": 768,
+      "ROC_AUC": 0.8632913442804612,
+      "PR_AUC_average_precision": 0.7796687944902388
+    },
+    "note": "Full pipeline metrics include automatic QRS detection; these are intentionally separate from the oracle beat comparison."
+  },
+  "operating_point_note": "For both models, the validation threshold maximizing F2 also met the 80% specificity constraint; therefore the two validation policies chose the same threshold in this run."
+}

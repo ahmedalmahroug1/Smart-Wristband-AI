@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "source": "Frozen model copies; SHA-256 compared with development workspace on packaging.",
+  "models": {
+    "experiments_bp_v4/artifacts/bp_delta_v4.joblib": {
+      "bytes": 906867,
+      "sha256": "3392eab2d20cbdd362a9e755348bda4ced56dbedd482781ce48a174a6a1c72bb"
+    },
+    "experiments_bp_v4/artifacts/bp_v4.joblib": {
+      "bytes": 3612191,
+      "sha256": "1aced0e819ee49535f5c33ee0b3edb4eaa209333fc68ecd655cc2c82a11e8430"
+    },
+    "experiments_bp_v4/artifacts/bp_wave_v4.pt": {
+      "bytes": 538407,
+      "sha256": "1433eb1ee195fde5f687cfe9302700eb1c8189f5c1795d768f7c95c37826571e"
+    },
+    "experiments_v3/artifacts/bp_v3.joblib": {
+      "bytes": 718323,
+      "sha256": "5c289b54619e060894df3886e65659d47f4f5815f47982206d492283d99d3cc7"
+    },
+    "experiments_v3/artifacts/ecg_confirmation_v3.joblib": {
+      "bytes": 1536827,
+      "sha256": "471624f7cead3acfa029afd8e26560ecf98c3ee6876201165628b64290824fc3"
+    },
+    "experiments_v3/artifacts/ecg_rapid_v3.joblib": {
+      "bytes": 801216,
+      "sha256": "fe51907473bda524e7ddd86b879be3e14c5a9800729e8c9d3fc4d2ad141122b4"
+    },
+    "models_v2/arrhythmia_model_2lead.joblib": {
+      "bytes": 2867678,
+      "sha256": "2ad6fed2a863c2a80f850260b73669a38311b08529131e9a67068544c8019bc1"
+    },
+    "models_v2/bp_model.joblib": {
+      "bytes": 1153476,
+      "sha256": "c52ff4887f483c9e2d1c50a383f9d230667fc993008edfae9c4dea926219e1ee"
+    },
+    "models_v2/ecg_improvement/ecg_candidate.joblib": {
+      "bytes": 1317900,
+      "sha256": "646e18ad376203282c2ceb50a051def003927d7e1c73b443413548cd5c4b4d9e"
+    },
+    "models_v2/ecg_improvement/ecg_rapid.joblib": {
+      "bytes": 569186,
+      "sha256": "7836430c58e5c7202f3e783688e9221d0a86bbc4960d298d74adce03460832fa"
+    }
+  }
+}

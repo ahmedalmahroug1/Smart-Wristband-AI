@@ -1,0 +1,74 @@
+{
+  "split_unit": "source file (the public dataset does not provide reliable subject identifiers)",
+  "record_counts": {
+    "train": 2,
+    "validation": 1,
+    "test": 1
+  },
+  "window_counts": {
+    "train": 70489,
+    "validation": 39486,
+    "test": 42861
+  },
+  "source_groups": {
+    "train": [
+      "Part_1",
+      "Part_3"
+    ],
+    "validation": [
+      "Part_4"
+    ],
+    "test": [
+      "Part_2"
+    ]
+  },
+  "skipped_files": [],
+  "targets": {
+    "SBP": {
+      "selected_model": "hist_gradient_boosting",
+      "validation_MAE_mmHg": 16.950918520676517,
+      "uncalibrated_test": {
+        "MAE_mmHg": 17.313449200599575,
+        "RMSE_mmHg": 21.588394549755854,
+        "bias_mmHg": 0.3330963416383915,
+        "error_std_mmHg": 21.585824655618683,
+        "within_5_mmHg_pct": 17.332773383728796,
+        "within_10_mmHg_pct": 34.28758078439607,
+        "within_15_mmHg_pct": 50.80609411819603
+      },
+      "one_reference_calibration_test": {
+        "MAE_mmHg": 9.519606465095935,
+        "RMSE_mmHg": 13.22528744604705,
+        "bias_mmHg": 0.03785897406747295,
+        "error_std_mmHg": 13.225233258005405,
+        "within_5_mmHg_pct": 38.16168549740712,
+        "within_10_mmHg_pct": 64.53891825537991,
+        "within_15_mmHg_pct": 80.36175063256256
+      },
+      "calibration_note": "The first held-out window is used as a simulated cuff reference and is excluded from scoring. This metric only applies when a real reference reading is supplied on the device."
+    },
+    "DBP": {
+      "selected_model": "hist_gradient_boosting",
+      "validation_MAE_mmHg": 8.530144221481729,
+      "uncalibrated_test": {
+        "MAE_mmHg": 9.340114710273172,
+        "RMSE_mmHg": 12.738647113105523,
+        "bias_mmHg": -2.830800023832234,
+        "error_std_mmHg": 12.420132909808297,
+        "within_5_mmHg_pct": 35.822775950164484,
+        "within_10_mmHg_pct": 66.24670446326498,
+        "within_15_mmHg_pct": 83.01486199575372
+      },
+      "one_reference_calibration_test": {
+        "MAE_mmHg": 4.4403055683248995,
+        "RMSE_mmHg": 6.8302179657467486,
+        "bias_mmHg": 0.04061846657284849,
+        "error_std_mmHg": 6.830097188165255,
+        "within_5_mmHg_pct": 69.83490743292332,
+        "within_10_mmHg_pct": 90.9211614099256,
+        "within_15_mmHg_pct": 96.44011323496254
+      },
+      "calibration_note": "The first held-out window is used as a simulated cuff reference and is excluded from scoring. This metric only applies when a real reference reading is supplied on the device."
+    }
+  }
+}

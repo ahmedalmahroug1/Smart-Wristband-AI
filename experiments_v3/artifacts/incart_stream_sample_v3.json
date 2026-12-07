@@ -1,0 +1,132 @@
+{
+  "records": [
+    "I01",
+    "I18",
+    "I38",
+    "I57"
+  ],
+  "clip_seconds": 300,
+  "metrics": {
+    "v2": {
+      "confirmation": {
+        "strict_end_to_end_accuracy": 0.9091381100726895,
+        "legacy_alert_accuracy": 0.95565988523735,
+        "abnormal_sensitivity": 0.9375,
+        "abnormal_precision": 0.7894736842105263,
+        "normal_recall": 0.9438485804416403,
+        "macro_f1_strict": 0.9122442381414253,
+        "legacy_macro_f1": 0.9154500948264456,
+        "qrs_sensitivity": 0.9488422186322025,
+        "qrs_precision": 0.9623156744948116,
+        "counts": {
+          "TN": 1496,
+          "TP": 255,
+          "FP": 8,
+          "FN": 3,
+          "missed_normal": 81,
+          "missed_abnormal": 14,
+          "extra_normal": 9,
+          "extra_abnormal": 60,
+          "matched": 1762,
+          "references": 1857,
+          "detections": 1831
+        }
+      },
+      "rapid": {
+        "strict_end_to_end_accuracy": 0.9048106448311156,
+        "legacy_alert_accuracy": 0.9398963730569948,
+        "abnormal_sensitivity": 0.9375,
+        "abnormal_precision": 0.7203389830508474,
+        "normal_recall": 0.9545741324921135,
+        "macro_f1_strict": 0.8907348242811501,
+        "legacy_macro_f1": 0.8894137963056266,
+        "qrs_sensitivity": 0.970382337102854,
+        "qrs_precision": 0.9489204844655081,
+        "counts": {
+          "TN": 1513,
+          "TP": 255,
+          "FP": 26,
+          "FN": 8,
+          "missed_normal": 46,
+          "missed_abnormal": 9,
+          "extra_normal": 24,
+          "extra_abnormal": 73,
+          "matched": 1802,
+          "references": 1857,
+          "detections": 1899
+        }
+      },
+      "rapid_delay": {
+        "median": 1.2083,
+        "p95": 1.6722,
+        "max": 5.6556
+      },
+      "packet_compute": {
+        "median": 0.03073664999101311,
+        "p95": 0.12142426499995053,
+        "max": 1.21291139999812
+      }
+    },
+    "v3": {
+      "confirmation": {
+        "strict_end_to_end_accuracy": 0.9186860527732903,
+        "legacy_alert_accuracy": 0.9536887452880991,
+        "abnormal_sensitivity": 0.7904411764705882,
+        "abnormal_precision": 0.8811475409836066,
+        "normal_recall": 0.9406940063091482,
+        "macro_f1_strict": 0.901387082791504,
+        "legacy_macro_f1": 0.9032207629768605,
+        "qrs_sensitivity": 0.9343026386645127,
+        "qrs_precision": 1.0,
+        "counts": {
+          "TN": 1491,
+          "TP": 215,
+          "FP": 29,
+          "FN": 0,
+          "missed_normal": 65,
+          "missed_abnormal": 57,
+          "extra_normal": 0,
+          "extra_abnormal": 0,
+          "matched": 1735,
+          "references": 1857,
+          "detections": 1735
+        }
+      },
+      "rapid": {
+        "strict_end_to_end_accuracy": 0.9316837009144702,
+        "legacy_alert_accuracy": 0.9327233584499461,
+        "abnormal_sensitivity": 0.8272058823529411,
+        "abnormal_precision": 0.7425742574257426,
+        "normal_recall": 0.950788643533123,
+        "macro_f1_strict": 0.8783760996037211,
+        "legacy_macro_f1": 0.8714062262087676,
+        "qrs_sensitivity": 0.9746903607969843,
+        "qrs_precision": 0.9988962472406181,
+        "counts": {
+          "TN": 1507,
+          "TP": 225,
+          "FP": 77,
+          "FN": 1,
+          "missed_normal": 1,
+          "missed_abnormal": 46,
+          "extra_normal": 1,
+          "extra_abnormal": 1,
+          "matched": 1810,
+          "references": 1857,
+          "detections": 1812
+        }
+      },
+      "rapid_delay": {
+        "median": 1.1985999999999999,
+        "p95": 1.65,
+        "max": 1.7111
+      },
+      "packet_compute": {
+        "median": 0.05758300000161398,
+        "p95": 0.23560138500324676,
+        "max": 0.406399200001033
+      }
+    }
+  },
+  "note": "Fixed diagnostic subset only, not the complete INCART database."
+}

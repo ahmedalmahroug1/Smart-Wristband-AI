@@ -1,0 +1,625 @@
+{
+  "experiment": "Fixed 50/50 Fusion + TCN probability ensemble versus each model alone",
+  "records_not_used_to_choose_local_refinement": [
+    "217",
+    "220",
+    "223",
+    "230",
+    "103"
+  ],
+  "decision_threshold": 0.5,
+  "architectures": {
+    "Fusion": "Two-lead shared Conv1D patch embedding; parallel LSTM (132) and residual TCN (4 blocks, 50 channels); gated fusion; binary head.",
+    "TCN": "Two-lead Conv1D patch embedding; four residual temporal-convolution blocks; global mean pool; binary head.",
+    "50_50_probability_ensemble": "Arithmetic mean of Fusion and TCN abnormal probabilities; fixed 0.5 threshold."
+  },
+  "aggregate_metrics": {
+    "automatic_360hz": {
+      "Fusion": {
+        "accuracy_with_extra_abnormal_detections": 0.9089869855786141,
+        "macro_f1": 0.8804911227748553,
+        "abnormal_sensitivity": 0.9147227533460803,
+        "abnormal_precision_including_extra_alerts": 0.7465667915106118,
+        "normal_specificity": 0.9072741806554756,
+        "confusion_counts": {
+          "TN": 7945,
+          "FP_on_references": 607,
+          "FP_extra_detection_alerts": 205,
+          "FP_total": 812,
+          "FN": 223,
+          "TP": 2392
+        }
+      },
+      "TCN": {
+        "accuracy_with_extra_abnormal_detections": 0.8945051074321945,
+        "macro_f1": 0.861587282569906,
+        "abnormal_sensitivity": 0.8833652007648184,
+        "abnormal_precision_including_extra_alerts": 0.7211988760536997,
+        "normal_specificity": 0.8978377759981695,
+        "confusion_counts": {
+          "TN": 7848,
+          "FP_on_references": 704,
+          "FP_extra_detection_alerts": 189,
+          "FP_total": 893,
+          "FN": 305,
+          "TP": 2310
+        }
+      },
+      "50_50_probability_ensemble": {
+        "accuracy_with_extra_abnormal_detections": 0.9165566411407446,
+        "macro_f1": 0.8885260109576301,
+        "abnormal_sensitivity": 0.9017208413001913,
+        "abnormal_precision_including_extra_alerts": 0.7733683174811413,
+        "normal_specificity": 0.9209924536931169,
+        "confusion_counts": {
+          "TN": 8055,
+          "FP_on_references": 497,
+          "FP_extra_detection_alerts": 194,
+          "FP_total": 691,
+          "FN": 257,
+          "TP": 2358
+        }
+      }
+    },
+    "simulated_125hz": {
+      "Fusion": {
+        "accuracy_with_extra_abnormal_detections": 0.9145825995068686,
+        "macro_f1": 0.8870328701313044,
+        "abnormal_sensitivity": 0.9135755258126195,
+        "abnormal_precision_including_extra_alerts": 0.7625279285030322,
+        "normal_specificity": 0.9148838805628646,
+        "confusion_counts": {
+          "TN": 7997,
+          "FP_on_references": 555,
+          "FP_extra_detection_alerts": 189,
+          "FP_total": 744,
+          "FN": 226,
+          "TP": 2389
+        }
+      },
+      "TCN": {
+        "accuracy_with_extra_abnormal_detections": 0.8981571290009699,
+        "macro_f1": 0.8658425504229017,
+        "abnormal_sensitivity": 0.8833652007648184,
+        "abnormal_precision_including_extra_alerts": 0.7310126582278481,
+        "normal_specificity": 0.9025899610359844,
+        "confusion_counts": {
+          "TN": 7876,
+          "FP_on_references": 676,
+          "FP_extra_detection_alerts": 174,
+          "FP_total": 850,
+          "FN": 305,
+          "TP": 2310
+        }
+      },
+      "50_50_probability_ensemble": {
+        "accuracy_with_extra_abnormal_detections": 0.9185472496473907,
+        "macro_f1": 0.890777519691577,
+        "abnormal_sensitivity": 0.8986615678776291,
+        "abnormal_precision_including_extra_alerts": 0.7809903622465936,
+        "normal_specificity": 0.9245045251460648,
+        "confusion_counts": {
+          "TN": 8070,
+          "FP_on_references": 482,
+          "FP_extra_detection_alerts": 177,
+          "FP_total": 659,
+          "FN": 265,
+          "TP": 2350
+        }
+      }
+    }
+  },
+  "per_record": [
+    {
+      "record": "217",
+      "support": {
+        "normal": 244,
+        "abnormal": 1958
+      },
+      "automatic_360hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.8649100794646591,
+          "macro_f1": 0.7568381430363864,
+          "abnormal_sensitivity": 0.9351378958120531,
+          "abnormal_precision_including_extra_alerts": 0.903305377405032,
+          "normal_specificity": 0.5473441108545035,
+          "confusion_counts": {
+            "TN": 237,
+            "FP_on_references": 7,
+            "FP_extra_detection_alerts": 189,
+            "FP_total": 196,
+            "FN": 127,
+            "TP": 1831
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.8375209380234506,
+          "macro_f1": 0.687698781324701,
+          "abnormal_sensitivity": 0.9330949948927477,
+          "abnormal_precision_including_extra_alerts": 0.8766794625719769,
+          "normal_specificity": 0.40232558139534885,
+          "confusion_counts": {
+            "TN": 173,
+            "FP_on_references": 71,
+            "FP_extra_detection_alerts": 186,
+            "FP_total": 257,
+            "FN": 131,
+            "TP": 1827
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.8619824341279799,
+          "macro_f1": 0.7492971691039096,
+          "abnormal_sensitivity": 0.9356486210418795,
+          "abnormal_precision_including_extra_alerts": 0.899803536345776,
+          "normal_specificity": 0.5288683602771362,
+          "confusion_counts": {
+            "TN": 229,
+            "FP_on_references": 15,
+            "FP_extra_detection_alerts": 189,
+            "FP_total": 204,
+            "FN": 126,
+            "TP": 1832
+          }
+        }
+      },
+      "simulated_125hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.8702611625947767,
+          "macro_f1": 0.7642389982369321,
+          "abnormal_sensitivity": 0.9341164453524005,
+          "abnormal_precision_including_extra_alerts": 0.9108565737051793,
+          "normal_specificity": 0.5697115384615384,
+          "confusion_counts": {
+            "TN": 237,
+            "FP_on_references": 7,
+            "FP_extra_detection_alerts": 172,
+            "FP_total": 179,
+            "FN": 129,
+            "TP": 1829
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.8402865571007164,
+          "macro_f1": 0.6872342445511765,
+          "abnormal_sensitivity": 0.9330949948927477,
+          "abnormal_precision_including_extra_alerts": 0.8804819277108433,
+          "normal_specificity": 0.40240963855421685,
+          "confusion_counts": {
+            "TN": 167,
+            "FP_on_references": 77,
+            "FP_extra_detection_alerts": 171,
+            "FP_total": 248,
+            "FN": 131,
+            "TP": 1827
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.8661052631578947,
+          "macro_f1": 0.755093027358241,
+          "abnormal_sensitivity": 0.933605720122574,
+          "abnormal_precision_including_extra_alerts": 0.9067460317460317,
+          "normal_specificity": 0.5491606714628298,
+          "confusion_counts": {
+            "TN": 229,
+            "FP_on_references": 15,
+            "FP_extra_detection_alerts": 173,
+            "FP_total": 188,
+            "FN": 130,
+            "TP": 1828
+          }
+        }
+      }
+    },
+    {
+      "record": "220",
+      "support": {
+        "normal": 1947,
+        "abnormal": 94
+      },
+      "automatic_360hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.9392454679078883,
+          "macro_f1": 0.75907225052739,
+          "abnormal_sensitivity": 0.8085106382978723,
+          "abnormal_precision_including_extra_alerts": 0.4175824175824176,
+          "normal_specificity": 0.9455572675911659,
+          "confusion_counts": {
+            "TN": 1841,
+            "FP_on_references": 106,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 106,
+            "FN": 18,
+            "TP": 76
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9666829985301323,
+          "macro_f1": 0.8044688644688645,
+          "abnormal_sensitivity": 0.6063829787234043,
+          "abnormal_precision_including_extra_alerts": 0.6477272727272727,
+          "normal_specificity": 0.9840780688238315,
+          "confusion_counts": {
+            "TN": 1916,
+            "FP_on_references": 31,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 31,
+            "FN": 37,
+            "TP": 57
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.974032337089662,
+          "macro_f1": 0.849956654113698,
+          "abnormal_sensitivity": 0.7021276595744681,
+          "abnormal_precision_including_extra_alerts": 0.7252747252747253,
+          "normal_specificity": 0.9871597329224447,
+          "confusion_counts": {
+            "TN": 1922,
+            "FP_on_references": 25,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 25,
+            "FN": 28,
+            "TP": 66
+          }
+        }
+      },
+      "simulated_125hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.9559039686428221,
+          "macro_f1": 0.8023308367768596,
+          "abnormal_sensitivity": 0.8085106382978723,
+          "abnormal_precision_including_extra_alerts": 0.5135135135135135,
+          "normal_specificity": 0.963020030816641,
+          "confusion_counts": {
+            "TN": 1875,
+            "FP_on_references": 72,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 72,
+            "FN": 18,
+            "TP": 76
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9676629103380696,
+          "macro_f1": 0.8102197802197801,
+          "abnormal_sensitivity": 0.6170212765957447,
+          "abnormal_precision_including_extra_alerts": 0.6590909090909091,
+          "normal_specificity": 0.9845916795069337,
+          "confusion_counts": {
+            "TN": 1917,
+            "FP_on_references": 30,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 30,
+            "FN": 36,
+            "TP": 58
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.9769720725134737,
+          "macro_f1": 0.8641416494708114,
+          "abnormal_sensitivity": 0.7127659574468085,
+          "abnormal_precision_including_extra_alerts": 0.7701149425287356,
+          "normal_specificity": 0.9897277863379559,
+          "confusion_counts": {
+            "TN": 1927,
+            "FP_on_references": 20,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 20,
+            "FN": 27,
+            "TP": 67
+          }
+        }
+      }
+    },
+    {
+      "record": "223",
+      "support": {
+        "normal": 2038,
+        "abnormal": 560
+      },
+      "automatic_360hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.8285274894271434,
+          "macro_f1": 0.7834212558380593,
+          "abnormal_sensitivity": 0.8642857142857143,
+          "abnormal_precision_including_extra_alerts": 0.5667447306791569,
+          "normal_specificity": 0.8187163155316022,
+          "confusion_counts": {
+            "TN": 1671,
+            "FP_on_references": 367,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 370,
+            "FN": 76,
+            "TP": 484
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.7354863514033064,
+          "macro_f1": 0.6824464369878649,
+          "abnormal_sensitivity": 0.7589285714285714,
+          "abnormal_precision_including_extra_alerts": 0.434560327198364,
+          "normal_specificity": 0.7290543851053405,
+          "confusion_counts": {
+            "TN": 1488,
+            "FP_on_references": 550,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 553,
+            "FN": 135,
+            "TP": 425
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.7962322183775471,
+          "macro_f1": 0.7463975810700629,
+          "abnormal_sensitivity": 0.8196428571428571,
+          "abnormal_precision_including_extra_alerts": 0.5168918918918919,
+          "normal_specificity": 0.7898089171974523,
+          "confusion_counts": {
+            "TN": 1612,
+            "FP_on_references": 426,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 429,
+            "FN": 101,
+            "TP": 459
+          }
+        }
+      },
+      "simulated_125hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.8350634371395617,
+          "macro_f1": 0.7898929815196116,
+          "abnormal_sensitivity": 0.8625,
+          "abnormal_precision_including_extra_alerts": 0.578443113772455,
+          "normal_specificity": 0.8275355218030377,
+          "confusion_counts": {
+            "TN": 1689,
+            "FP_on_references": 349,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 352,
+            "FN": 77,
+            "TP": 483
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.7470203767781622,
+          "macro_f1": 0.692525353132923,
+          "abnormal_sensitivity": 0.7571428571428571,
+          "abnormal_precision_including_extra_alerts": 0.44820295983086683,
+          "normal_specificity": 0.7442430181283685,
+          "confusion_counts": {
+            "TN": 1519,
+            "FP_on_references": 519,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 522,
+            "FN": 136,
+            "TP": 424
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.7985390234525183,
+          "macro_f1": 0.7475430849250922,
+          "abnormal_sensitivity": 0.8107142857142857,
+          "abnormal_precision_including_extra_alerts": 0.5206422018348624,
+          "normal_specificity": 0.7951984321411073,
+          "confusion_counts": {
+            "TN": 1623,
+            "FP_on_references": 415,
+            "FP_extra_detection_alerts": 3,
+            "FP_total": 418,
+            "FN": 106,
+            "TP": 454
+          }
+        }
+      }
+    },
+    {
+      "record": "230",
+      "support": {
+        "normal": 2247,
+        "abnormal": 1
+      },
+      "automatic_360hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.9443950177935944,
+          "macro_f1": 0.4935686827198786,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.007936507936507936,
+          "normal_specificity": 0.9443702714730752,
+          "confusion_counts": {
+            "TN": 2122,
+            "FP_on_references": 125,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 125,
+            "FN": 0,
+            "TP": 1
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9777580071174378,
+          "macro_f1": 0.5136052066745136,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.0196078431372549,
+          "normal_specificity": 0.9777481085892301,
+          "confusion_counts": {
+            "TN": 2197,
+            "FP_on_references": 50,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 50,
+            "FN": 0,
+            "TP": 1
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.9862099644128114,
+          "macro_f1": 0.5268300300789658,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.03125,
+          "normal_specificity": 0.9862038273253226,
+          "confusion_counts": {
+            "TN": 2216,
+            "FP_on_references": 31,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 31,
+            "FN": 0,
+            "TP": 1
+          }
+        }
+      },
+      "simulated_125hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.9448398576512456,
+          "macro_f1": 0.49374886491591297,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.008,
+          "normal_specificity": 0.9448153093012907,
+          "confusion_counts": {
+            "TN": 2123,
+            "FP_on_references": 124,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 124,
+            "FN": 0,
+            "TP": 1
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9786476868327402,
+          "macro_f1": 0.5146018893387314,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.02040816326530612,
+          "normal_specificity": 0.9786381842456608,
+          "confusion_counts": {
+            "TN": 2199,
+            "FP_on_references": 48,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 48,
+            "FN": 0,
+            "TP": 1
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.9857651245551602,
+          "macro_f1": 0.5258259287578769,
+          "abnormal_sensitivity": 1.0,
+          "abnormal_precision_including_extra_alerts": 0.030303030303030304,
+          "normal_specificity": 0.9857587894971073,
+          "confusion_counts": {
+            "TN": 2215,
+            "FP_on_references": 32,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 32,
+            "FN": 0,
+            "TP": 1
+          }
+        }
+      }
+    },
+    {
+      "record": "103",
+      "support": {
+        "normal": 2076,
+        "abnormal": 2
+      },
+      "automatic_360hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.991869918699187,
+          "macro_f1": 0.49795918367346936,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.9928195308760173,
+          "confusion_counts": {
+            "TN": 2074,
+            "FP_on_references": 2,
+            "FP_extra_detection_alerts": 13,
+            "FP_total": 15,
+            "FN": 2,
+            "TP": 0
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9980750721847931,
+          "macro_f1": 0.4995183044315992,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.9990366088631984,
+          "confusion_counts": {
+            "TN": 2074,
+            "FP_on_references": 2,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 2,
+            "FN": 2,
+            "TP": 0
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.9980769230769231,
+          "macro_f1": 0.49951876804619827,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.9990375360923965,
+          "confusion_counts": {
+            "TN": 2076,
+            "FP_on_references": 0,
+            "FP_extra_detection_alerts": 2,
+            "FP_total": 2,
+            "FN": 2,
+            "TP": 0
+          }
+        }
+      },
+      "simulated_125hz": {
+        "Fusion": {
+          "accuracy_with_extra_abnormal_detections": 0.9909177820267686,
+          "macro_f1": 0.497719087635054,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.991866028708134,
+          "confusion_counts": {
+            "TN": 2073,
+            "FP_on_references": 3,
+            "FP_extra_detection_alerts": 14,
+            "FP_total": 17,
+            "FN": 2,
+            "TP": 0
+          }
+        },
+        "TCN": {
+          "accuracy_with_extra_abnormal_detections": 0.9980750721847931,
+          "macro_f1": 0.4995183044315992,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.9990366088631984,
+          "confusion_counts": {
+            "TN": 2074,
+            "FP_on_references": 2,
+            "FP_extra_detection_alerts": 0,
+            "FP_total": 2,
+            "FN": 2,
+            "TP": 0
+          }
+        },
+        "50_50_probability_ensemble": {
+          "accuracy_with_extra_abnormal_detections": 0.9985569985569985,
+          "macro_f1": 0.4996389891696751,
+          "abnormal_sensitivity": 0.0,
+          "abnormal_precision_including_extra_alerts": 0.0,
+          "normal_specificity": 0.9995185363505056,
+          "confusion_counts": {
+            "TN": 2076,
+            "FP_on_references": 0,
+            "FP_extra_detection_alerts": 1,
+            "FP_total": 1,
+            "FN": 2,
+            "TP": 0
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "This is MIT-BIH Normal-vs-Abnormal beat screening, not myocardial-infarction detection.",
+    "The five records were held aside from selecting the peak-refinement rule; the equal-weight ensemble was not tuned on them, but this remains an offline research evaluation.",
+    "125 Hz is simulated by downsampling and resampling public 360 Hz ECG; it is not a recording from the actual wristband.",
+    "Beat-level results do not establish clinical diagnosis, patient-level sensitivity, or safety."
+  ]
+}

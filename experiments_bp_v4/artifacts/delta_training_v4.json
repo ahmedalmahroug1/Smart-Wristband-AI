@@ -1,0 +1,51 @@
+{
+  "validation": {
+    "SBP": {
+      "existing_reference": {
+        "MAE_mmHg": 11.012151450354382,
+        "RMSE_mmHg": 14.287102479828544,
+        "bias_mmHg": -0.19007042353732595,
+        "error_std_mmHg": 14.28583810993318,
+        "within_5_mmHg_pct": 30.60168799346583,
+        "within_10_mmHg_pct": 54.56030492785189,
+        "within_15_mmHg_pct": 73.53661856792813
+      },
+      "refined_reference": {
+        "MAE_mmHg": 11.012151450354382,
+        "RMSE_mmHg": 14.287102479828544,
+        "bias_mmHg": -0.19007042353732595,
+        "error_std_mmHg": 14.28583810993318,
+        "within_5_mmHg_pct": 30.60168799346583,
+        "within_10_mmHg_pct": 54.56030492785189,
+        "within_15_mmHg_pct": 73.53661856792813
+      },
+      "self_weight": 0.0,
+      "delta_weight": 0.0,
+      "change_weight": 1.0
+    },
+    "DBP": {
+      "existing_reference": {
+        "MAE_mmHg": 6.5957410545770445,
+        "RMSE_mmHg": 8.50319748228163,
+        "bias_mmHg": -0.15369746296707112,
+        "error_std_mmHg": 8.501808308386995,
+        "within_5_mmHg_pct": 48.243942281513746,
+        "within_10_mmHg_pct": 77.56602232507487,
+        "within_15_mmHg_pct": 91.9684181867683
+      },
+      "refined_reference": {
+        "MAE_mmHg": 6.5957410545770445,
+        "RMSE_mmHg": 8.50319748228163,
+        "bias_mmHg": -0.15369746296707112,
+        "error_std_mmHg": 8.501808308386995,
+        "within_5_mmHg_pct": 48.243942281513746,
+        "within_10_mmHg_pct": 77.56602232507487,
+        "within_15_mmHg_pct": 91.9684181867683
+      },
+      "self_weight": 0.0,
+      "delta_weight": 0.0,
+      "change_weight": 1.0
+    }
+  },
+  "seconds": 47.18057469999985
+}

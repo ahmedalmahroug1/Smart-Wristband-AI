@@ -1,0 +1,389 @@
+{
+  "selected": "xqrs_quality",
+  "validation_records": [
+    [
+      "mitdb",
+      "104"
+    ],
+    [
+      "mitdb",
+      "106"
+    ],
+    [
+      "mitdb",
+      "118"
+    ],
+    [
+      "mitdb",
+      "203"
+    ],
+    [
+      "mitdb",
+      "208"
+    ],
+    [
+      "mitdb",
+      "209"
+    ],
+    [
+      "mitdb",
+      "232"
+    ],
+    [
+      "mitdb",
+      "234"
+    ],
+    [
+      "svdb_external",
+      "800"
+    ],
+    [
+      "svdb_external",
+      "806"
+    ],
+    [
+      "svdb_external",
+      "812"
+    ],
+    [
+      "svdb_external",
+      "825"
+    ],
+    [
+      "svdb_external",
+      "841"
+    ],
+    [
+      "svdb_external",
+      "847"
+    ],
+    [
+      "svdb_external",
+      "853"
+    ],
+    [
+      "svdb_external",
+      "859"
+    ],
+    [
+      "svdb_external",
+      "865"
+    ],
+    [
+      "svdb_external",
+      "871"
+    ],
+    [
+      "svdb_external",
+      "877"
+    ],
+    [
+      "svdb_external",
+      "883"
+    ],
+    [
+      "svdb_external",
+      "889"
+    ]
+  ],
+  "candidates": {
+    "cardia_agreement": {
+      "score": 0.9539726002536555,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.8573934837092732,
+          "precision": 0.9899299727993518,
+          "f1": 0.918907303446238,
+          "matched": 17105,
+          "references": 19950,
+          "detections": 17279
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.8340635268346112,
+          "precision": 0.9857605177993527,
+          "f1": 0.9035894393355088,
+          "matched": 1523,
+          "references": 1826,
+          "detections": 1545
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.99182895274411,
+          "precision": 0.999039780521262,
+          "f1": 0.9954213080024602,
+          "matched": 29132,
+          "references": 29372,
+          "detections": 29160
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9963194700036805,
+          "precision": 0.9996307237813885,
+          "f1": 0.9979723502304148,
+          "matched": 2707,
+          "references": 2717,
+          "detections": 2708
+        }
+      }
+    },
+    "cardia_quality": {
+      "score": 0.9866393189352838,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.996390977443609,
+          "precision": 0.9843517876597009,
+          "f1": 0.9903347947389398,
+          "matched": 19878,
+          "references": 19950,
+          "detections": 20194
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9868565169769989,
+          "precision": 0.9554612937433722,
+          "f1": 0.9709051724137931,
+          "matched": 1802,
+          "references": 1826,
+          "detections": 1886
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.9960506604929865,
+          "precision": 0.9852827265685515,
+          "f1": 0.9906374333361551,
+          "matched": 29256,
+          "references": 29372,
+          "detections": 29693
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9977916820022084,
+          "precision": 0.9915874177029993,
+          "f1": 0.9946798752522473,
+          "matched": 2711,
+          "references": 2717,
+          "detections": 2734
+        }
+      }
+    },
+    "cardia_union": {
+      "score": 0.9038977636838618,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9983959899749374,
+          "precision": 0.7144445640087521,
+          "f1": 0.8328838152585252,
+          "matched": 19918,
+          "references": 19950,
+          "detections": 27879
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9978094194961665,
+          "precision": 0.7045630317092034,
+          "f1": 0.8259292837715322,
+          "matched": 1822,
+          "references": 1826,
+          "detections": 2586
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.9998297698488356,
+          "precision": 0.9483933473276279,
+          "f1": 0.9734325538226958,
+          "matched": 29367,
+          "references": 29372,
+          "detections": 30965
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9996319470003681,
+          "precision": 0.9675810473815462,
+          "f1": 0.9833454018826938,
+          "matched": 2716,
+          "references": 2717,
+          "detections": 2807
+        }
+      }
+    },
+    "xqrs_agreement": {
+      "score": 0.9770681182624482,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9237593984962406,
+          "precision": 0.9989159304027319,
+          "f1": 0.9598687465819422,
+          "matched": 18429,
+          "references": 19950,
+          "detections": 18449
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9085432639649507,
+          "precision": 0.9975947083583885,
+          "f1": 0.9509888220120378,
+          "matched": 1659,
+          "references": 1826,
+          "detections": 1663
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.997548685823233,
+          "precision": 0.9998634998634999,
+          "f1": 0.9987047515168042,
+          "matched": 29300,
+          "references": 29372,
+          "detections": 29304
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9974236290025764,
+          "precision": 1.0,
+          "f1": 0.9987101529390087,
+          "matched": 2710,
+          "references": 2717,
+          "detections": 2710
+        }
+      }
+    },
+    "xqrs_quality": {
+      "score": 0.9874884229505361,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9780952380952381,
+          "precision": 0.9964763558369931,
+          "f1": 0.9872002428412425,
+          "matched": 19513,
+          "references": 19950,
+          "detections": 19582
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9419496166484118,
+          "precision": 0.9902130109383995,
+          "f1": 0.965478529329217,
+          "matched": 1720,
+          "references": 1826,
+          "detections": 1737
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.9981955603976577,
+          "precision": 0.9981955603976577,
+          "f1": 0.9981955603976577,
+          "matched": 29319,
+          "references": 29372,
+          "detections": 29372
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9985277880014722,
+          "precision": 0.9996315401621223,
+          "f1": 0.9990793592340269,
+          "matched": 2713,
+          "references": 2717,
+          "detections": 2714
+        }
+      }
+    },
+    "xqrs_union_corroborated": {
+      "score": 0.9872014346024418,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9954385964912281,
+          "precision": 0.9651535769828927,
+          "f1": 0.9800621823027192,
+          "matched": 19859,
+          "references": 19950,
+          "detections": 20576
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9934282584884995,
+          "precision": 0.951232302045097,
+          "f1": 0.9718724886150549,
+          "matched": 1814,
+          "references": 1826,
+          "detections": 1907
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.9997616777883699,
+          "precision": 0.9958288117200217,
+          "f1": 0.9977913693510023,
+          "matched": 29365,
+          "references": 29372,
+          "detections": 29488
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9988958410011042,
+          "precision": 0.9992636229749632,
+          "f1": 0.9990796981409903,
+          "matched": 2714,
+          "references": 2717,
+          "detections": 2716
+        }
+      }
+    },
+    "hybrid_quality": {
+      "score": 0.9869219802371988,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9956892230576441,
+          "precision": 0.9647401651287033,
+          "f1": 0.9799703996053281,
+          "matched": 19864,
+          "references": 19950,
+          "detections": 20590
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9945235487404163,
+          "precision": 0.9483028720626632,
+          "f1": 0.970863405506549,
+          "matched": 1816,
+          "references": 1826,
+          "detections": 1915
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.9997616777883699,
+          "precision": 0.9957950422191325,
+          "f1": 0.9977744176959277,
+          "matched": 29365,
+          "references": 29372,
+          "detections": 29489
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9988958410011042,
+          "precision": 0.9992636229749632,
+          "f1": 0.9990796981409903,
+          "matched": 2714,
+          "references": 2717,
+          "detections": 2716
+        }
+      }
+    },
+    "v2_primary": {
+      "score": 0.9858120649378812,
+      "metrics": {
+        "mitdb_whole": {
+          "sensitivity": 0.9967418546365915,
+          "precision": 0.9845034161798197,
+          "f1": 0.9905848361064062,
+          "matched": 19885,
+          "references": 19950,
+          "detections": 20198
+        },
+        "mitdb_windows": {
+          "sensitivity": 0.9945235487404163,
+          "precision": 0.9664715274081959,
+          "f1": 0.9802968960863697,
+          "matched": 1816,
+          "references": 1826,
+          "detections": 1879
+        },
+        "svdb_external_whole": {
+          "sensitivity": 0.995369739888329,
+          "precision": 0.9739814105340308,
+          "f1": 0.9845594301975114,
+          "matched": 29236,
+          "references": 29372,
+          "detections": 30017
+        },
+        "svdb_external_windows": {
+          "sensitivity": 0.9988958410011042,
+          "precision": 0.9769618430525558,
+          "f1": 0.9878070973612376,
+          "matched": 2714,
+          "references": 2717,
+          "detections": 2778
+        }
+      }
+    }
+  },
+  "selection": "equal macro F1 over MIT/SVDB and whole/window detection",
+  "seconds": 15.26492080000753
+}

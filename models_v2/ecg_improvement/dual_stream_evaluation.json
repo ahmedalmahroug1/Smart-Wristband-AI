@@ -1,0 +1,472 @@
+{
+  "mode": "RESEARCH_ONLY",
+  "confirmation_weights_sha256": "646e18ad376203282c2ceb50a051def003927d7e1c73b443413548cd5c4b4d9e",
+  "confirmation_counts_exactly_unchanged": true,
+  "preliminary_output_not_an_automatic_alert": true,
+  "historical_five_records": {
+    "confirmation": {
+      "strict_end_to_end_accuracy": 0.966740971912617,
+      "legacy_alert_accuracy": 0.9742102445118687,
+      "abnormal_sensitivity": 0.9059273422562142,
+      "abnormal_precision": 0.9821724709784412,
+      "normal_recall": 0.9907623947614593,
+      "macro_f1_strict": 0.9624436275993692,
+      "legacy_macro_f1": 0.9629434587881751,
+      "qrs_sensitivity": 0.9905972956031164,
+      "qrs_precision": 0.9956795679567957,
+      "counts": {
+        "TN": 8473,
+        "TP": 2369,
+        "FP": 4,
+        "FN": 216,
+        "missed_normal": 75,
+        "missed_abnormal": 30,
+        "extra_normal": 9,
+        "extra_abnormal": 39,
+        "matched": 11062,
+        "references": 11167,
+        "detections": 11110
+      }
+    },
+    "preliminary": {
+      "strict_end_to_end_accuracy": 0.9712556732223904,
+      "legacy_alert_accuracy": 0.9727272727272728,
+      "abnormal_sensitivity": 0.9066921606118546,
+      "abnormal_precision": 0.9745170571311138,
+      "normal_recall": 0.9989476145930777,
+      "macro_f1_strict": 0.9620545192524881,
+      "legacy_macro_f1": 0.9608938186054174,
+      "qrs_sensitivity": 0.999552252171577,
+      "qrs_precision": 0.9937678062678063,
+      "counts": {
+        "TN": 8543,
+        "TP": 2371,
+        "FP": 9,
+        "FN": 239,
+        "missed_normal": 0,
+        "missed_abnormal": 5,
+        "extra_normal": 17,
+        "extra_abnormal": 53,
+        "matched": 11162,
+        "references": 11167,
+        "detections": 11232
+      }
+    },
+    "confirmation_delay_seconds": {
+      "median": 12.025,
+      "p95": 14.2833,
+      "max": 15.7889
+    },
+    "preliminary_delay_seconds": {
+      "median": 1.2,
+      "p95": 1.6528,
+      "max": 2.2972
+    }
+  },
+  "historical_seven_records": {
+    "confirmation": {
+      "strict_end_to_end_accuracy": 0.8917006476373232,
+      "legacy_alert_accuracy": 0.9165664100096247,
+      "abnormal_sensitivity": 0.8983777165595347,
+      "abnormal_precision": 0.7355889724310777,
+      "normal_recall": 0.9659274846228553,
+      "macro_f1_strict": 0.8888514145625124,
+      "legacy_macro_f1": 0.8777547821100261,
+      "qrs_sensitivity": 0.974140690008321,
+      "qrs_precision": 0.9352876106194691,
+      "counts": {
+        "TN": 11935,
+        "TP": 2935,
+        "FP": 54,
+        "FN": 295,
+        "missed_normal": 367,
+        "missed_abnormal": 37,
+        "extra_normal": 52,
+        "extra_abnormal": 1001,
+        "matched": 15219,
+        "references": 15623,
+        "detections": 16272
+      }
+    },
+    "preliminary": {
+      "strict_end_to_end_accuracy": 0.906061701614847,
+      "legacy_alert_accuracy": 0.9230349675777225,
+      "abnormal_sensitivity": 0.9026629935720845,
+      "abnormal_precision": 0.7559600102537811,
+      "normal_recall": 0.9783101327290386,
+      "macro_f1_strict": 0.8979091942240081,
+      "legacy_macro_f1": 0.8868318195187128,
+      "qrs_sensitivity": 0.9869423286180631,
+      "qrs_precision": 0.94064177647633,
+      "counts": {
+        "TN": 12088,
+        "TP": 2949,
+        "FP": 74,
+        "FN": 308,
+        "missed_normal": 194,
+        "missed_abnormal": 10,
+        "extra_normal": 95,
+        "extra_abnormal": 878,
+        "matched": 15419,
+        "references": 15623,
+        "detections": 16392
+      }
+    },
+    "confirmation_delay_seconds": {
+      "median": 11.8917,
+      "p95": 14.3139,
+      "max": 16.2111
+    },
+    "preliminary_delay_seconds": {
+      "median": 1.2028,
+      "p95": 1.6611,
+      "max": 2.95
+    }
+  },
+  "packet_compute_seconds": {
+    "median": 0.030760799993004184,
+    "p95": 0.10666816499797277,
+    "max": 1.0142907000117702
+  },
+  "confirmation_records": {
+    "103": {
+      "strict_end_to_end_accuracy": 0.9903753609239654,
+      "legacy_alert_accuracy": 1.0,
+      "abnormal_sensitivity": 1.0,
+      "abnormal_precision": 1.0,
+      "normal_recall": 0.9903660886319846,
+      "macro_f1_strict": 0.9975798644724104,
+      "legacy_macro_f1": 1.0,
+      "qrs_sensitivity": 0.9903753609239654,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 2056,
+        "TP": 2,
+        "FP": 0,
+        "FN": 0,
+        "missed_normal": 20,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2058,
+        "references": 2078,
+        "detections": 2058
+      }
+    },
+    "119": {
+      "strict_end_to_end_accuracy": 0.7082066869300911,
+      "legacy_alert_accuracy": 0.7569843092231152,
+      "abnormal_sensitivity": 0.9932279909706546,
+      "abnormal_precision": 0.41044776119402987,
+      "normal_recall": 0.9258777633289987,
+      "macro_f1_strict": 0.7681210925520596,
+      "legacy_macro_f1": 0.704872589118249,
+      "qrs_sensitivity": 0.9409389197375063,
+      "qrs_precision": 0.7411530815109344,
+      "counts": {
+        "TN": 1424,
+        "TP": 440,
+        "FP": 0,
+        "FN": 0,
+        "missed_normal": 114,
+        "missed_abnormal": 3,
+        "extra_normal": 19,
+        "extra_abnormal": 632,
+        "matched": 1864,
+        "references": 1981,
+        "detections": 2515
+      }
+    },
+    "217": {
+      "strict_end_to_end_accuracy": 0.9340807174887893,
+      "legacy_alert_accuracy": 0.9366007194244604,
+      "abnormal_sensitivity": 0.9402451481103167,
+      "abnormal_precision": 0.9871313672922252,
+      "normal_recall": 0.9918032786885246,
+      "macro_f1_strict": 0.895234198765457,
+      "legacy_macro_f1": 0.8687589850902433,
+      "qrs_sensitivity": 0.989100817438692,
+      "qrs_precision": 0.9873073436083409,
+      "counts": {
+        "TN": 242,
+        "TP": 1841,
+        "FP": 2,
+        "FN": 93,
+        "missed_normal": 0,
+        "missed_abnormal": 24,
+        "extra_normal": 6,
+        "extra_abnormal": 22,
+        "matched": 2178,
+        "references": 2202,
+        "detections": 2206
+      }
+    },
+    "220": {
+      "strict_end_to_end_accuracy": 0.9764821166095051,
+      "legacy_alert_accuracy": 0.9857912787849094,
+      "abnormal_sensitivity": 0.6914893617021277,
+      "abnormal_precision": 1.0,
+      "normal_recall": 0.9902413970210581,
+      "macro_f1_strict": 0.9027840219666536,
+      "legacy_macro_f1": 0.9051088805416212,
+      "qrs_sensitivity": 0.9902008819206272,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 1928,
+        "TP": 65,
+        "FP": 0,
+        "FN": 28,
+        "missed_normal": 19,
+        "missed_abnormal": 1,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2021,
+        "references": 2041,
+        "detections": 2021
+      }
+    },
+    "222": {
+      "strict_end_to_end_accuracy": 0.7649346058677978,
+      "legacy_alert_accuracy": 0.8349376114081997,
+      "abnormal_sensitivity": 0.6028708133971292,
+      "abnormal_precision": 0.2490118577075099,
+      "normal_recall": 0.8993821712268314,
+      "macro_f1_strict": 0.6386698846875838,
+      "legacy_macro_f1": 0.6289306199418558,
+      "qrs_sensitivity": 0.9264646464646464,
+      "qrs_precision": 0.8662636947487722,
+      "counts": {
+        "TN": 2038,
+        "TP": 126,
+        "FP": 50,
+        "FN": 79,
+        "missed_normal": 178,
+        "missed_abnormal": 4,
+        "extra_normal": 24,
+        "extra_abnormal": 330,
+        "matched": 2293,
+        "references": 2475,
+        "detections": 2647
+      }
+    },
+    "223": {
+      "strict_end_to_end_accuracy": 0.9472880061115355,
+      "legacy_alert_accuracy": 0.9544933078393881,
+      "abnormal_sensitivity": 0.8214285714285714,
+      "abnormal_precision": 0.9603340292275574,
+      "normal_recall": 0.9911678115799804,
+      "macro_f1_strict": 0.9287776708373436,
+      "legacy_macro_f1": 0.9285363084973552,
+      "qrs_sensitivity": 0.9919168591224018,
+      "qrs_precision": 0.9922988063149788,
+      "counts": {
+        "TN": 2020,
+        "TP": 460,
+        "FP": 2,
+        "FN": 95,
+        "missed_normal": 16,
+        "missed_abnormal": 5,
+        "extra_normal": 3,
+        "extra_abnormal": 17,
+        "matched": 2577,
+        "references": 2598,
+        "detections": 2597
+      }
+    },
+    "230": {
+      "strict_end_to_end_accuracy": 0.9911032028469751,
+      "legacy_alert_accuracy": 1.0,
+      "abnormal_sensitivity": 1.0,
+      "abnormal_precision": 1.0,
+      "normal_recall": 0.991099243435692,
+      "macro_f1_strict": 0.997764863656683,
+      "legacy_macro_f1": 1.0,
+      "qrs_sensitivity": 0.9911032028469751,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 2227,
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "missed_normal": 20,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2228,
+        "references": 2248,
+        "detections": 2228
+      }
+    }
+  },
+  "preliminary_records": {
+    "103": {
+      "strict_end_to_end_accuracy": 0.9995187680461982,
+      "legacy_alert_accuracy": 0.9995187680461982,
+      "abnormal_sensitivity": 0.5,
+      "abnormal_precision": 1.0,
+      "normal_recall": 1.0,
+      "macro_f1_strict": 0.8332129384380769,
+      "legacy_macro_f1": 0.8332129384380769,
+      "qrs_sensitivity": 1.0,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 2076,
+        "TP": 1,
+        "FP": 0,
+        "FN": 1,
+        "missed_normal": 0,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2078,
+        "references": 2078,
+        "detections": 2078
+      }
+    },
+    "119": {
+      "strict_end_to_end_accuracy": 0.786317907444668,
+      "legacy_alert_accuracy": 0.8098937040065413,
+      "abnormal_sensitivity": 1.0,
+      "abnormal_precision": 0.4878854625550661,
+      "normal_recall": 0.982444733420026,
+      "macro_f1_strict": 0.8172187268689859,
+      "legacy_macro_f1": 0.7622458371229612,
+      "qrs_sensitivity": 0.9863705199394245,
+      "qrs_precision": 0.7949552481692432,
+      "counts": {
+        "TN": 1511,
+        "TP": 443,
+        "FP": 0,
+        "FN": 0,
+        "missed_normal": 27,
+        "missed_abnormal": 0,
+        "extra_normal": 39,
+        "extra_abnormal": 465,
+        "matched": 1954,
+        "references": 1981,
+        "detections": 2458
+      }
+    },
+    "217": {
+      "strict_end_to_end_accuracy": 0.9439964157706093,
+      "legacy_alert_accuracy": 0.9461158509205209,
+      "abnormal_sensitivity": 0.9519918283963228,
+      "abnormal_precision": 0.9862433862433863,
+      "normal_recall": 0.9959016393442623,
+      "macro_f1_strict": 0.9019332576033607,
+      "legacy_macro_f1": 0.8853975834173855,
+      "qrs_sensitivity": 0.9981834695731153,
+      "qrs_precision": 0.9865350089766607,
+      "counts": {
+        "TN": 243,
+        "TP": 1864,
+        "FP": 1,
+        "FN": 90,
+        "missed_normal": 0,
+        "missed_abnormal": 4,
+        "extra_normal": 5,
+        "extra_abnormal": 25,
+        "matched": 2198,
+        "references": 2202,
+        "detections": 2228
+      }
+    },
+    "220": {
+      "strict_end_to_end_accuracy": 0.9833414992650662,
+      "legacy_alert_accuracy": 0.9833414992650662,
+      "abnormal_sensitivity": 0.648936170212766,
+      "abnormal_precision": 0.9838709677419355,
+      "normal_recall": 0.9994863893168978,
+      "macro_f1_strict": 0.8866955340465275,
+      "legacy_macro_f1": 0.8866955340465275,
+      "qrs_sensitivity": 1.0,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 1946,
+        "TP": 61,
+        "FP": 1,
+        "FN": 33,
+        "missed_normal": 0,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2041,
+        "references": 2041,
+        "detections": 2041
+      }
+    },
+    "222": {
+      "strict_end_to_end_accuracy": 0.7546972860125261,
+      "legacy_alert_accuracy": 0.8239858906525573,
+      "abnormal_sensitivity": 0.645933014354067,
+      "abnormal_precision": 0.24107142857142858,
+      "normal_recall": 0.8976169461606355,
+      "macro_f1_strict": 0.6369864226055475,
+      "legacy_macro_f1": 0.624644687836059,
+      "qrs_sensitivity": 0.9305050505050505,
+      "qrs_precision": 0.8523316062176166,
+      "counts": {
+        "TN": 2034,
+        "TP": 135,
+        "FP": 65,
+        "FN": 69,
+        "missed_normal": 167,
+        "missed_abnormal": 5,
+        "extra_normal": 39,
+        "extra_abnormal": 360,
+        "matched": 2303,
+        "references": 2475,
+        "detections": 2702
+      }
+    },
+    "223": {
+      "strict_end_to_end_accuracy": 0.9397270659590599,
+      "legacy_alert_accuracy": 0.944021325209444,
+      "abnormal_sensitivity": 0.7928571428571428,
+      "abnormal_precision": 0.9347368421052632,
+      "normal_recall": 0.9985279685966634,
+      "macro_f1_strict": 0.9135093167701862,
+      "legacy_macro_f1": 0.9115560550291608,
+      "qrs_sensitivity": 0.9996150885296382,
+      "qrs_precision": 0.9848312476298824,
+      "counts": {
+        "TN": 2035,
+        "TP": 444,
+        "FP": 3,
+        "FN": 115,
+        "missed_normal": 0,
+        "missed_abnormal": 1,
+        "extra_normal": 12,
+        "extra_abnormal": 28,
+        "matched": 2597,
+        "references": 2598,
+        "detections": 2637
+      }
+    },
+    "230": {
+      "strict_end_to_end_accuracy": 0.998220640569395,
+      "legacy_alert_accuracy": 0.998220640569395,
+      "abnormal_sensitivity": 1.0,
+      "abnormal_precision": 0.2,
+      "normal_recall": 0.9982198486871384,
+      "macro_f1_strict": 0.6662212323682257,
+      "legacy_macro_f1": 0.6662212323682257,
+      "qrs_sensitivity": 1.0,
+      "qrs_precision": 1.0,
+      "counts": {
+        "TN": 2243,
+        "TP": 1,
+        "FP": 4,
+        "FN": 0,
+        "missed_normal": 0,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2248,
+        "references": 2248,
+        "detections": 2248
+      }
+    }
+  },
+  "note": "Replay of historical MIT-BIH records, not physical hardware or clinical validation"
+}

@@ -1,0 +1,486 @@
+{
+  "mode": "RESEARCH_EXPERIMENT_NOT_RELEASED",
+  "historical_five": {
+    "confirmation": {
+      "strict_end_to_end_accuracy": 0.9690213985137434,
+      "legacy_alert_accuracy": 0.9761840809383114,
+      "abnormal_sensitivity": 0.9380497131931166,
+      "abnormal_precision": 0.959327336722722,
+      "normal_recall": 0.9787184284377923,
+      "macro_f1_strict": 0.9656548102103423,
+      "legacy_macro_f1": 0.9665367357315884,
+      "qrs_sensitivity": 0.9883585564610011,
+      "qrs_precision": 0.9998188241688559,
+      "counts": {
+        "TN": 8370,
+        "TP": 2453,
+        "FP": 102,
+        "FN": 112,
+        "missed_normal": 80,
+        "missed_abnormal": 50,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 11037,
+        "references": 11167,
+        "detections": 11039
+      }
+    },
+    "rapid": {
+      "strict_end_to_end_accuracy": 0.976721282120154,
+      "legacy_alert_accuracy": 0.977616617423225,
+      "abnormal_sensitivity": 0.947227533460803,
+      "abnormal_precision": 0.9567400540749325,
+      "normal_recall": 0.9859681945743686,
+      "macro_f1_strict": 0.9691659544264253,
+      "legacy_macro_f1": 0.9686845793975363,
+      "qrs_sensitivity": 0.9968657652010388,
+      "qrs_precision": 0.9998203700377223,
+      "counts": {
+        "TN": 8432,
+        "TP": 2477,
+        "FP": 110,
+        "FN": 113,
+        "missed_normal": 10,
+        "missed_abnormal": 25,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 11132,
+        "references": 11167,
+        "detections": 11134
+      }
+    },
+    "confirmation_delay_seconds": {
+      "median": 12.0444,
+      "p95": 14.286380000000001,
+      "max": 18.0556
+    },
+    "rapid_delay_seconds": {
+      "median": 1.1944,
+      "p95": 1.6444,
+      "max": 1.7222
+    },
+    "packet_compute_seconds": {
+      "median": 0.11774454999249429,
+      "p95": 0.41844005999882833,
+      "max": 2.6156404000066686
+    }
+  },
+  "historical_seven": {
+    "confirmation": {
+      "strict_end_to_end_accuracy": 0.948288,
+      "legacy_alert_accuracy": 0.955968,
+      "abnormal_sensitivity": 0.9424548515457606,
+      "abnormal_precision": 0.860296172115116,
+      "normal_recall": 0.9499838135318873,
+      "macro_f1_strict": 0.9342524434238769,
+      "legacy_macro_f1": 0.9356556299851324,
+      "qrs_sensitivity": 0.9887985662164757,
+      "qrs_precision": 0.9998705501618123,
+      "counts": {
+        "TN": 11738,
+        "TP": 3079,
+        "FP": 498,
+        "FN": 133,
+        "missed_normal": 120,
+        "missed_abnormal": 55,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 15448,
+        "references": 15623,
+        "detections": 15450
+      }
+    },
+    "rapid": {
+      "strict_end_to_end_accuracy": 0.955648,
+      "legacy_alert_accuracy": 0.956352,
+      "abnormal_sensitivity": 0.9516375880012243,
+      "abnormal_precision": 0.8557665840902835,
+      "normal_recall": 0.9568630624797669,
+      "macro_f1_strict": 0.9369627939033609,
+      "legacy_macro_f1": 0.9365756033687469,
+      "qrs_sensitivity": 0.9974396722780516,
+      "qrs_precision": 0.9998716714789863,
+      "counts": {
+        "TN": 11823,
+        "TP": 3109,
+        "FP": 522,
+        "FN": 129,
+        "missed_normal": 11,
+        "missed_abnormal": 29,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 15583,
+        "references": 15623,
+        "detections": 15585
+      }
+    },
+    "confirmation_delay_seconds": {
+      "median": 12.0611,
+      "p95": 14.384839999999999,
+      "max": 18.0556
+    },
+    "rapid_delay_seconds": {
+      "median": 1.1944,
+      "p95": 1.6444,
+      "max": 2.3389
+    },
+    "packet_compute_seconds": {
+      "median": 0.12102195000625215,
+      "p95": 0.42810791999800113,
+      "max": 2.6156404000066686
+    }
+  },
+  "per_record": {
+    "103": {
+      "confirmation": {
+        "TN": 2043,
+        "TP": 2,
+        "FP": 11,
+        "FN": 0,
+        "missed_normal": 22,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2056,
+        "references": 2078,
+        "detections": 2056
+      },
+      "rapid": {
+        "TN": 2062,
+        "TP": 1,
+        "FP": 12,
+        "FN": 1,
+        "missed_normal": 2,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2076,
+        "references": 2078,
+        "detections": 2076
+      },
+      "resolutions": {
+        "CONFIRMED": 2044,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 12
+      },
+      "unavailable": {},
+      "wall_seconds": 364.1453593000042,
+      "confirmation_delay": {
+        "median": 12.5889,
+        "p95": 14.4389,
+        "max": 15.0778
+      },
+      "rapid_delay": {
+        "median": 1.1833,
+        "p95": 1.6528,
+        "max": 1.7194
+      },
+      "compute": {
+        "median": 0.15942789999826346,
+        "p95": 0.46761722500014,
+        "max": 2.6156404000066686
+      }
+    },
+    "119": {
+      "confirmation": {
+        "TN": 1519,
+        "TP": 441,
+        "FP": 1,
+        "FN": 0,
+        "missed_normal": 18,
+        "missed_abnormal": 2,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 1961,
+        "references": 1981,
+        "detections": 1961
+      },
+      "rapid": {
+        "TN": 1534,
+        "TP": 442,
+        "FP": 4,
+        "FN": 0,
+        "missed_normal": 0,
+        "missed_abnormal": 1,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 1980,
+        "references": 1981,
+        "detections": 1980
+      },
+      "resolutions": {
+        "CONFIRMED": 1955,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 5
+      },
+      "unavailable": {},
+      "wall_seconds": 372.7602321000013,
+      "confirmation_delay": {
+        "median": 12.9833,
+        "p95": 14.8556,
+        "max": 16.0361
+      },
+      "rapid_delay": {
+        "median": 1.2,
+        "p95": 1.65,
+        "max": 2.3389
+      },
+      "compute": {
+        "median": 0.16143400000146357,
+        "p95": 0.48208617500495166,
+        "max": 2.283000700001139
+      }
+    },
+    "217": {
+      "confirmation": {
+        "TN": 187,
+        "TP": 1890,
+        "FP": 57,
+        "FN": 40,
+        "missed_normal": 0,
+        "missed_abnormal": 28,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 2174,
+        "references": 2202,
+        "detections": 2176
+      },
+      "rapid": {
+        "TN": 200,
+        "TP": 1899,
+        "FP": 44,
+        "FN": 51,
+        "missed_normal": 0,
+        "missed_abnormal": 8,
+        "extra_normal": 0,
+        "extra_abnormal": 2,
+        "matched": 2194,
+        "references": 2202,
+        "detections": 2196
+      },
+      "resolutions": {
+        "CONFIRMED": 2088,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 88
+      },
+      "unavailable": {},
+      "wall_seconds": 421.861086600009,
+      "confirmation_delay": {
+        "median": 12.1542,
+        "p95": 14.063875,
+        "max": 15.4333
+      },
+      "rapid_delay": {
+        "median": 1.2,
+        "p95": 1.6444,
+        "max": 1.7222
+      },
+      "compute": {
+        "median": 0.18177660000219475,
+        "p95": 0.5697981750017789,
+        "max": 2.532995799992932
+      }
+    },
+    "220": {
+      "confirmation": {
+        "TN": 1925,
+        "TP": 90,
+        "FP": 3,
+        "FN": 3,
+        "missed_normal": 19,
+        "missed_abnormal": 1,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2021,
+        "references": 2041,
+        "detections": 2021
+      },
+      "rapid": {
+        "TN": 1946,
+        "TP": 91,
+        "FP": 1,
+        "FN": 3,
+        "missed_normal": 0,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2041,
+        "references": 2041,
+        "detections": 2041
+      },
+      "resolutions": {
+        "CONFIRMED": 2017,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 4
+      },
+      "unavailable": {},
+      "wall_seconds": 241.0133407000103,
+      "confirmation_delay": {
+        "median": 12.7444,
+        "p95": 14.7139,
+        "max": 15.7778
+      },
+      "rapid_delay": {
+        "median": 1.2083,
+        "p95": 1.6556,
+        "max": 1.7083
+      },
+      "compute": {
+        "median": 0.0939862000013818,
+        "p95": 0.27808077498775674,
+        "max": 0.4339590000017779
+      }
+    },
+    "222": {
+      "confirmation": {
+        "TN": 1849,
+        "TP": 185,
+        "FP": 395,
+        "FN": 21,
+        "missed_normal": 22,
+        "missed_abnormal": 3,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2450,
+        "references": 2475,
+        "detections": 2450
+      },
+      "rapid": {
+        "TN": 1857,
+        "TP": 190,
+        "FP": 408,
+        "FN": 16,
+        "missed_normal": 1,
+        "missed_abnormal": 3,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2471,
+        "references": 2475,
+        "detections": 2471
+      },
+      "resolutions": {
+        "CONFIRMED": 2260,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 190
+      },
+      "unavailable": {},
+      "wall_seconds": 256.72904140000173,
+      "confirmation_delay": {
+        "median": 11.3264,
+        "p95": 13.933904999999998,
+        "max": 15.7028
+      },
+      "rapid_delay": {
+        "median": 1.1833,
+        "p95": 1.6389,
+        "max": 1.7
+      },
+      "compute": {
+        "median": 0.0994616500029224,
+        "p95": 0.30023367501053144,
+        "max": 0.5339099999982864
+      }
+    },
+    "223": {
+      "confirmation": {
+        "TN": 2011,
+        "TP": 470,
+        "FP": 8,
+        "FN": 69,
+        "missed_normal": 19,
+        "missed_abnormal": 21,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2558,
+        "references": 2598,
+        "detections": 2558
+      },
+      "rapid": {
+        "TN": 2019,
+        "TP": 485,
+        "FP": 11,
+        "FN": 58,
+        "missed_normal": 8,
+        "missed_abnormal": 17,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2573,
+        "references": 2598,
+        "detections": 2573
+      },
+      "resolutions": {
+        "CONFIRMED": 2509,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 44
+      },
+      "unavailable": {},
+      "wall_seconds": 274.1223011000111,
+      "confirmation_delay": {
+        "median": 11.0347,
+        "p95": 12.92024,
+        "max": 18.0556
+      },
+      "rapid_delay": {
+        "median": 1.1944,
+        "p95": 1.6427800000000004,
+        "max": 1.7056
+      },
+      "compute": {
+        "median": 0.10386304999701679,
+        "p95": 0.325531124995905,
+        "max": 0.47694150000461377
+      }
+    },
+    "230": {
+      "confirmation": {
+        "TN": 2204,
+        "TP": 1,
+        "FP": 23,
+        "FN": 0,
+        "missed_normal": 20,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2228,
+        "references": 2248,
+        "detections": 2228
+      },
+      "rapid": {
+        "TN": 2205,
+        "TP": 1,
+        "FP": 42,
+        "FN": 0,
+        "missed_normal": 0,
+        "missed_abnormal": 0,
+        "extra_normal": 0,
+        "extra_abnormal": 0,
+        "matched": 2248,
+        "references": 2248,
+        "detections": 2248
+      },
+      "resolutions": {
+        "CONFIRMED": 2182,
+        "EXPIRED_UNCONFIRMED": 9,
+        "REVISED": 46
+      },
+      "unavailable": {},
+      "wall_seconds": 217.2220246999932,
+      "confirmation_delay": {
+        "median": 11.9597,
+        "p95": 14.231375,
+        "max": 15.3333
+      },
+      "rapid_delay": {
+        "median": 1.1833,
+        "p95": 1.6351200000000004,
+        "max": 1.6944
+      },
+      "compute": {
+        "median": 0.08355419999861624,
+        "p95": 0.24498762499933946,
+        "max": 0.39811720000579953
+      }
+    }
+  },
+  "note": "Same one-second packets and reference definition as historical V2 (no unknown labels in this set)."
+}

@@ -1,0 +1,126 @@
+{
+  "records": [
+    {
+      "record": "222",
+      "support": {
+        "normal": 2266,
+        "abnormal": 209
+      },
+      "expert_center": {
+        "accuracy": 0.896969696969697,
+        "macro_f1": 0.7521073574968352,
+        "abnormal_sensitivity": 0.784688995215311,
+        "normal_specificity": 0.9073256840247131
+      },
+      "cardia_center_matched_only": {
+        "accuracy": 0.8947368421052632,
+        "macro_f1": 0.7588962841044247,
+        "abnormal_sensitivity": 0.8599033816425121,
+        "normal_specificity": 0.897923110914715
+      },
+      "cardia_center_fixed_delay_corrections": {
+        "peak_position_-5_samples": {
+          "accuracy": 0.7263157894736842,
+          "macro_f1": 0.5917730679559999,
+          "abnormal_sensitivity": 0.9082125603864735,
+          "normal_specificity": 0.7096774193548387
+        },
+        "peak_position_+5_samples": {
+          "accuracy": 0.7311740890688259,
+          "macro_f1": 0.5939193880168485,
+          "abnormal_sensitivity": 0.893719806763285,
+          "normal_specificity": 0.7163057887759611
+        }
+      },
+      "cardia_center_local_peak_refinement": {
+        "local_5_15Hz_abs_peak_channel_1": {
+          "metrics": {
+            "accuracy": 0.9,
+            "macro_f1": 0.7524237587810657,
+            "abnormal_sensitivity": 0.7632850241545893,
+            "normal_specificity": 0.9125055236411843
+          },
+          "median_signed_offset_ms": 0.0,
+          "median_absolute_offset_ms": 0.0
+        },
+        "local_5_15Hz_abs_peak_channel_2": {
+          "metrics": {
+            "accuracy": 0.8858299595141701,
+            "macro_f1": 0.7468968023255813,
+            "abnormal_sensitivity": 0.8647342995169082,
+            "normal_specificity": 0.8877596111356606
+          },
+          "median_signed_offset_ms": -5.555555555555555,
+          "median_absolute_offset_ms": 5.555555555555555
+        }
+      },
+      "cardia_matched_beats": 2470,
+      "cardia_signed_median_offset_ms": 0.0,
+      "cardia_median_absolute_offset_ms": 2.7777777777777777
+    },
+    {
+      "record": "119",
+      "support": {
+        "normal": 1538,
+        "abnormal": 443
+      },
+      "expert_center": {
+        "accuracy": 0.9979808177688037,
+        "macro_f1": 0.997097129660565,
+        "abnormal_sensitivity": 0.9977426636568849,
+        "normal_specificity": 0.9980494148244473
+      },
+      "cardia_center_matched_only": {
+        "accuracy": 0.5073195355880868,
+        "macro_f1": 0.5055352667382743,
+        "abnormal_sensitivity": 1.0,
+        "normal_specificity": 0.36540962288686607
+      },
+      "cardia_center_fixed_delay_corrections": {
+        "peak_position_-5_samples": {
+          "accuracy": 0.9974760222110045,
+          "macro_f1": 0.9963800967817031,
+          "abnormal_sensitivity": 1.0,
+          "normal_specificity": 0.9967490247074122
+        },
+        "peak_position_+5_samples": {
+          "accuracy": 0.93336698637052,
+          "macro_f1": 0.9126361114229357,
+          "abnormal_sensitivity": 0.9977426636568849,
+          "normal_specificity": 0.9148244473342002
+        }
+      },
+      "cardia_center_local_peak_refinement": {
+        "local_5_15Hz_abs_peak_channel_1": {
+          "metrics": {
+            "accuracy": 0.9979808177688037,
+            "macro_f1": 0.997097129660565,
+            "abnormal_sensitivity": 0.9977426636568849,
+            "normal_specificity": 0.9980494148244473
+          },
+          "median_signed_offset_ms": 0.0,
+          "median_absolute_offset_ms": 0.0
+        },
+        "local_5_15Hz_abs_peak_channel_2": {
+          "metrics": {
+            "accuracy": 0.5118626956082787,
+            "macro_f1": 0.5097514728873813,
+            "abnormal_sensitivity": 0.9977426636568849,
+            "normal_specificity": 0.3719115734720416
+          },
+          "median_signed_offset_ms": 13.88888888888889,
+          "median_absolute_offset_ms": 13.88888888888889
+        }
+      },
+      "cardia_matched_beats": 1981,
+      "cardia_signed_median_offset_ms": 13.88888888888889,
+      "cardia_median_absolute_offset_ms": 13.88888888888889
+    }
+  ],
+  "tested_peak_corrections_samples": [
+    -5,
+    5
+  ],
+  "purpose": "Test a fixed timing correction to Cardia peak positions.",
+  "note": "Two-record diagnostic only; it is not a final performance claim and no weights were trained on these records."
+}

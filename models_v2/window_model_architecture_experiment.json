@@ -1,0 +1,17 @@
+{
+  "experiment": "secondary LightGBM classifier on aggregated 8-second windows",
+  "goal": "Improve end-to-end window classification beyond max per-beat probability for the original LightGBM recipe retrained on two leads.",
+  "parent_model": "original_notebook_two_lead_retrain",
+  "training_split": "same subject-separated training and validation split as the production ECG model",
+  "training_windows": 6525,
+  "feature_note": "Window training features were aggregated from expert-marked train beats; validation features came from automatic dual-lead XQRS detections.",
+  "candidate_validation_pr_auc_average_precision": {
+    "compact": 0.4437,
+    "balanced": 0.4888,
+    "regularized": 0.4873
+  },
+  "validation_pr_auc_max_beat_probability_baseline": 0.55004397334206,
+  "decision": "Rejected. The window model did not improve validation PR-AUC over max-beat-probability aggregation.",
+  "full_test_evaluation_completed": false,
+  "test_note": "The candidate lost on validation. The held-out test report belongs to the selected beat-aggregation model; no test result was used to choose the candidate."
+}

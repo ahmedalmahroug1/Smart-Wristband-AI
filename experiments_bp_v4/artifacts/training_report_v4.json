@@ -1,0 +1,144 @@
+{
+  "mode": "RESEARCH_EXPERIMENT",
+  "train_subjects": 1035,
+  "validation_subjects": 258,
+  "train_rows": 15669,
+  "validation_rows": 3931,
+  "selected_dev": 20679,
+  "valid_dev": 19600,
+  "feature_count": 148,
+  "base": {
+    "SBP": {
+      "candidates": {
+        "hist": {
+          "score": 15.338703509850896,
+          "MAE": 13.204457524171627,
+          "range_macro_MAE": 23.875687452567973
+        },
+        "lgb": {
+          "score": 15.288793704993068,
+          "MAE": 13.176472968692043,
+          "range_macro_MAE": 23.73807665019716
+        },
+        "balanced": {
+          "score": 15.244327931843026,
+          "MAE": 13.434865585399494,
+          "range_macro_MAE": 22.482177317617147
+        }
+      },
+      "selected_blend": {
+        "hist": 0.3333333333333333,
+        "lgb": 0.3333333333333333,
+        "balanced": 0.3333333333333333
+      },
+      "validation": {
+        "MAE_mmHg": 13.132455364839174,
+        "RMSE_mmHg": 16.750054432545642,
+        "bias_mmHg": 1.0569148826854486,
+        "error_std_mmHg": 16.716675938236044,
+        "within_5_mmHg_pct": 23.887051640803865,
+        "within_10_mmHg_pct": 45.99338590689392,
+        "within_15_mmHg_pct": 64.36021368608496
+      },
+      "range_macro_MAE": 23.28220590125458
+    },
+    "DBP": {
+      "candidates": {
+        "hist": {
+          "score": 10.489180440612415,
+          "MAE": 8.277128576034736,
+          "range_macro_MAE": 19.337387898923136
+        },
+        "lgb": {
+          "score": 10.46734855477726,
+          "MAE": 8.264754667998753,
+          "range_macro_MAE": 19.27772410189128
+        },
+        "balanced": {
+          "score": 10.393981975953741,
+          "MAE": 8.452444796791857,
+          "range_macro_MAE": 18.16013069260127
+        }
+      },
+      "selected_blend": {
+        "hist": 0.5,
+        "balanced": 0.5
+      },
+      "validation": {
+        "MAE_mmHg": 8.287863830854626,
+        "RMSE_mmHg": 10.50059655104176,
+        "bias_mmHg": 0.8823889553086783,
+        "error_std_mmHg": 10.463456296047656,
+        "within_5_mmHg_pct": 38.514372933095906,
+        "within_10_mmHg_pct": 65.75934876621726,
+        "within_15_mmHg_pct": 84.66039175782244
+      },
+      "range_macro_MAE": 18.713547154138116
+    }
+  },
+  "calibration": {
+    "SBP": {
+      "offset_weight": 1.0,
+      "blend_pair": 0.75,
+      "uncalibrated_validation": {
+        "MAE_mmHg": 13.06997418497785,
+        "RMSE_mmHg": 16.68488149706601,
+        "bias_mmHg": 0.9989591435014605,
+        "error_std_mmHg": 16.654949750772303,
+        "within_5_mmHg_pct": 24.09474543969507,
+        "within_10_mmHg_pct": 46.31091750612578,
+        "within_15_mmHg_pct": 64.55213721753336
+      },
+      "classic_offset_validation": {
+        "MAE_mmHg": 13.894352097583443,
+        "RMSE_mmHg": 18.221497181194064,
+        "bias_mmHg": -0.7958540161935886,
+        "error_std_mmHg": 18.204108764484236,
+        "within_5_mmHg_pct": 24.584808058807514,
+        "within_10_mmHg_pct": 45.4124693710863,
+        "within_15_mmHg_pct": 63.68091478355568
+      },
+      "reference_assisted_validation": {
+        "MAE_mmHg": 11.012151450354382,
+        "RMSE_mmHg": 14.287102479828544,
+        "bias_mmHg": -0.19007042353732595,
+        "error_std_mmHg": 14.28583810993318,
+        "within_5_mmHg_pct": 30.60168799346583,
+        "within_10_mmHg_pct": 54.56030492785189,
+        "within_15_mmHg_pct": 73.53661856792813
+      }
+    },
+    "DBP": {
+      "offset_weight": 0.8,
+      "blend_pair": 0.5,
+      "uncalibrated_validation": {
+        "MAE_mmHg": 8.258036816715466,
+        "RMSE_mmHg": 10.462783521344079,
+        "bias_mmHg": 0.8584178315874507,
+        "error_std_mmHg": 10.427509666306808,
+        "within_5_mmHg_pct": 38.306561393955896,
+        "within_10_mmHg_pct": 66.02232507487068,
+        "within_15_mmHg_pct": 85.02586441600872
+      },
+      "classic_offset_validation": {
+        "MAE_mmHg": 7.876766131818042,
+        "RMSE_mmHg": 10.268118508306797,
+        "bias_mmHg": -0.4559563702872765,
+        "error_std_mmHg": 10.257990129115306,
+        "within_5_mmHg_pct": 41.056357201197926,
+        "within_10_mmHg_pct": 70.86849986387149,
+        "within_15_mmHg_pct": 86.16934386060441
+      },
+      "reference_assisted_validation": {
+        "MAE_mmHg": 6.5957410545770445,
+        "RMSE_mmHg": 8.50319748228163,
+        "bias_mmHg": -0.15369746296707112,
+        "error_std_mmHg": 8.501808308386995,
+        "within_5_mmHg_pct": 48.243942281513746,
+        "within_10_mmHg_pct": 77.56602232507487,
+        "within_15_mmHg_pct": 91.9684181867683
+      }
+    }
+  },
+  "seconds": 338.8637819999999
+}

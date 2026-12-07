@@ -1,0 +1,163 @@
+{
+  "records": [
+    {
+      "record": "222",
+      "support": {
+        "normal": 2265,
+        "abnormal": 209
+      },
+      "exact_reference_center": {
+        "accuracy": 0.896928051738076,
+        "macro_f1": 0.7520939800651919,
+        "abnormal_sensitivity": 0.784688995215311,
+        "normal_specificity": 0.9072847682119205
+      },
+      "fixed_center_jitter_sweep": {
+        "+0_samples": {
+          "accuracy": 0.896928051738076,
+          "macro_f1": 0.7520939800651919,
+          "abnormal_sensitivity": 0.784688995215311,
+          "normal_specificity": 0.9072847682119205
+        },
+        "+5_samples": {
+          "accuracy": 0.7477768795472919,
+          "macro_f1": 0.6083874077268461,
+          "abnormal_sensitivity": 0.8947368421052632,
+          "normal_specificity": 0.7342163355408389
+        },
+        "-5_samples": {
+          "accuracy": 0.7534357316087308,
+          "macro_f1": 0.6148600711511272,
+          "abnormal_sensitivity": 0.9090909090909091,
+          "normal_specificity": 0.7390728476821192
+        },
+        "+10_samples": {
+          "accuracy": 0.8346806790622474,
+          "macro_f1": 0.6897253920725378,
+          "abnormal_sensitivity": 0.8947368421052632,
+          "normal_specificity": 0.8291390728476821
+        },
+        "-10_samples": {
+          "accuracy": 0.872271624898949,
+          "macro_f1": 0.7286109232693994,
+          "abnormal_sensitivity": 0.8564593301435407,
+          "normal_specificity": 0.8737306843267109
+        },
+        "+20_samples": {
+          "accuracy": 0.8257881972514147,
+          "macro_f1": 0.6789960222738216,
+          "abnormal_sensitivity": 0.8851674641148325,
+          "normal_specificity": 0.820309050772627
+        },
+        "-20_samples": {
+          "accuracy": 0.8827809215844786,
+          "macro_f1": 0.7390845813119595,
+          "abnormal_sensitivity": 0.8325358851674641,
+          "normal_specificity": 0.8874172185430463
+        },
+        "+40_samples": {
+          "accuracy": 0.7841552142279709,
+          "macro_f1": 0.6335607775262948,
+          "abnormal_sensitivity": 0.84688995215311,
+          "normal_specificity": 0.7783664459161148
+        },
+        "-40_samples": {
+          "accuracy": 0.8916734033953112,
+          "macro_f1": 0.7458478994173566,
+          "abnormal_sensitivity": 0.7942583732057417,
+          "normal_specificity": 0.9006622516556292
+        }
+      },
+      "cardia_lead2_auto_center_matched": {
+        "accuracy": 0.8940986257073565,
+        "macro_f1": 0.7577718483971987,
+        "abnormal_sensitivity": 0.8516746411483254,
+        "normal_specificity": 0.8980132450331125
+      },
+      "cardia_matches": 2469,
+      "cardia_offset_median_abs_ms": 2.7777777777777777,
+      "cardia_offset_p95_abs_ms": 5.555555555555555,
+      "auto_prediction_agreement_with_exact": 0.9594977723774808
+    },
+    {
+      "record": "119",
+      "support": {
+        "normal": 1538,
+        "abnormal": 443
+      },
+      "exact_reference_center": {
+        "accuracy": 0.9979808177688037,
+        "macro_f1": 0.997097129660565,
+        "abnormal_sensitivity": 0.9977426636568849,
+        "normal_specificity": 0.9980494148244473
+      },
+      "fixed_center_jitter_sweep": {
+        "+0_samples": {
+          "accuracy": 0.9979808177688037,
+          "macro_f1": 0.997097129660565,
+          "abnormal_sensitivity": 0.9977426636568849,
+          "normal_specificity": 0.9980494148244473
+        },
+        "+5_samples": {
+          "accuracy": 0.4936900555275114,
+          "macro_f1": 0.49254748724628244,
+          "abnormal_sensitivity": 0.9977426636568849,
+          "normal_specificity": 0.34850455136540964
+        },
+        "-5_samples": {
+          "accuracy": 0.5047955577990914,
+          "macro_f1": 0.5030322697949103,
+          "abnormal_sensitivity": 0.9954853273137697,
+          "normal_specificity": 0.3634590377113134
+        },
+        "+10_samples": {
+          "accuracy": 0.9495204442200909,
+          "macro_f1": 0.9323972000633372,
+          "abnormal_sensitivity": 0.9977426636568849,
+          "normal_specificity": 0.9356306892067621
+        },
+        "-10_samples": {
+          "accuracy": 0.9146895507319536,
+          "macro_f1": 0.8907053036765423,
+          "abnormal_sensitivity": 0.9977426636568849,
+          "normal_specificity": 0.8907672301690507
+        },
+        "+20_samples": {
+          "accuracy": 0.9167087329631499,
+          "macro_f1": 0.8929015516029626,
+          "abnormal_sensitivity": 0.9954853273137697,
+          "normal_specificity": 0.8940182054616385
+        },
+        "-20_samples": {
+          "accuracy": 0.8944977284199899,
+          "macro_f1": 0.8675160193592256,
+          "abnormal_sensitivity": 0.9909706546275395,
+          "normal_specificity": 0.8667100130039012
+        },
+        "+40_samples": {
+          "accuracy": 0.8435133770822817,
+          "macro_f1": 0.813831593243358,
+          "abnormal_sensitivity": 0.9932279909706546,
+          "normal_specificity": 0.8003901170351105
+        },
+        "-40_samples": {
+          "accuracy": 0.8440181726400807,
+          "macro_f1": 0.8128902456581804,
+          "abnormal_sensitivity": 0.9751693002257337,
+          "normal_specificity": 0.8062418725617685
+        }
+      },
+      "cardia_lead2_auto_center_matched": {
+        "accuracy": 0.5073195355880868,
+        "macro_f1": 0.5055352667382743,
+        "abnormal_sensitivity": 1.0,
+        "normal_specificity": 0.36540962288686607
+      },
+      "cardia_matches": 1981,
+      "cardia_offset_median_abs_ms": 13.88888888888889,
+      "cardia_offset_p95_abs_ms": 16.666666666666668,
+      "auto_prediction_agreement_with_exact": 0.508329126703685
+    }
+  ],
+  "note": "Diagnostic only; this sensitivity check does not train or tune on the held-out test records."
+}

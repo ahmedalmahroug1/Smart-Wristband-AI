@@ -1,0 +1,1212 @@
+{
+  "mode": "RESEARCH_EXPERIMENT",
+  "new_blind": {
+    "requested_windows": 1440,
+    "requested_subjects": 144,
+    "common_windows": 1365,
+    "common_subjects": 144,
+    "reference_scored_windows": 1221,
+    "reference_subjects": 144,
+    "coverage": {
+      "v2": 1365,
+      "v3": 1365,
+      "v4": 1365
+    },
+    "uncalibrated": {
+      "SBP": {
+        "v2": {
+          "MAE_mmHg": 17.122660541175616,
+          "RMSE_mmHg": 21.019356559499442,
+          "bias_mmHg": 8.875869112907594,
+          "error_std_mmHg": 19.053406458318815,
+          "within_5_mmHg_pct": 17.36263736263736,
+          "within_10_mmHg_pct": 35.311355311355314,
+          "within_15_mmHg_pct": 49.45054945054945,
+          "subject_macro_MAE_mmHg": 17.33180603018954,
+          "pressure_range_macro_MAE_mmHg": 27.556490889418807
+        },
+        "v3": {
+          "MAE_mmHg": 13.778323617056515,
+          "RMSE_mmHg": 17.493954445178957,
+          "bias_mmHg": 0.06524794096276942,
+          "error_std_mmHg": 17.493832765754814,
+          "within_5_mmHg_pct": 23.516483516483515,
+          "within_10_mmHg_pct": 44.175824175824175,
+          "within_15_mmHg_pct": 62.34432234432234,
+          "subject_macro_MAE_mmHg": 14.015652666450208,
+          "pressure_range_macro_MAE_mmHg": 26.247927208067917
+        },
+        "v4": {
+          "MAE_mmHg": 13.216111481561338,
+          "RMSE_mmHg": 16.79352276568303,
+          "bias_mmHg": 0.04450566189010475,
+          "error_std_mmHg": 16.793463791832043,
+          "within_5_mmHg_pct": 23.589743589743588,
+          "within_10_mmHg_pct": 45.78754578754579,
+          "within_15_mmHg_pct": 64.98168498168498,
+          "subject_macro_MAE_mmHg": 13.440643675952641,
+          "pressure_range_macro_MAE_mmHg": 24.180220338299677
+        },
+        "v4_hybrid": {
+          "MAE_mmHg": 13.119938574314915,
+          "RMSE_mmHg": 16.671386016282504,
+          "bias_mmHg": 0.574459348520232,
+          "error_std_mmHg": 16.661485772907458,
+          "within_5_mmHg_pct": 22.857142857142858,
+          "within_10_mmHg_pct": 45.64102564102564,
+          "within_15_mmHg_pct": 66.37362637362637,
+          "subject_macro_MAE_mmHg": 13.33238244862654,
+          "pressure_range_macro_MAE_mmHg": 23.489508952692177
+        }
+      },
+      "DBP": {
+        "v2": {
+          "MAE_mmHg": 9.334120657072365,
+          "RMSE_mmHg": 11.516088669151397,
+          "bias_mmHg": -0.5699107711779428,
+          "error_std_mmHg": 11.501978088513845,
+          "within_5_mmHg_pct": 30.4029304029304,
+          "within_10_mmHg_pct": 60.879120879120876,
+          "within_15_mmHg_pct": 81.75824175824175,
+          "subject_macro_MAE_mmHg": 9.418342099305606,
+          "pressure_range_macro_MAE_mmHg": 17.180936697851728
+        },
+        "v3": {
+          "MAE_mmHg": 8.75396642171443,
+          "RMSE_mmHg": 10.905327268853803,
+          "bias_mmHg": -0.21102072952077533,
+          "error_std_mmHg": 10.9032854265363,
+          "within_5_mmHg_pct": 33.91941391941392,
+          "within_10_mmHg_pct": 64.61538461538461,
+          "within_15_mmHg_pct": 83.07692307692308,
+          "subject_macro_MAE_mmHg": 8.827720813709568,
+          "pressure_range_macro_MAE_mmHg": 15.02143235514778
+        },
+        "v4": {
+          "MAE_mmHg": 8.515863557036342,
+          "RMSE_mmHg": 10.61927146909843,
+          "bias_mmHg": -0.06857154422603239,
+          "error_std_mmHg": 10.619050074170024,
+          "within_5_mmHg_pct": 34.35897435897436,
+          "within_10_mmHg_pct": 65.78754578754578,
+          "within_15_mmHg_pct": 84.46886446886447,
+          "subject_macro_MAE_mmHg": 8.563701738050996,
+          "pressure_range_macro_MAE_mmHg": 14.313179940858058
+        },
+        "v4_hybrid": {
+          "MAE_mmHg": 8.467762401227283,
+          "RMSE_mmHg": 10.536922646272915,
+          "bias_mmHg": -0.02261613419150083,
+          "error_std_mmHg": 10.53689837494949,
+          "within_5_mmHg_pct": 34.65201465201465,
+          "within_10_mmHg_pct": 65.78754578754578,
+          "within_15_mmHg_pct": 84.61538461538461,
+          "subject_macro_MAE_mmHg": 8.51044000300599,
+          "pressure_range_macro_MAE_mmHg": 14.141498041916975
+        }
+      }
+    },
+    "one_reference": {
+      "SBP": {
+        "reference_only": {
+          "MAE_mmHg": 15.08289927990843,
+          "RMSE_mmHg": 20.83705536881333,
+          "bias_mmHg": -1.1987678378234776,
+          "error_std_mmHg": 20.802543885640347,
+          "within_5_mmHg_pct": 26.535626535626534,
+          "within_10_mmHg_pct": 46.51924651924652,
+          "within_15_mmHg_pct": 62.08026208026208,
+          "subject_macro_MAE_mmHg": 15.207189001315877,
+          "pressure_range_macro_MAE_mmHg": 22.531486676529273
+        },
+        "v2_classic_offset": {
+          "MAE_mmHg": 15.482807824168257,
+          "RMSE_mmHg": 21.14561992542146,
+          "bias_mmHg": -1.5863219409477054,
+          "error_std_mmHg": 21.0860338786138,
+          "within_5_mmHg_pct": 24.488124488124487,
+          "within_10_mmHg_pct": 45.61834561834562,
+          "within_15_mmHg_pct": 61.58886158886159,
+          "subject_macro_MAE_mmHg": 15.628619589030828,
+          "pressure_range_macro_MAE_mmHg": 22.760617233624828
+        },
+        "v3_classic_offset": {
+          "MAE_mmHg": 13.803816651869138,
+          "RMSE_mmHg": 19.04699235892876,
+          "bias_mmHg": -0.9785883415379739,
+          "error_std_mmHg": 19.021836998010908,
+          "within_5_mmHg_pct": 28.09172809172809,
+          "within_10_mmHg_pct": 49.549549549549546,
+          "within_15_mmHg_pct": 65.68386568386569,
+          "subject_macro_MAE_mmHg": 13.888460238614512,
+          "pressure_range_macro_MAE_mmHg": 20.534802108187808
+        },
+        "v2_uncalibrated": {
+          "MAE_mmHg": 17.074543750706027,
+          "RMSE_mmHg": 20.93395439860353,
+          "bias_mmHg": 8.740669608094972,
+          "error_std_mmHg": 19.02185957168586,
+          "within_5_mmHg_pct": 16.953316953316953,
+          "within_10_mmHg_pct": 35.13513513513514,
+          "within_15_mmHg_pct": 49.713349713349714,
+          "subject_macro_MAE_mmHg": 17.313658509737465,
+          "pressure_range_macro_MAE_mmHg": 27.61511670912262
+        },
+        "v3_uncalibrated": {
+          "MAE_mmHg": 13.679644520112612,
+          "RMSE_mmHg": 17.434222698155526,
+          "bias_mmHg": -0.003776324911577019,
+          "error_std_mmHg": 17.434222289171704,
+          "within_5_mmHg_pct": 23.996723996723997,
+          "within_10_mmHg_pct": 44.88124488124488,
+          "within_15_mmHg_pct": 62.73546273546273,
+          "subject_macro_MAE_mmHg": 13.938611688525562,
+          "pressure_range_macro_MAE_mmHg": 26.196119994661785
+        },
+        "v4_uncalibrated": {
+          "MAE_mmHg": 13.178030045443558,
+          "RMSE_mmHg": 16.74366494066017,
+          "bias_mmHg": 0.022270340440276547,
+          "error_std_mmHg": 16.743650130035245,
+          "within_5_mmHg_pct": 23.587223587223587,
+          "within_10_mmHg_pct": 45.94594594594595,
+          "within_15_mmHg_pct": 65.35626535626535,
+          "subject_macro_MAE_mmHg": 13.406870728351915,
+          "pressure_range_macro_MAE_mmHg": 24.164891057417947
+        },
+        "v4_reference_assisted": {
+          "MAE_mmHg": 10.488408299554042,
+          "RMSE_mmHg": 14.14750151209654,
+          "bias_mmHg": -0.6252115990844579,
+          "error_std_mmHg": 14.133679969885554,
+          "within_5_mmHg_pct": 32.514332514332516,
+          "within_10_mmHg_pct": 57.82145782145782,
+          "within_15_mmHg_pct": 77.72317772317773,
+          "subject_macro_MAE_mmHg": 10.507681253990201,
+          "pressure_range_macro_MAE_mmHg": 18.955514270559558
+        },
+        "v4_hybrid_uncalibrated": {
+          "MAE_mmHg": 13.076481341449753,
+          "RMSE_mmHg": 16.61210370444182,
+          "bias_mmHg": 0.5228920282148825,
+          "error_std_mmHg": 16.603872241557358,
+          "within_5_mmHg_pct": 22.85012285012285,
+          "within_10_mmHg_pct": 45.536445536445534,
+          "within_15_mmHg_pct": 66.58476658476658,
+          "subject_macro_MAE_mmHg": 13.294882100419708,
+          "pressure_range_macro_MAE_mmHg": 23.486743912878186
+        },
+        "v4_delta_reference": {
+          "MAE_mmHg": 10.488408299554042,
+          "RMSE_mmHg": 14.14750151209654,
+          "bias_mmHg": -0.6252115990844579,
+          "error_std_mmHg": 14.133679969885554,
+          "within_5_mmHg_pct": 32.514332514332516,
+          "within_10_mmHg_pct": 57.82145782145782,
+          "within_15_mmHg_pct": 77.72317772317773,
+          "subject_macro_MAE_mmHg": 10.507681253990201,
+          "pressure_range_macro_MAE_mmHg": 18.955514270559558
+        }
+      },
+      "DBP": {
+        "reference_only": {
+          "MAE_mmHg": 8.135885581593497,
+          "RMSE_mmHg": 11.097882054030782,
+          "bias_mmHg": -0.577504131280422,
+          "error_std_mmHg": 11.082845982126276,
+          "within_5_mmHg_pct": 42.997542997543,
+          "within_10_mmHg_pct": 70.27027027027027,
+          "within_15_mmHg_pct": 83.7018837018837,
+          "subject_macro_MAE_mmHg": 8.20057837680367,
+          "pressure_range_macro_MAE_mmHg": 10.482173160074387
+        },
+        "v2_classic_offset": {
+          "MAE_mmHg": 7.9782686307360215,
+          "RMSE_mmHg": 10.753860530643948,
+          "bias_mmHg": -0.5478389517791156,
+          "error_std_mmHg": 10.739897057023189,
+          "within_5_mmHg_pct": 45.29074529074529,
+          "within_10_mmHg_pct": 70.51597051597052,
+          "within_15_mmHg_pct": 84.52088452088452,
+          "subject_macro_MAE_mmHg": 8.007160970725128,
+          "pressure_range_macro_MAE_mmHg": 10.26034880451085
+        },
+        "v3_classic_offset": {
+          "MAE_mmHg": 7.899107181428998,
+          "RMSE_mmHg": 10.486746407227576,
+          "bias_mmHg": -0.8380660326516053,
+          "error_std_mmHg": 10.453205036466855,
+          "within_5_mmHg_pct": 42.83374283374283,
+          "within_10_mmHg_pct": 70.92547092547092,
+          "within_15_mmHg_pct": 85.42178542178543,
+          "subject_macro_MAE_mmHg": 7.936181889848579,
+          "pressure_range_macro_MAE_mmHg": 9.482693436003569
+        },
+        "v2_uncalibrated": {
+          "MAE_mmHg": 9.28434483788112,
+          "RMSE_mmHg": 11.51848612271469,
+          "bias_mmHg": -0.6180822899404834,
+          "error_std_mmHg": 11.501891011569915,
+          "within_5_mmHg_pct": 31.04013104013104,
+          "within_10_mmHg_pct": 61.34316134316135,
+          "within_15_mmHg_pct": 81.9000819000819,
+          "subject_macro_MAE_mmHg": 9.372010765514498,
+          "pressure_range_macro_MAE_mmHg": 17.119005946073816
+        },
+        "v3_uncalibrated": {
+          "MAE_mmHg": 8.696782380147162,
+          "RMSE_mmHg": 10.898912626809123,
+          "bias_mmHg": -0.2918481610350853,
+          "error_std_mmHg": 10.895004410174408,
+          "within_5_mmHg_pct": 34.80753480753481,
+          "within_10_mmHg_pct": 65.1105651105651,
+          "within_15_mmHg_pct": 83.2104832104832,
+          "subject_macro_MAE_mmHg": 8.767030712798903,
+          "pressure_range_macro_MAE_mmHg": 14.951773501231301
+        },
+        "v4_uncalibrated": {
+          "MAE_mmHg": 8.53096999112738,
+          "RMSE_mmHg": 10.676147246175537,
+          "bias_mmHg": -0.11829598961178596,
+          "error_std_mmHg": 10.675491842573965,
+          "within_5_mmHg_pct": 34.64373464373464,
+          "within_10_mmHg_pct": 66.01146601146601,
+          "within_15_mmHg_pct": 84.19328419328419,
+          "subject_macro_MAE_mmHg": 8.567566050565201,
+          "pressure_range_macro_MAE_mmHg": 14.304937574207841
+        },
+        "v4_reference_assisted": {
+          "MAE_mmHg": 6.316065340653005,
+          "RMSE_mmHg": 8.400176535331028,
+          "bias_mmHg": -0.4071840084271915,
+          "error_std_mmHg": 8.39030196167022,
+          "within_5_mmHg_pct": 50.941850941850944,
+          "within_10_mmHg_pct": 78.86977886977887,
+          "within_15_mmHg_pct": 91.31859131859132,
+          "subject_macro_MAE_mmHg": 6.282317116301063,
+          "pressure_range_macro_MAE_mmHg": 9.826923208959723
+        },
+        "v4_hybrid_uncalibrated": {
+          "MAE_mmHg": 8.475118337492942,
+          "RMSE_mmHg": 10.59036739817199,
+          "bias_mmHg": -0.08558688255129565,
+          "error_std_mmHg": 10.590021553981812,
+          "within_5_mmHg_pct": 34.88943488943489,
+          "within_10_mmHg_pct": 66.01146601146601,
+          "within_15_mmHg_pct": 84.43898443898445,
+          "subject_macro_MAE_mmHg": 8.508855212908237,
+          "pressure_range_macro_MAE_mmHg": 14.130654385532505
+        },
+        "v4_delta_reference": {
+          "MAE_mmHg": 6.316065340653005,
+          "RMSE_mmHg": 8.400176535331028,
+          "bias_mmHg": -0.4071840084271915,
+          "error_std_mmHg": 8.39030196167022,
+          "within_5_mmHg_pct": 50.941850941850944,
+          "within_10_mmHg_pct": 78.86977886977887,
+          "within_15_mmHg_pct": 91.31859131859132,
+          "subject_macro_MAE_mmHg": 6.282317116301063,
+          "pressure_range_macro_MAE_mmHg": 9.826923208959723
+        }
+      }
+    },
+    "three_reference_same_windows": {
+      "SBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 13.186537253661033,
+          "RMSE_mmHg": 16.78994303853429,
+          "bias_mmHg": 0.04217151294201655,
+          "error_std_mmHg": 16.78989007708872,
+          "within_5_mmHg_pct": 24.22293676312969,
+          "within_10_mmHg_pct": 46.30225080385852,
+          "within_15_mmHg_pct": 65.27331189710611,
+          "subject_macro_MAE_mmHg": 13.427888073791735,
+          "pressure_range_macro_MAE_mmHg": 24.447194916633663
+        },
+        "v4_one_reference_same_windows": {
+          "MAE_mmHg": 10.629086020108298,
+          "RMSE_mmHg": 14.427018691985015,
+          "bias_mmHg": -0.6013938565319917,
+          "error_std_mmHg": 14.414478615899036,
+          "within_5_mmHg_pct": 31.511254019292608,
+          "within_10_mmHg_pct": 57.663451232583064,
+          "within_15_mmHg_pct": 77.59914255091104,
+          "subject_macro_MAE_mmHg": 10.712303557910722,
+          "pressure_range_macro_MAE_mmHg": 19.855680497555714
+        },
+        "v4_three_references": {
+          "MAE_mmHg": 9.819230829290927,
+          "RMSE_mmHg": 12.929859061177726,
+          "bias_mmHg": -0.38378104581685524,
+          "error_std_mmHg": 12.924162156627077,
+          "within_5_mmHg_pct": 32.58306538049303,
+          "within_10_mmHg_pct": 60.9860664523044,
+          "within_15_mmHg_pct": 80.81457663451232,
+          "subject_macro_MAE_mmHg": 9.936411613050142,
+          "pressure_range_macro_MAE_mmHg": 18.91544618871907
+        },
+        "v4_delta_one_reference": {
+          "MAE_mmHg": 10.629086020108298,
+          "RMSE_mmHg": 14.427018691985015,
+          "bias_mmHg": -0.6013938565319917,
+          "error_std_mmHg": 14.414478615899036,
+          "within_5_mmHg_pct": 31.511254019292608,
+          "within_10_mmHg_pct": 57.663451232583064,
+          "within_15_mmHg_pct": 77.59914255091104,
+          "subject_macro_MAE_mmHg": 10.712303557910722,
+          "pressure_range_macro_MAE_mmHg": 19.855680497555714
+        },
+        "v4_delta_three_references": {
+          "MAE_mmHg": 9.819230829290927,
+          "RMSE_mmHg": 12.929859061177726,
+          "bias_mmHg": -0.38378104581685524,
+          "error_std_mmHg": 12.924162156627077,
+          "within_5_mmHg_pct": 32.58306538049303,
+          "within_10_mmHg_pct": 60.9860664523044,
+          "within_15_mmHg_pct": 80.81457663451232,
+          "subject_macro_MAE_mmHg": 9.936411613050142,
+          "pressure_range_macro_MAE_mmHg": 18.91544618871907
+        }
+      },
+      "DBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 8.494485280849359,
+          "RMSE_mmHg": 10.667169677819185,
+          "bias_mmHg": -0.1080331324698324,
+          "error_std_mmHg": 10.666622604070787,
+          "within_5_mmHg_pct": 35.155412647374064,
+          "within_10_mmHg_pct": 66.45230439442658,
+          "within_15_mmHg_pct": 84.13719185423365,
+          "subject_macro_MAE_mmHg": 8.543354212584692,
+          "pressure_range_macro_MAE_mmHg": 14.423762719724328
+        },
+        "v4_one_reference_same_windows": {
+          "MAE_mmHg": 6.377718160486997,
+          "RMSE_mmHg": 8.449207473934676,
+          "bias_mmHg": -0.4211686425112042,
+          "error_std_mmHg": 8.43870392371713,
+          "within_5_mmHg_pct": 50.69667738478027,
+          "within_10_mmHg_pct": 78.34941050375134,
+          "within_15_mmHg_pct": 91.63987138263666,
+          "subject_macro_MAE_mmHg": 6.383669725286506,
+          "pressure_range_macro_MAE_mmHg": 10.184178757460861
+        },
+        "v4_three_references": {
+          "MAE_mmHg": 5.559965360164203,
+          "RMSE_mmHg": 7.2571190481362375,
+          "bias_mmHg": -0.316483835500007,
+          "error_std_mmHg": 7.250214814796112,
+          "within_5_mmHg_pct": 54.87674169346195,
+          "within_10_mmHg_pct": 85.95927116827438,
+          "within_15_mmHg_pct": 94.96248660235798,
+          "subject_macro_MAE_mmHg": 5.5732485720252924,
+          "pressure_range_macro_MAE_mmHg": 9.44963398180828
+        },
+        "v4_delta_one_reference": {
+          "MAE_mmHg": 6.377718160486997,
+          "RMSE_mmHg": 8.449207473934676,
+          "bias_mmHg": -0.4211686425112042,
+          "error_std_mmHg": 8.43870392371713,
+          "within_5_mmHg_pct": 50.69667738478027,
+          "within_10_mmHg_pct": 78.34941050375134,
+          "within_15_mmHg_pct": 91.63987138263666,
+          "subject_macro_MAE_mmHg": 6.383669725286506,
+          "pressure_range_macro_MAE_mmHg": 10.184178757460861
+        },
+        "v4_delta_three_references": {
+          "MAE_mmHg": 5.559965360164203,
+          "RMSE_mmHg": 7.2571190481362375,
+          "bias_mmHg": -0.316483835500007,
+          "error_std_mmHg": 7.250214814796112,
+          "within_5_mmHg_pct": 54.87674169346195,
+          "within_10_mmHg_pct": 85.95927116827438,
+          "within_15_mmHg_pct": 94.96248660235798,
+          "subject_macro_MAE_mmHg": 5.5732485720252924,
+          "pressure_range_macro_MAE_mmHg": 9.44963398180828
+        }
+      }
+    },
+    "three_reference_scored_windows": 933,
+    "five_reference_same_windows": {
+      "SBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 13.130505806802757,
+          "RMSE_mmHg": 16.72079045952179,
+          "bias_mmHg": 0.45567345144735893,
+          "error_std_mmHg": 16.714580320692498,
+          "within_5_mmHg_pct": 23.410852713178297,
+          "within_10_mmHg_pct": 45.27131782945737,
+          "within_15_mmHg_pct": 66.66666666666666,
+          "subject_macro_MAE_mmHg": 13.590950897758816,
+          "pressure_range_macro_MAE_mmHg": 23.17879423749763
+        },
+        "v4_1_references": {
+          "MAE_mmHg": 10.556230297086946,
+          "RMSE_mmHg": 14.420171393017172,
+          "bias_mmHg": -0.849153575301541,
+          "error_std_mmHg": 14.395147835626538,
+          "within_5_mmHg_pct": 32.248062015503876,
+          "within_10_mmHg_pct": 58.6046511627907,
+          "within_15_mmHg_pct": 77.36434108527132,
+          "subject_macro_MAE_mmHg": 10.843989111632425,
+          "pressure_range_macro_MAE_mmHg": 19.297068706813175
+        },
+        "v4_3_references": {
+          "MAE_mmHg": 9.817929337179885,
+          "RMSE_mmHg": 12.964160695608134,
+          "bias_mmHg": -0.6162588211329258,
+          "error_std_mmHg": 12.949505303559926,
+          "within_5_mmHg_pct": 32.713178294573645,
+          "within_10_mmHg_pct": 61.70542635658914,
+          "within_15_mmHg_pct": 80.62015503875969,
+          "subject_macro_MAE_mmHg": 10.136076366504309,
+          "pressure_range_macro_MAE_mmHg": 18.547420838573373
+        },
+        "v4_5_references": {
+          "MAE_mmHg": 9.432898900158536,
+          "RMSE_mmHg": 12.489824602280338,
+          "bias_mmHg": -0.6423530835855126,
+          "error_std_mmHg": 12.473295519297835,
+          "within_5_mmHg_pct": 36.27906976744186,
+          "within_10_mmHg_pct": 62.01550387596899,
+          "within_15_mmHg_pct": 81.55038759689923,
+          "subject_macro_MAE_mmHg": 9.764093830726884,
+          "pressure_range_macro_MAE_mmHg": 17.892613984677407
+        },
+        "reference_only_5": {
+          "MAE_mmHg": 11.540585849277726,
+          "RMSE_mmHg": 15.193759459636437,
+          "bias_mmHg": -0.4719230127682148,
+          "error_std_mmHg": 15.186428651506962,
+          "within_5_mmHg_pct": 28.37209302325581,
+          "within_10_mmHg_pct": 53.17829457364341,
+          "within_15_mmHg_pct": 73.7984496124031,
+          "subject_macro_MAE_mmHg": 11.924701039888918,
+          "pressure_range_macro_MAE_mmHg": 20.226319731854332
+        },
+        "v3_classic_offset_5": {
+          "MAE_mmHg": 10.465280075573263,
+          "RMSE_mmHg": 13.931896649592463,
+          "bias_mmHg": -0.7094949353639679,
+          "error_std_mmHg": 13.913819072836134,
+          "within_5_mmHg_pct": 33.17829457364341,
+          "within_10_mmHg_pct": 59.379844961240316,
+          "within_15_mmHg_pct": 76.74418604651163,
+          "subject_macro_MAE_mmHg": 10.799358183280157,
+          "pressure_range_macro_MAE_mmHg": 17.170698322080906
+        }
+      },
+      "DBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 8.417172031510653,
+          "RMSE_mmHg": 10.599558488352999,
+          "bias_mmHg": -0.21053050454553765,
+          "error_std_mmHg": 10.59746748306745,
+          "within_5_mmHg_pct": 36.12403100775194,
+          "within_10_mmHg_pct": 67.13178294573643,
+          "within_15_mmHg_pct": 83.72093023255815,
+          "subject_macro_MAE_mmHg": 8.602062773919574,
+          "pressure_range_macro_MAE_mmHg": 14.215152365784002
+        },
+        "v4_1_references": {
+          "MAE_mmHg": 6.231507485322864,
+          "RMSE_mmHg": 8.392262460015466,
+          "bias_mmHg": -0.6013673150507761,
+          "error_std_mmHg": 8.37068853501153,
+          "within_5_mmHg_pct": 53.17829457364341,
+          "within_10_mmHg_pct": 78.29457364341084,
+          "within_15_mmHg_pct": 91.62790697674419,
+          "subject_macro_MAE_mmHg": 6.353157259642592,
+          "pressure_range_macro_MAE_mmHg": 10.230070464401196
+        },
+        "v4_3_references": {
+          "MAE_mmHg": 5.477487808195434,
+          "RMSE_mmHg": 7.24302849040065,
+          "bias_mmHg": -0.500581065693304,
+          "error_std_mmHg": 7.225709675140904,
+          "within_5_mmHg_pct": 56.74418604651162,
+          "within_10_mmHg_pct": 85.42635658914729,
+          "within_15_mmHg_pct": 94.88372093023256,
+          "subject_macro_MAE_mmHg": 5.628188238801866,
+          "pressure_range_macro_MAE_mmHg": 9.448844663584694
+        },
+        "v4_5_references": {
+          "MAE_mmHg": 5.3100824074138355,
+          "RMSE_mmHg": 7.030762024420904,
+          "bias_mmHg": -0.5405276007089949,
+          "error_std_mmHg": 7.009953249267138,
+          "within_5_mmHg_pct": 56.74418604651162,
+          "within_10_mmHg_pct": 86.51162790697674,
+          "within_15_mmHg_pct": 96.12403100775194,
+          "subject_macro_MAE_mmHg": 5.488561420546126,
+          "pressure_range_macro_MAE_mmHg": 9.300980265336598
+        },
+        "reference_only_5": {
+          "MAE_mmHg": 6.077691597881712,
+          "RMSE_mmHg": 8.21646265338476,
+          "bias_mmHg": -0.2875846053219986,
+          "error_std_mmHg": 8.211428233215482,
+          "within_5_mmHg_pct": 52.093023255813954,
+          "within_10_mmHg_pct": 83.25581395348837,
+          "within_15_mmHg_pct": 92.09302325581396,
+          "subject_macro_MAE_mmHg": 6.32716871547469,
+          "pressure_range_macro_MAE_mmHg": 9.841923540309363
+        },
+        "v3_classic_offset_5": {
+          "MAE_mmHg": 5.808201936770727,
+          "RMSE_mmHg": 7.684497489462225,
+          "bias_mmHg": -0.49055315140644834,
+          "error_std_mmHg": 7.668823851882142,
+          "within_5_mmHg_pct": 53.64341085271318,
+          "within_10_mmHg_pct": 83.56589147286822,
+          "within_15_mmHg_pct": 93.48837209302326,
+          "subject_macro_MAE_mmHg": 5.953427607126699,
+          "pressure_range_macro_MAE_mmHg": 8.341325662910815
+        }
+      }
+    },
+    "five_reference_scored_windows": 645,
+    "invalid_output_pairs_uncalibrated": {
+      "v2": 0,
+      "v3": 0,
+      "v4": 0,
+      "v4_hybrid": 0
+    },
+    "invalid_output_pairs_reference": {
+      "reference_only": 0,
+      "v2_classic_offset": 0,
+      "v3_classic_offset": 0,
+      "v2_uncalibrated": 0,
+      "v3_uncalibrated": 0,
+      "v4_uncalibrated": 0,
+      "v4_reference_assisted": 0,
+      "v4_hybrid_uncalibrated": 0,
+      "v4_delta_reference": 0
+    },
+    "note": "Same common windows for every method; one simulated reference per person excluded from scoring."
+  },
+  "blind_identity_protocol": {
+    "source_segments": 57600,
+    "identity_pool": 24000,
+    "eligible_sampled_subjects": 144,
+    "chosen_subjects": 144,
+    "excluded_overlap_subjects": 0,
+    "subject_overlap_after_filter": 0
+  },
+  "historical_aami": {
+    "requested_windows": 666,
+    "requested_subjects": 116,
+    "common_windows": 635,
+    "common_subjects": 116,
+    "reference_scored_windows": 519,
+    "reference_subjects": 115,
+    "coverage": {
+      "v2": 635,
+      "v3": 635,
+      "v4": 635
+    },
+    "uncalibrated": {
+      "SBP": {
+        "v2": {
+          "MAE_mmHg": 25.673512510166734,
+          "RMSE_mmHg": 31.746631730056333,
+          "bias_mmHg": -9.301951206369955,
+          "error_std_mmHg": 30.353291913038557,
+          "within_5_mmHg_pct": 9.291338582677165,
+          "within_10_mmHg_pct": 20.787401574803148,
+          "within_15_mmHg_pct": 32.125984251968504,
+          "subject_macro_MAE_mmHg": 25.713577068869036,
+          "pressure_range_macro_MAE_mmHg": 29.064921855623584
+        },
+        "v3": {
+          "MAE_mmHg": 23.919797432079385,
+          "RMSE_mmHg": 31.543950327139846,
+          "bias_mmHg": -15.782916601158604,
+          "error_std_mmHg": 27.31154235487147,
+          "within_5_mmHg_pct": 14.173228346456693,
+          "within_10_mmHg_pct": 28.661417322834648,
+          "within_15_mmHg_pct": 41.10236220472441,
+          "subject_macro_MAE_mmHg": 23.904080587017507,
+          "pressure_range_macro_MAE_mmHg": 26.329362310360725
+        },
+        "v4": {
+          "MAE_mmHg": 21.882378651567876,
+          "RMSE_mmHg": 29.114737619164018,
+          "bias_mmHg": -14.117000004830578,
+          "error_std_mmHg": 25.463272717708104,
+          "within_5_mmHg_pct": 15.905511811023624,
+          "within_10_mmHg_pct": 31.338582677165356,
+          "within_15_mmHg_pct": 45.98425196850393,
+          "subject_macro_MAE_mmHg": 21.87698032448908,
+          "pressure_range_macro_MAE_mmHg": 24.013867212434594
+        },
+        "v4_hybrid": {
+          "MAE_mmHg": 21.320968160662968,
+          "RMSE_mmHg": 28.578652959171098,
+          "bias_mmHg": -13.622018678003522,
+          "error_std_mmHg": 25.12329620286443,
+          "within_5_mmHg_pct": 16.850393700787404,
+          "within_10_mmHg_pct": 31.496062992125985,
+          "within_15_mmHg_pct": 47.71653543307087,
+          "subject_macro_MAE_mmHg": 21.32663078123885,
+          "pressure_range_macro_MAE_mmHg": 23.539236503325665
+        }
+      },
+      "DBP": {
+        "v2": {
+          "MAE_mmHg": 16.768452128256385,
+          "RMSE_mmHg": 21.221833156564774,
+          "bias_mmHg": -12.359541728245524,
+          "error_std_mmHg": 17.251316784316195,
+          "within_5_mmHg_pct": 20.0,
+          "within_10_mmHg_pct": 41.41732283464567,
+          "within_15_mmHg_pct": 54.48818897637795,
+          "subject_macro_MAE_mmHg": 16.68713531514187,
+          "pressure_range_macro_MAE_mmHg": 23.823211428788024
+        },
+        "v3": {
+          "MAE_mmHg": 14.680018784594052,
+          "RMSE_mmHg": 18.970144110209215,
+          "bias_mmHg": -10.127654770078378,
+          "error_std_mmHg": 16.040479307683235,
+          "within_5_mmHg_pct": 24.094488188976378,
+          "within_10_mmHg_pct": 45.196850393700785,
+          "within_15_mmHg_pct": 62.519685039370074,
+          "subject_macro_MAE_mmHg": 14.572411691530966,
+          "pressure_range_macro_MAE_mmHg": 21.201514731053503
+        },
+        "v4": {
+          "MAE_mmHg": 13.947882017902758,
+          "RMSE_mmHg": 18.02276435560756,
+          "bias_mmHg": -8.987578609021867,
+          "error_std_mmHg": 15.621890595072381,
+          "within_5_mmHg_pct": 23.62204724409449,
+          "within_10_mmHg_pct": 45.354330708661415,
+          "within_15_mmHg_pct": 63.46456692913386,
+          "subject_macro_MAE_mmHg": 13.833007765144595,
+          "pressure_range_macro_MAE_mmHg": 20.394495528002007
+        },
+        "v4_hybrid": {
+          "MAE_mmHg": 13.797913284150626,
+          "RMSE_mmHg": 17.943217268490955,
+          "bias_mmHg": -9.134654718653195,
+          "error_std_mmHg": 15.443999777106285,
+          "within_5_mmHg_pct": 23.1496062992126,
+          "within_10_mmHg_pct": 48.188976377952756,
+          "within_15_mmHg_pct": 64.7244094488189,
+          "subject_macro_MAE_mmHg": 13.644956155394777,
+          "pressure_range_macro_MAE_mmHg": 20.27545992465087
+        }
+      }
+    },
+    "one_reference": {
+      "SBP": {
+        "reference_only": {
+          "MAE_mmHg": 16.649987038320706,
+          "RMSE_mmHg": 25.581258599412067,
+          "bias_mmHg": 10.025535581175898,
+          "error_std_mmHg": 23.534855594215358,
+          "within_5_mmHg_pct": 33.71868978805395,
+          "within_10_mmHg_pct": 54.33526011560693,
+          "within_15_mmHg_pct": 66.47398843930635,
+          "subject_macro_MAE_mmHg": 14.959758059144322,
+          "pressure_range_macro_MAE_mmHg": 17.008960898782817
+        },
+        "v2_classic_offset": {
+          "MAE_mmHg": 17.34843202749548,
+          "RMSE_mmHg": 25.90142846851209,
+          "bias_mmHg": 9.705632231059393,
+          "error_std_mmHg": 24.01426034057409,
+          "within_5_mmHg_pct": 28.32369942196532,
+          "within_10_mmHg_pct": 50.67437379576107,
+          "within_15_mmHg_pct": 63.969171483622354,
+          "subject_macro_MAE_mmHg": 15.913572177848293,
+          "pressure_range_macro_MAE_mmHg": 17.289711584074066
+        },
+        "v3_classic_offset": {
+          "MAE_mmHg": 15.777803751923837,
+          "RMSE_mmHg": 23.1249202368114,
+          "bias_mmHg": 8.106455232508598,
+          "error_std_mmHg": 21.65750030641171,
+          "within_5_mmHg_pct": 31.984585741811177,
+          "within_10_mmHg_pct": 50.28901734104046,
+          "within_15_mmHg_pct": 63.39113680154143,
+          "subject_macro_MAE_mmHg": 15.05178610526307,
+          "pressure_range_macro_MAE_mmHg": 16.514750512915644
+        },
+        "v2_uncalibrated": {
+          "MAE_mmHg": 24.421514183681964,
+          "RMSE_mmHg": 30.52439422244111,
+          "bias_mmHg": -7.82771804909171,
+          "error_std_mmHg": 29.503651855167355,
+          "within_5_mmHg_pct": 10.789980732177264,
+          "within_10_mmHg_pct": 23.314065510597302,
+          "within_15_mmHg_pct": 34.8747591522158,
+          "subject_macro_MAE_mmHg": 24.58544662795086,
+          "pressure_range_macro_MAE_mmHg": 28.892717605671475
+        },
+        "v3_uncalibrated": {
+          "MAE_mmHg": 22.74968438088271,
+          "RMSE_mmHg": 30.445673996713456,
+          "bias_mmHg": -14.527706390626888,
+          "error_std_mmHg": 26.756023847759828,
+          "within_5_mmHg_pct": 15.992292870905588,
+          "within_10_mmHg_pct": 31.59922928709056,
+          "within_15_mmHg_pct": 44.3159922928709,
+          "subject_macro_MAE_mmHg": 22.74824360573652,
+          "pressure_range_macro_MAE_mmHg": 26.42673588740912
+        },
+        "v4_uncalibrated": {
+          "MAE_mmHg": 20.77816403162582,
+          "RMSE_mmHg": 27.973671144679766,
+          "bias_mmHg": -12.828959109854209,
+          "error_std_mmHg": 24.85848115771312,
+          "within_5_mmHg_pct": 18.11175337186898,
+          "within_10_mmHg_pct": 33.52601156069364,
+          "within_15_mmHg_pct": 48.747591522158,
+          "subject_macro_MAE_mmHg": 20.68670038585638,
+          "pressure_range_macro_MAE_mmHg": 23.962821378297548
+        },
+        "v4_reference_assisted": {
+          "MAE_mmHg": 13.175496797321669,
+          "RMSE_mmHg": 18.106133085445094,
+          "bias_mmHg": -3.3691773666301317,
+          "error_std_mmHg": 17.789904417394624,
+          "within_5_mmHg_pct": 30.057803468208093,
+          "within_10_mmHg_pct": 53.75722543352601,
+          "within_15_mmHg_pct": 68.59344894026975,
+          "subject_macro_MAE_mmHg": 12.851574951556774,
+          "pressure_range_macro_MAE_mmHg": 15.730426001389413
+        },
+        "v4_hybrid_uncalibrated": {
+          "MAE_mmHg": 20.21952640592447,
+          "RMSE_mmHg": 27.436296438649663,
+          "bias_mmHg": -12.322885085344844,
+          "error_std_mmHg": 24.51319778084544,
+          "within_5_mmHg_pct": 18.88246628131021,
+          "within_10_mmHg_pct": 32.947976878612714,
+          "within_15_mmHg_pct": 49.90366088631985,
+          "subject_macro_MAE_mmHg": 20.159060340255987,
+          "pressure_range_macro_MAE_mmHg": 23.459037365885138
+        },
+        "v4_delta_reference": {
+          "MAE_mmHg": 13.175496797321669,
+          "RMSE_mmHg": 18.106133085445094,
+          "bias_mmHg": -3.3691773666301317,
+          "error_std_mmHg": 17.789904417394624,
+          "within_5_mmHg_pct": 30.057803468208093,
+          "within_10_mmHg_pct": 53.75722543352601,
+          "within_15_mmHg_pct": 68.59344894026975,
+          "subject_macro_MAE_mmHg": 12.851574951556774,
+          "pressure_range_macro_MAE_mmHg": 15.730426001389413
+        }
+      },
+      "DBP": {
+        "reference_only": {
+          "MAE_mmHg": 10.951898047794925,
+          "RMSE_mmHg": 16.879571794989914,
+          "bias_mmHg": 7.189702188737041,
+          "error_std_mmHg": 15.271808223635107,
+          "within_5_mmHg_pct": 46.05009633911368,
+          "within_10_mmHg_pct": 66.28131021194605,
+          "within_15_mmHg_pct": 75.14450867052022,
+          "subject_macro_MAE_mmHg": 9.78046491094442,
+          "pressure_range_macro_MAE_mmHg": 9.620036415154319
+        },
+        "v2_classic_offset": {
+          "MAE_mmHg": 10.450842715108061,
+          "RMSE_mmHg": 16.098166566765315,
+          "bias_mmHg": 6.736886109089928,
+          "error_std_mmHg": 14.620715863611869,
+          "within_5_mmHg_pct": 49.32562620423892,
+          "within_10_mmHg_pct": 67.63005780346822,
+          "within_15_mmHg_pct": 76.10789980732177,
+          "subject_macro_MAE_mmHg": 9.335504017740433,
+          "pressure_range_macro_MAE_mmHg": 9.189708498725098
+        },
+        "v3_classic_offset": {
+          "MAE_mmHg": 10.053560240395987,
+          "RMSE_mmHg": 14.990233316164034,
+          "bias_mmHg": 5.655751832130428,
+          "error_std_mmHg": 13.882347283020529,
+          "within_5_mmHg_pct": 46.05009633911368,
+          "within_10_mmHg_pct": 66.08863198458575,
+          "within_15_mmHg_pct": 76.878612716763,
+          "subject_macro_MAE_mmHg": 9.226390897828283,
+          "pressure_range_macro_MAE_mmHg": 9.149919470510401
+        },
+        "v2_uncalibrated": {
+          "MAE_mmHg": 15.810419759849822,
+          "RMSE_mmHg": 20.086467450822465,
+          "bias_mmHg": -11.450411356973438,
+          "error_std_mmHg": 16.50315892212894,
+          "within_5_mmHg_pct": 21.19460500963391,
+          "within_10_mmHg_pct": 42.96724470134875,
+          "within_15_mmHg_pct": 57.61078998073218,
+          "subject_macro_MAE_mmHg": 15.892056238724724,
+          "pressure_range_macro_MAE_mmHg": 23.659925547812804
+        },
+        "v3_uncalibrated": {
+          "MAE_mmHg": 13.819454865426062,
+          "RMSE_mmHg": 17.967314062198042,
+          "bias_mmHg": -9.392074326683323,
+          "error_std_mmHg": 15.31709223226509,
+          "within_5_mmHg_pct": 26.011560693641616,
+          "within_10_mmHg_pct": 47.784200385356456,
+          "within_15_mmHg_pct": 65.70327552986512,
+          "subject_macro_MAE_mmHg": 13.865935359891337,
+          "pressure_range_macro_MAE_mmHg": 20.906500298409735
+        },
+        "v4_uncalibrated": {
+          "MAE_mmHg": 13.284980445356986,
+          "RMSE_mmHg": 17.176227862694095,
+          "bias_mmHg": -8.273972163334994,
+          "error_std_mmHg": 15.052049303385457,
+          "within_5_mmHg_pct": 24.470134874759154,
+          "within_10_mmHg_pct": 47.398843930635834,
+          "within_15_mmHg_pct": 65.89595375722543,
+          "subject_macro_MAE_mmHg": 13.336073367808911,
+          "pressure_range_macro_MAE_mmHg": 20.095390204052467
+        },
+        "v4_reference_assisted": {
+          "MAE_mmHg": 7.7560944149891755,
+          "RMSE_mmHg": 10.315371488111568,
+          "bias_mmHg": -0.6683055382977084,
+          "error_std_mmHg": 10.29369985210496,
+          "within_5_mmHg_pct": 45.472061657032754,
+          "within_10_mmHg_pct": 69.55684007707129,
+          "within_15_mmHg_pct": 85.35645472061657,
+          "subject_macro_MAE_mmHg": 7.498809455282347,
+          "pressure_range_macro_MAE_mmHg": 10.524371960222618
+        },
+        "v4_hybrid_uncalibrated": {
+          "MAE_mmHg": 13.09520507265172,
+          "RMSE_mmHg": 17.043845067953754,
+          "bias_mmHg": -8.39973210907319,
+          "error_std_mmHg": 14.830278324974765,
+          "within_5_mmHg_pct": 24.470134874759154,
+          "within_10_mmHg_pct": 50.28901734104046,
+          "within_15_mmHg_pct": 67.4373795761079,
+          "subject_macro_MAE_mmHg": 13.10281790729853,
+          "pressure_range_macro_MAE_mmHg": 19.915721611352357
+        },
+        "v4_delta_reference": {
+          "MAE_mmHg": 7.7560944149891755,
+          "RMSE_mmHg": 10.315371488111568,
+          "bias_mmHg": -0.6683055382977084,
+          "error_std_mmHg": 10.29369985210496,
+          "within_5_mmHg_pct": 45.472061657032754,
+          "within_10_mmHg_pct": 69.55684007707129,
+          "within_15_mmHg_pct": 85.35645472061657,
+          "subject_macro_MAE_mmHg": 7.498809455282347,
+          "pressure_range_macro_MAE_mmHg": 10.524371960222618
+        }
+      }
+    },
+    "three_reference_same_windows": {
+      "SBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 23.12085936979581,
+          "RMSE_mmHg": 29.580982734893357,
+          "bias_mmHg": -14.892099583833398,
+          "error_std_mmHg": 25.55894969569853,
+          "within_5_mmHg_pct": 14.432989690721648,
+          "within_10_mmHg_pct": 27.835051546391753,
+          "within_15_mmHg_pct": 41.23711340206185,
+          "subject_macro_MAE_mmHg": 23.513590805937255,
+          "pressure_range_macro_MAE_mmHg": 24.212421849113355
+        },
+        "v4_one_reference_same_windows": {
+          "MAE_mmHg": 14.146507974348848,
+          "RMSE_mmHg": 18.843261506632896,
+          "bias_mmHg": -4.7210117285796125,
+          "error_std_mmHg": 18.2422737745591,
+          "within_5_mmHg_pct": 26.46048109965636,
+          "within_10_mmHg_pct": 48.797250859106526,
+          "within_15_mmHg_pct": 64.60481099656357,
+          "subject_macro_MAE_mmHg": 14.204834947060332,
+          "pressure_range_macro_MAE_mmHg": 16.07033392208064
+        },
+        "v4_three_references": {
+          "MAE_mmHg": 15.492975629623745,
+          "RMSE_mmHg": 20.71068377344162,
+          "bias_mmHg": -8.396149501077659,
+          "error_std_mmHg": 18.93243502350005,
+          "within_5_mmHg_pct": 23.711340206185564,
+          "within_10_mmHg_pct": 43.6426116838488,
+          "within_15_mmHg_pct": 58.4192439862543,
+          "subject_macro_MAE_mmHg": 15.134713253093674,
+          "pressure_range_macro_MAE_mmHg": 16.797452357599227
+        },
+        "v4_delta_one_reference": {
+          "MAE_mmHg": 14.146507974348848,
+          "RMSE_mmHg": 18.843261506632896,
+          "bias_mmHg": -4.7210117285796125,
+          "error_std_mmHg": 18.2422737745591,
+          "within_5_mmHg_pct": 26.46048109965636,
+          "within_10_mmHg_pct": 48.797250859106526,
+          "within_15_mmHg_pct": 64.60481099656357,
+          "subject_macro_MAE_mmHg": 14.204834947060332,
+          "pressure_range_macro_MAE_mmHg": 16.07033392208064
+        },
+        "v4_delta_three_references": {
+          "MAE_mmHg": 15.492975629623745,
+          "RMSE_mmHg": 20.71068377344162,
+          "bias_mmHg": -8.396149501077659,
+          "error_std_mmHg": 18.93243502350005,
+          "within_5_mmHg_pct": 23.711340206185564,
+          "within_10_mmHg_pct": 43.6426116838488,
+          "within_15_mmHg_pct": 58.4192439862543,
+          "subject_macro_MAE_mmHg": 15.134713253093674,
+          "pressure_range_macro_MAE_mmHg": 16.797452357599227
+        }
+      },
+      "DBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 14.283935292365493,
+          "RMSE_mmHg": 17.904652328753684,
+          "bias_mmHg": -9.885242839849354,
+          "error_std_mmHg": 14.928447642362277,
+          "within_5_mmHg_pct": 21.993127147766323,
+          "within_10_mmHg_pct": 44.329896907216494,
+          "within_15_mmHg_pct": 61.855670103092784,
+          "subject_macro_MAE_mmHg": 14.295464491343228,
+          "pressure_range_macro_MAE_mmHg": 19.380244035619246
+        },
+        "v4_one_reference_same_windows": {
+          "MAE_mmHg": 7.813664511316953,
+          "RMSE_mmHg": 10.275487170920327,
+          "bias_mmHg": -1.517521318533029,
+          "error_std_mmHg": 10.16281288067167,
+          "within_5_mmHg_pct": 44.67353951890035,
+          "within_10_mmHg_pct": 67.0103092783505,
+          "within_15_mmHg_pct": 85.91065292096219,
+          "subject_macro_MAE_mmHg": 7.750301493591378,
+          "pressure_range_macro_MAE_mmHg": 10.184582492654544
+        },
+        "v4_three_references": {
+          "MAE_mmHg": 8.428790287828978,
+          "RMSE_mmHg": 11.423778167418927,
+          "bias_mmHg": -4.514365062445454,
+          "error_std_mmHg": 10.49396091575384,
+          "within_5_mmHg_pct": 44.329896907216494,
+          "within_10_mmHg_pct": 69.41580756013745,
+          "within_15_mmHg_pct": 81.78694158075601,
+          "subject_macro_MAE_mmHg": 8.028166568754214,
+          "pressure_range_macro_MAE_mmHg": 11.793516861721256
+        },
+        "v4_delta_one_reference": {
+          "MAE_mmHg": 7.813664511316953,
+          "RMSE_mmHg": 10.275487170920327,
+          "bias_mmHg": -1.517521318533029,
+          "error_std_mmHg": 10.16281288067167,
+          "within_5_mmHg_pct": 44.67353951890035,
+          "within_10_mmHg_pct": 67.0103092783505,
+          "within_15_mmHg_pct": 85.91065292096219,
+          "subject_macro_MAE_mmHg": 7.750301493591378,
+          "pressure_range_macro_MAE_mmHg": 10.184582492654544
+        },
+        "v4_delta_three_references": {
+          "MAE_mmHg": 8.428790287828978,
+          "RMSE_mmHg": 11.423778167418927,
+          "bias_mmHg": -4.514365062445454,
+          "error_std_mmHg": 10.49396091575384,
+          "within_5_mmHg_pct": 44.329896907216494,
+          "within_10_mmHg_pct": 69.41580756013745,
+          "within_15_mmHg_pct": 81.78694158075601,
+          "subject_macro_MAE_mmHg": 8.028166568754214,
+          "pressure_range_macro_MAE_mmHg": 11.793516861721256
+        }
+      }
+    },
+    "three_reference_scored_windows": 291,
+    "five_reference_same_windows": {
+      "SBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 24.27529611973982,
+          "RMSE_mmHg": 30.250066221465783,
+          "bias_mmHg": -16.52926614247465,
+          "error_std_mmHg": 25.33475611081162,
+          "within_5_mmHg_pct": 11.11111111111111,
+          "within_10_mmHg_pct": 22.22222222222222,
+          "within_15_mmHg_pct": 35.714285714285715,
+          "subject_macro_MAE_mmHg": 24.228416195763455,
+          "pressure_range_macro_MAE_mmHg": 24.44787720279911
+        },
+        "v4_1_references": {
+          "MAE_mmHg": 15.013386939199032,
+          "RMSE_mmHg": 19.31048793592688,
+          "bias_mmHg": -6.726087395610641,
+          "error_std_mmHg": 18.101234562045356,
+          "within_5_mmHg_pct": 19.841269841269842,
+          "within_10_mmHg_pct": 44.44444444444444,
+          "within_15_mmHg_pct": 61.111111111111114,
+          "subject_macro_MAE_mmHg": 14.802796310041392,
+          "pressure_range_macro_MAE_mmHg": 16.245113775189544
+        },
+        "v4_3_references": {
+          "MAE_mmHg": 17.71287985352205,
+          "RMSE_mmHg": 22.682814177310746,
+          "bias_mmHg": -11.284900524894203,
+          "error_std_mmHg": 19.67640920355266,
+          "within_5_mmHg_pct": 15.873015873015872,
+          "within_10_mmHg_pct": 34.92063492063492,
+          "within_15_mmHg_pct": 50.0,
+          "subject_macro_MAE_mmHg": 17.54581528822783,
+          "pressure_range_macro_MAE_mmHg": 18.297076461617447
+        },
+        "v4_5_references": {
+          "MAE_mmHg": 17.11487570585963,
+          "RMSE_mmHg": 21.93904353183388,
+          "bias_mmHg": -11.033376101962949,
+          "error_std_mmHg": 18.962759368940354,
+          "within_5_mmHg_pct": 19.047619047619047,
+          "within_10_mmHg_pct": 38.095238095238095,
+          "within_15_mmHg_pct": 55.55555555555556,
+          "subject_macro_MAE_mmHg": 16.798472073239658,
+          "pressure_range_macro_MAE_mmHg": 17.5060019013557
+        },
+        "reference_only_5": {
+          "MAE_mmHg": 16.39274461697934,
+          "RMSE_mmHg": 21.97090399240143,
+          "bias_mmHg": -9.603079884872598,
+          "error_std_mmHg": 19.761110266583614,
+          "within_5_mmHg_pct": 33.33333333333333,
+          "within_10_mmHg_pct": 42.857142857142854,
+          "within_15_mmHg_pct": 55.55555555555556,
+          "subject_macro_MAE_mmHg": 15.275297577765153,
+          "pressure_range_macro_MAE_mmHg": 16.052671539259336
+        },
+        "v3_classic_offset_5": {
+          "MAE_mmHg": 15.08188134052595,
+          "RMSE_mmHg": 20.708029146732528,
+          "bias_mmHg": -7.430602073900501,
+          "error_std_mmHg": 19.328958170612026,
+          "within_5_mmHg_pct": 30.952380952380953,
+          "within_10_mmHg_pct": 47.61904761904761,
+          "within_15_mmHg_pct": 59.523809523809526,
+          "subject_macro_MAE_mmHg": 14.29064600283709,
+          "pressure_range_macro_MAE_mmHg": 15.18151424481384
+        }
+      },
+      "DBP": {
+        "v4_uncalibrated": {
+          "MAE_mmHg": 15.155703002118377,
+          "RMSE_mmHg": 18.617273862966943,
+          "bias_mmHg": -11.552031517735319,
+          "error_std_mmHg": 14.599775816839166,
+          "within_5_mmHg_pct": 19.047619047619047,
+          "within_10_mmHg_pct": 42.857142857142854,
+          "within_15_mmHg_pct": 57.14285714285714,
+          "subject_macro_MAE_mmHg": 14.855743692368375,
+          "pressure_range_macro_MAE_mmHg": 19.44013047784907
+        },
+        "v4_1_references": {
+          "MAE_mmHg": 7.675735514848598,
+          "RMSE_mmHg": 9.814085718821133,
+          "bias_mmHg": -2.5926684881702817,
+          "error_std_mmHg": 9.465429129565004,
+          "within_5_mmHg_pct": 42.06349206349206,
+          "within_10_mmHg_pct": 67.46031746031747,
+          "within_15_mmHg_pct": 87.3015873015873,
+          "subject_macro_MAE_mmHg": 7.427221475076142,
+          "pressure_range_macro_MAE_mmHg": 9.103940776280183
+        },
+        "v4_3_references": {
+          "MAE_mmHg": 9.614228385273488,
+          "RMSE_mmHg": 12.382672075941418,
+          "bias_mmHg": -6.164355728221817,
+          "error_std_mmHg": 10.73924048507334,
+          "within_5_mmHg_pct": 34.92063492063492,
+          "within_10_mmHg_pct": 64.28571428571429,
+          "within_15_mmHg_pct": 77.77777777777779,
+          "subject_macro_MAE_mmHg": 9.215793751877964,
+          "pressure_range_macro_MAE_mmHg": 11.84148413571961
+        },
+        "v4_5_references": {
+          "MAE_mmHg": 9.412626394323047,
+          "RMSE_mmHg": 12.067994602499082,
+          "bias_mmHg": -6.21726323087831,
+          "error_std_mmHg": 10.343216697136127,
+          "within_5_mmHg_pct": 35.714285714285715,
+          "within_10_mmHg_pct": 64.28571428571429,
+          "within_15_mmHg_pct": 78.57142857142857,
+          "subject_macro_MAE_mmHg": 8.920508395070028,
+          "pressure_range_macro_MAE_mmHg": 11.482057303088084
+        },
+        "reference_only_5": {
+          "MAE_mmHg": 9.277576261612197,
+          "RMSE_mmHg": 12.47222122107106,
+          "bias_mmHg": -5.22134350032567,
+          "error_std_mmHg": 11.326688582235416,
+          "within_5_mmHg_pct": 39.682539682539684,
+          "within_10_mmHg_pct": 64.28571428571429,
+          "within_15_mmHg_pct": 76.98412698412699,
+          "subject_macro_MAE_mmHg": 8.60110690727119,
+          "pressure_range_macro_MAE_mmHg": 10.96152133532271
+        },
+        "v3_classic_offset_5": {
+          "MAE_mmHg": 8.724041603012026,
+          "RMSE_mmHg": 11.912629453042829,
+          "bias_mmHg": -4.681248592805865,
+          "error_std_mmHg": 10.954298338910466,
+          "within_5_mmHg_pct": 42.06349206349206,
+          "within_10_mmHg_pct": 72.22222222222221,
+          "within_15_mmHg_pct": 80.15873015873017,
+          "subject_macro_MAE_mmHg": 8.104113856250697,
+          "pressure_range_macro_MAE_mmHg": 9.598984641018392
+        }
+      }
+    },
+    "five_reference_scored_windows": 126,
+    "invalid_output_pairs_uncalibrated": {
+      "v2": 0,
+      "v3": 0,
+      "v4": 0,
+      "v4_hybrid": 0
+    },
+    "invalid_output_pairs_reference": {
+      "reference_only": 0,
+      "v2_classic_offset": 0,
+      "v3_classic_offset": 0,
+      "v2_uncalibrated": 0,
+      "v3_uncalibrated": 0,
+      "v4_uncalibrated": 0,
+      "v4_reference_assisted": 0,
+      "v4_hybrid_uncalibrated": 0,
+      "v4_delta_reference": 0
+    },
+    "note": "Same common windows for every method; one simulated reference per person excluded from scoring."
+  },
+  "checks": {
+    "SBP_uncalibrated": {
+      "passed": true,
+      "v3": 13.778323617056515,
+      "v4": 13.119938574314915,
+      "validation_selected_model": "v4_hybrid"
+    },
+    "SBP_reference": {
+      "passed": true,
+      "v3_offset": 13.803816651869138,
+      "v4_uncalibrated": 13.076481341449753,
+      "v4_reference": 10.488408299554042,
+      "validation_selected_model": "v4_delta_reference"
+    },
+    "DBP_uncalibrated": {
+      "passed": true,
+      "v3": 8.75396642171443,
+      "v4": 8.467762401227283,
+      "validation_selected_model": "v4_hybrid"
+    },
+    "DBP_reference": {
+      "passed": true,
+      "v3_offset": 7.899107181428998,
+      "v4_uncalibrated": 8.475118337492942,
+      "v4_reference": 6.316065340653005,
+      "validation_selected_model": "v4_delta_reference"
+    }
+  },
+  "old_v2_weights_match_backup": true,
+  "seconds": 134.8683999,
+  "note": "CalFree sample excludes all development and historical AAMI subjects; test labels used only for scoring or the explicitly simulated reference. Filtered hospital signals, not physical wrist clinical validation."
+}

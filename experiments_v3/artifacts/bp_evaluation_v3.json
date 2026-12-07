@@ -1,0 +1,155 @@
+{
+  "mode": "RESEARCH_EXPERIMENT_NOT_RELEASED",
+  "database": "PulseDB VitalDB supplementary subsets",
+  "dev_file": "VitalDB_CalBased_Test_Subset.mat",
+  "blind_file": "VitalDB_AAMI_Test_Subset.mat",
+  "development_pool_segments": 18000,
+  "max_segments_per_subject": 10,
+  "dev_attempted": 12763,
+  "dev_valid": 11974,
+  "train_subjects": 1035,
+  "validation_subjects": 258,
+  "blind_subjects": 116,
+  "removed_dev_subject_overlap": 0,
+  "subject_overlap_after_filter": 0,
+  "train_rows": 9591,
+  "validation_rows": 2383,
+  "test_attempted": 666,
+  "coverage_v2": 635,
+  "coverage_v3": 635,
+  "common_segments": 635,
+  "selection": {
+    "SBP": {
+      "selected": "histgradient",
+      "validation": {
+        "histgradient": {
+          "MAE_mmHg": 13.502288659369887,
+          "RMSE_mmHg": 17.105965127650848,
+          "bias_mmHg": 0.061614158400670124,
+          "error_std_mmHg": 17.105854162943498,
+          "within_5_mmHg_pct": 24.171212757028957,
+          "within_10_mmHg_pct": 44.77549307595468,
+          "within_15_mmHg_pct": 62.73604699958037
+        },
+        "lightgbm": {
+          "MAE_mmHg": 13.548325154244472,
+          "RMSE_mmHg": 17.159541160306635,
+          "bias_mmHg": -0.029369279879224053,
+          "error_std_mmHg": 17.15951602690638,
+          "within_5_mmHg_pct": 23.70960973562736,
+          "within_10_mmHg_pct": 44.313890054553084,
+          "within_15_mmHg_pct": 62.86193873268988
+        }
+      }
+    },
+    "DBP": {
+      "selected": "histgradient",
+      "validation": {
+        "histgradient": {
+          "MAE_mmHg": 8.44677267034206,
+          "RMSE_mmHg": 10.666597198577243,
+          "bias_mmHg": 0.2720982459624495,
+          "error_std_mmHg": 10.66312610547395,
+          "within_5_mmHg_pct": 36.088963491397394,
+          "within_10_mmHg_pct": 65.2958455728074,
+          "within_15_mmHg_pct": 84.8929920268569
+        },
+        "lightgbm": {
+          "MAE_mmHg": 8.504392756448052,
+          "RMSE_mmHg": 10.764484412248175,
+          "bias_mmHg": 0.23673377035839546,
+          "error_std_mmHg": 10.761880959363275,
+          "within_5_mmHg_pct": 36.550566512798994,
+          "within_10_mmHg_pct": 65.12798992866135,
+          "within_15_mmHg_pct": 84.3894250944188
+        }
+      }
+    }
+  },
+  "common_segment_test": {
+    "v2": {
+      "SBP": {
+        "MAE_mmHg": 25.673512510166734,
+        "RMSE_mmHg": 31.746631730056333,
+        "bias_mmHg": -9.301951206369955,
+        "error_std_mmHg": 30.353291913038557,
+        "within_5_mmHg_pct": 9.291338582677165,
+        "within_10_mmHg_pct": 20.787401574803148,
+        "within_15_mmHg_pct": 32.125984251968504
+      },
+      "DBP": {
+        "MAE_mmHg": 16.768452128256385,
+        "RMSE_mmHg": 21.221833156564774,
+        "bias_mmHg": -12.359541728245524,
+        "error_std_mmHg": 17.251316784316195,
+        "within_5_mmHg_pct": 20.0,
+        "within_10_mmHg_pct": 41.41732283464567,
+        "within_15_mmHg_pct": 54.48818897637795
+      }
+    },
+    "v3": {
+      "SBP": {
+        "MAE_mmHg": 23.919797432079385,
+        "RMSE_mmHg": 31.543950327139846,
+        "bias_mmHg": -15.782916601158604,
+        "error_std_mmHg": 27.31154235487147,
+        "within_5_mmHg_pct": 14.173228346456693,
+        "within_10_mmHg_pct": 28.661417322834648,
+        "within_15_mmHg_pct": 41.10236220472441
+      },
+      "DBP": {
+        "MAE_mmHg": 14.680018784594052,
+        "RMSE_mmHg": 18.970144110209215,
+        "bias_mmHg": -10.127654770078378,
+        "error_std_mmHg": 16.040479307683235,
+        "within_5_mmHg_pct": 24.094488188976378,
+        "within_10_mmHg_pct": 45.196850393700785,
+        "within_15_mmHg_pct": 62.519685039370074
+      }
+    }
+  },
+  "own_coverage_test": {
+    "v2": {
+      "SBP": {
+        "MAE_mmHg": 25.673512510166734,
+        "RMSE_mmHg": 31.746631730056333,
+        "bias_mmHg": -9.301951206369955,
+        "error_std_mmHg": 30.353291913038557,
+        "within_5_mmHg_pct": 9.291338582677165,
+        "within_10_mmHg_pct": 20.787401574803148,
+        "within_15_mmHg_pct": 32.125984251968504
+      },
+      "DBP": {
+        "MAE_mmHg": 16.768452128256385,
+        "RMSE_mmHg": 21.221833156564774,
+        "bias_mmHg": -12.359541728245524,
+        "error_std_mmHg": 17.251316784316195,
+        "within_5_mmHg_pct": 20.0,
+        "within_10_mmHg_pct": 41.41732283464567,
+        "within_15_mmHg_pct": 54.48818897637795
+      }
+    },
+    "v3": {
+      "SBP": {
+        "MAE_mmHg": 23.919797432079385,
+        "RMSE_mmHg": 31.543950327139846,
+        "bias_mmHg": -15.782916601158604,
+        "error_std_mmHg": 27.31154235487147,
+        "within_5_mmHg_pct": 14.173228346456693,
+        "within_10_mmHg_pct": 28.661417322834648,
+        "within_15_mmHg_pct": 41.10236220472441
+      },
+      "DBP": {
+        "MAE_mmHg": 14.680018784594052,
+        "RMSE_mmHg": 18.970144110209215,
+        "bias_mmHg": -10.127654770078378,
+        "error_std_mmHg": 16.040479307683235,
+        "within_5_mmHg_pct": 24.094488188976378,
+        "within_10_mmHg_pct": 45.196850393700785,
+        "within_15_mmHg_pct": 62.519685039370074
+      }
+    }
+  },
+  "note": "Published ten-second targets, latest eight seconds of ECG/PPG; no cuff or hardware validation. Development subset repurposed, AAMI test withheld.",
+  "seconds": 627.8787722999987
+}

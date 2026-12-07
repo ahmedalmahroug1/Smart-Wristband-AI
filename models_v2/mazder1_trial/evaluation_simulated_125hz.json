@@ -1,0 +1,187 @@
+{
+  "software": "mazder1/ECG public 2-class checkpoints",
+  "evaluation": "checkpoint inference on the repository's fixed MIT-BIH patient test split",
+  "dataset_dir": "datasets/mitdb",
+  "test_records": [
+    "217",
+    "222",
+    "119",
+    "220",
+    "223",
+    "230",
+    "103"
+  ],
+  "sampling_rate_hz": 360,
+  "leads": 2,
+  "segment_samples": 2000,
+  "segment_center": "MIT-BIH cardiologist annotation position",
+  "normalization": "global, fit on the loader's training-record windows",
+  "sampling_rate_simulation": "360\u2192125\u2192360 Hz polyphase resampling before the upstream filter; simulation only",
+  "task": "Normal vs Abnormal; AAMI S/V/F/Q collapsed to Abnormal",
+  "test_support": {
+    "normal": 12356,
+    "abnormal": 3267
+  },
+  "original_aami_support": {
+    "N": 12356,
+    "S": 378,
+    "V": 1079,
+    "F": 14,
+    "Q": 1796
+  },
+  "models": {
+    "fusion": {
+      "checkpoint": "mazder1_upstream_sparse\\checkpoints\\2class\\fusion_20260331_180129.pt",
+      "accuracy": 0.9661396658772323,
+      "macro_f1": 0.9489138146353302,
+      "balanced_accuracy": 0.9497730599697991,
+      "abnormal_precision": 0.916869671132765,
+      "abnormal_recall": 0.9216406489133762,
+      "abnormal_f1": 0.9192489696229583,
+      "roc_auc": 0.9868694151854339,
+      "confusion_matrix_normal_abnormal": [
+        [
+          12083,
+          273
+        ],
+        [
+          256,
+          3011
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.9792527757516817,
+          "recall": 0.977905471026222,
+          "f1-score": 0.978578659647702,
+          "support": 12356.0
+        },
+        "Abnormal": {
+          "precision": 0.916869671132765,
+          "recall": 0.9216406489133762,
+          "f1-score": 0.9192489696229583,
+          "support": 3267.0
+        },
+        "accuracy": 0.9661396658772323,
+        "macro avg": {
+          "precision": 0.9480612234422233,
+          "recall": 0.9497730599697991,
+          "f1-score": 0.9489138146353302,
+          "support": 15623.0
+        },
+        "weighted avg": {
+          "precision": 0.9662075473838906,
+          "recall": 0.9661396658772323,
+          "f1-score": 0.9661719453603796,
+          "support": 15623.0
+        }
+      },
+      "recall_by_original_aami_class": {
+        "N": {
+          "support": 12356,
+          "abnormal_recall": null,
+          "normal_recall": 0.977905471026222
+        },
+        "S": {
+          "support": 378,
+          "abnormal_recall": 0.7777777777777778,
+          "normal_recall": null
+        },
+        "V": {
+          "support": 1079,
+          "abnormal_recall": 0.9527340129749768,
+          "normal_recall": null
+        },
+        "F": {
+          "support": 14,
+          "abnormal_recall": 0.5714285714285714,
+          "normal_recall": null
+        },
+        "Q": {
+          "support": 1796,
+          "abnormal_recall": 0.9359688195991092,
+          "normal_recall": null
+        }
+      }
+    },
+    "tcn": {
+      "checkpoint": "mazder1_upstream_sparse\\checkpoints\\2class\\tcn_20260330_193043.pt",
+      "accuracy": 0.966651731421622,
+      "macro_f1": 0.9473718635296993,
+      "balanced_accuracy": 0.9289318551178818,
+      "abnormal_precision": 0.973448275862069,
+      "abnormal_recall": 0.8640955004591369,
+      "abnormal_f1": 0.9155180801037782,
+      "roc_auc": 0.9861354750403869,
+      "confusion_matrix_normal_abnormal": [
+        [
+          12279,
+          77
+        ],
+        [
+          444,
+          2823
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.9651025701485498,
+          "recall": 0.9937682097766267,
+          "f1-score": 0.9792256469556202,
+          "support": 12356.0
+        },
+        "Abnormal": {
+          "precision": 0.973448275862069,
+          "recall": 0.8640955004591369,
+          "f1-score": 0.9155180801037782,
+          "support": 3267.0
+        },
+        "accuracy": 0.966651731421622,
+        "macro avg": {
+          "precision": 0.9692754230053093,
+          "recall": 0.9289318551178818,
+          "f1-score": 0.9473718635296993,
+          "support": 15623.0
+        },
+        "weighted avg": {
+          "precision": 0.966847780451697,
+          "recall": 0.966651731421622,
+          "f1-score": 0.965903453977001,
+          "support": 15623.0
+        }
+      },
+      "recall_by_original_aami_class": {
+        "N": {
+          "support": 12356,
+          "abnormal_recall": null,
+          "normal_recall": 0.9937682097766267
+        },
+        "S": {
+          "support": 378,
+          "abnormal_recall": 0.5264550264550265,
+          "normal_recall": null
+        },
+        "V": {
+          "support": 1079,
+          "abnormal_recall": 0.8776645041705282,
+          "normal_recall": null
+        },
+        "F": {
+          "support": 14,
+          "abnormal_recall": 0.5,
+          "normal_recall": null
+        },
+        "Q": {
+          "support": 1796,
+          "abnormal_recall": 0.9298440979955457,
+          "normal_recall": null
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Uses expert annotation positions to center every test beat window; this is not raw-device end-to-end inference.",
+    "Uses MIT-BIH at 360 Hz, not the wristband's 125 Hz signal.",
+    "The upstream loader takes the first two recorded channels and does not select leads by their names."
+  ]
+}

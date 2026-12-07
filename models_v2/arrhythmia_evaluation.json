@@ -1,0 +1,777 @@
+{
+  "split_unit": "subject_id (records 201 and 202 are kept together)",
+  "split_subjects": {
+    "train": [
+      "subject_100",
+      "subject_101",
+      "subject_102",
+      "subject_103",
+      "subject_105",
+      "subject_107",
+      "subject_108",
+      "subject_109",
+      "subject_111",
+      "subject_115",
+      "subject_118",
+      "subject_119",
+      "subject_122",
+      "subject_123",
+      "subject_124",
+      "subject_200",
+      "subject_208",
+      "subject_209",
+      "subject_210",
+      "subject_212",
+      "subject_214",
+      "subject_217",
+      "subject_220",
+      "subject_221",
+      "subject_228",
+      "subject_230",
+      "subject_232",
+      "subject_233",
+      "subject_234"
+    ],
+    "validation": [
+      "subject_106",
+      "subject_112",
+      "subject_114",
+      "subject_116",
+      "subject_117",
+      "subject_213",
+      "subject_215",
+      "subject_223"
+    ],
+    "test": [
+      "subject_104",
+      "subject_113",
+      "subject_121",
+      "subject_201_202",
+      "subject_203",
+      "subject_205",
+      "subject_207",
+      "subject_219",
+      "subject_222",
+      "subject_231"
+    ]
+  },
+  "split_records": {
+    "train": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "105",
+      "107",
+      "108",
+      "109",
+      "111",
+      "115",
+      "118",
+      "119",
+      "122",
+      "123",
+      "124",
+      "200",
+      "208",
+      "209",
+      "210",
+      "212",
+      "214",
+      "217",
+      "220",
+      "221",
+      "228",
+      "230",
+      "232",
+      "233",
+      "234"
+    ],
+    "validation": [
+      "106",
+      "112",
+      "114",
+      "116",
+      "117",
+      "213",
+      "215",
+      "223"
+    ],
+    "test": [
+      "104",
+      "113",
+      "121",
+      "201",
+      "202",
+      "203",
+      "205",
+      "207",
+      "219",
+      "222",
+      "231"
+    ]
+  },
+  "sample_rate_hz": 125,
+  "channels": "two aligned ECG leads",
+  "records": 48,
+  "subjects": 47,
+  "skipped_records": [],
+  "lead_layouts_by_record": {
+    "100": [
+      "MLII",
+      "V5"
+    ],
+    "101": [
+      "MLII",
+      "V1"
+    ],
+    "102": [
+      "V5",
+      "V2"
+    ],
+    "103": [
+      "MLII",
+      "V2"
+    ],
+    "104": [
+      "V5",
+      "V2"
+    ],
+    "105": [
+      "MLII",
+      "V1"
+    ],
+    "106": [
+      "MLII",
+      "V1"
+    ],
+    "107": [
+      "MLII",
+      "V1"
+    ],
+    "108": [
+      "MLII",
+      "V1"
+    ],
+    "109": [
+      "MLII",
+      "V1"
+    ],
+    "111": [
+      "MLII",
+      "V1"
+    ],
+    "112": [
+      "MLII",
+      "V1"
+    ],
+    "113": [
+      "MLII",
+      "V1"
+    ],
+    "114": [
+      "MLII",
+      "V5"
+    ],
+    "115": [
+      "MLII",
+      "V1"
+    ],
+    "116": [
+      "MLII",
+      "V1"
+    ],
+    "117": [
+      "MLII",
+      "V2"
+    ],
+    "118": [
+      "MLII",
+      "V1"
+    ],
+    "119": [
+      "MLII",
+      "V1"
+    ],
+    "121": [
+      "MLII",
+      "V1"
+    ],
+    "122": [
+      "MLII",
+      "V1"
+    ],
+    "123": [
+      "MLII",
+      "V5"
+    ],
+    "124": [
+      "MLII",
+      "V4"
+    ],
+    "200": [
+      "MLII",
+      "V1"
+    ],
+    "201": [
+      "MLII",
+      "V1"
+    ],
+    "202": [
+      "MLII",
+      "V1"
+    ],
+    "203": [
+      "MLII",
+      "V1"
+    ],
+    "205": [
+      "MLII",
+      "V1"
+    ],
+    "207": [
+      "MLII",
+      "V1"
+    ],
+    "208": [
+      "MLII",
+      "V1"
+    ],
+    "209": [
+      "MLII",
+      "V1"
+    ],
+    "210": [
+      "MLII",
+      "V1"
+    ],
+    "212": [
+      "MLII",
+      "V1"
+    ],
+    "213": [
+      "MLII",
+      "V1"
+    ],
+    "214": [
+      "MLII",
+      "V1"
+    ],
+    "215": [
+      "MLII",
+      "V1"
+    ],
+    "217": [
+      "MLII",
+      "V1"
+    ],
+    "219": [
+      "MLII",
+      "V1"
+    ],
+    "220": [
+      "MLII",
+      "V1"
+    ],
+    "221": [
+      "MLII",
+      "V1"
+    ],
+    "222": [
+      "MLII",
+      "V1"
+    ],
+    "223": [
+      "MLII",
+      "V1"
+    ],
+    "228": [
+      "MLII",
+      "V1"
+    ],
+    "230": [
+      "MLII",
+      "V1"
+    ],
+    "231": [
+      "MLII",
+      "V1"
+    ],
+    "232": [
+      "MLII",
+      "V1"
+    ],
+    "233": [
+      "MLII",
+      "V1"
+    ],
+    "234": [
+      "MLII",
+      "V1"
+    ]
+  },
+  "counts": {
+    "train_beats": 52937,
+    "validation_beats": 15949,
+    "test_beats": 18687,
+    "test_windows": 2459
+  },
+  "decision_threshold": 0.9999661414427806,
+  "screening_threshold": 0.08460966467009777,
+  "accuracy_threshold": 0.9996435308471724,
+  "beat_decision_threshold": 0.6949055576510687,
+  "beat_screening_threshold": 0.6949055576510687,
+  "beat_accuracy_threshold": 0.8232727974039905,
+  "annotated_window_decision_threshold": 0.7994704567560631,
+  "annotated_window_screening_threshold": 0.7994704567560631,
+  "annotated_window_accuracy_threshold": 0.882461157178101,
+  "model_family": "lightgbm.LGBMClassifier",
+  "model_selection_metric": "validation PR-AUC average precision on annotated beats; no test set used for model selection",
+  "model_selection": [
+    {
+      "name": "compact",
+      "parameters": {
+        "num_leaves": 15,
+        "max_depth": -1,
+        "min_child_samples": 30,
+        "reg_lambda": 1.0,
+        "n_estimators": 1200,
+        "learning_rate": 0.025,
+        "early_stopping_rounds": 60
+      },
+      "best_iteration": 121,
+      "validation_PR_AUC_average_precision": 0.8111300526647388,
+      "validation_ROC_AUC": 0.9293139991044356
+    },
+    {
+      "name": "balanced",
+      "parameters": {
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 50,
+        "reg_lambda": 2.0,
+        "n_estimators": 1200,
+        "learning_rate": 0.025,
+        "early_stopping_rounds": 60
+      },
+      "best_iteration": 113,
+      "validation_PR_AUC_average_precision": 0.825406844341785,
+      "validation_ROC_AUC": 0.9358856508187718
+    },
+    {
+      "name": "deep",
+      "parameters": {
+        "num_leaves": 63,
+        "max_depth": 9,
+        "min_child_samples": 80,
+        "reg_lambda": 4.0,
+        "n_estimators": 1200,
+        "learning_rate": 0.025,
+        "early_stopping_rounds": 60
+      },
+      "best_iteration": 3,
+      "validation_PR_AUC_average_precision": 0.8028581553865078,
+      "validation_ROC_AUC": 0.9273465079790439
+    },
+    {
+      "name": "original_notebook_two_lead_retrain",
+      "parameters": {
+        "num_leaves": 63,
+        "max_depth": 8,
+        "subsample_freq": 0,
+        "n_estimators": 700,
+        "learning_rate": 0.03,
+        "early_stopping_rounds": 50
+      },
+      "best_iteration": 400,
+      "validation_PR_AUC_average_precision": 0.8901207544579707,
+      "validation_ROC_AUC": 0.9629170080294802
+    }
+  ],
+  "window_model_candidate_family": "lightgbm.LGBMClassifier",
+  "window_model_candidate_selection_metric": "validation PR-AUC average precision on automatic-QRS validation windows",
+  "window_model_training_features": "Aggregated beat features from expert-marked training beats; validation and test features come from automatic dual-lead XQRS detections.",
+  "primary_window_model_selection": [
+    {
+      "name": "compact",
+      "parameters": {
+        "num_leaves": 7,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "reg_lambda": 1.0
+      },
+      "best_iteration": 12,
+      "validation_PR_AUC_average_precision": 0.4436849403018376,
+      "validation_ROC_AUC": 0.6481393424441378
+    },
+    {
+      "name": "balanced",
+      "parameters": {
+        "num_leaves": 15,
+        "max_depth": -1,
+        "min_child_samples": 30,
+        "reg_lambda": 2.0
+      },
+      "best_iteration": 2,
+      "validation_PR_AUC_average_precision": 0.4888203552582791,
+      "validation_ROC_AUC": 0.6902198095577111
+    },
+    {
+      "name": "regularized",
+      "parameters": {
+        "num_leaves": 31,
+        "max_depth": 8,
+        "min_child_samples": 50,
+        "reg_lambda": 4.0
+      },
+      "best_iteration": 2,
+      "validation_PR_AUC_average_precision": 0.48734536410574303,
+      "validation_ROC_AUC": 0.6911535585399513
+    }
+  ],
+  "beat_aggregation_validation_PR_AUC": 0.55004397334206,
+  "window_model_validation_PR_AUC": 0.4888203552582791,
+  "primary_window_strategy": "max_beat_probability",
+  "architecture": "Dual-lead LightGBM beat classifier with automatic QRS detection. A secondary window LightGBM is retained only when its validation PR-AUC beats max-beat-probability aggregation.",
+  "threshold_tuning": "High-specificity threshold maximizes F2 subject to validation specificity >= 80%. A second high-sensitivity screening threshold maximizes F2 without a specificity constraint. An accuracy-oriented threshold separately maximizes validation window accuracy. All thresholds use validation windows after automatic dual-lead QRS detection; each window is positive if it contains any annotated abnormal beat.",
+  "minimum_validation_specificity": 0.8,
+  "validation_end_to_end_metrics": {
+    "qrs_detection": {
+      "reference_beats": 19549,
+      "detected_beats": 23746,
+      "matched_beats_within_100ms": 19305,
+      "sensitivity": 0.9875185431479871,
+      "positive_predictivity": 0.812979028046829
+    },
+    "beat_metrics_including_missed_qrs": {
+      "accuracy": 0.780645981688708,
+      "precision_abnormal": 0.23537323470073973,
+      "recall_abnormal": 0.6906758756783424,
+      "f1_abnormal": 0.3510971786833856,
+      "f2_abnormal": 0.49800796812749004,
+      "specificity_normal": 0.7891027127289589,
+      "balanced_accuracy": 0.7398892942036507,
+      "TN": 17017,
+      "FP": 4548,
+      "FN": 627,
+      "TP": 1400,
+      "ROC_AUC": 0.725334188318585,
+      "PR_AUC_average_precision": 0.22752964695321423
+    },
+    "window_metrics_including_missed_qrs": {
+      "accuracy": 0.5972222222222222,
+      "precision_abnormal": 0.41534391534391535,
+      "recall_abnormal": 0.23751891074130105,
+      "f1_abnormal": 0.30221366698748797,
+      "f2_abnormal": 0.25976174718729317,
+      "specificity_normal": 0.8059701492537313,
+      "balanced_accuracy": 0.5217445299975162,
+      "TN": 918,
+      "FP": 221,
+      "FN": 504,
+      "TP": 157,
+      "ROC_AUC": 0.7176810616314176,
+      "PR_AUC_average_precision": 0.55004397334206
+    },
+    "note": "End-to-end score runs WFDB XQRS on both leads, merges peaks within 80 ms, matches annotations within 100 ms, and assigns missed annotated beats zero abnormal probability.",
+    "beat_model_max_score_metrics": {
+      "accuracy": 0.6183333333333333,
+      "precision_abnormal": 0.4896496815286624,
+      "recall_abnormal": 0.9304084720121029,
+      "f1_abnormal": 0.6416275430359938,
+      "f2_abnormal": 0.7884615384615384,
+      "specificity_normal": 0.437225636523266,
+      "balanced_accuracy": 0.6838170542676845,
+      "TN": 498,
+      "FP": 641,
+      "FN": 46,
+      "TP": 615,
+      "ROC_AUC": 0.7176810616314176,
+      "PR_AUC_average_precision": 0.55004397334206
+    },
+    "window_model_candidate_metrics": {
+      "accuracy": 0.5833333333333334,
+      "precision_abnormal": 0.46558391337973704,
+      "recall_abnormal": 0.9107413010590015,
+      "f1_abnormal": 0.6161719549641761,
+      "f2_abnormal": 0.7645415290830582,
+      "specificity_normal": 0.3933274802458297,
+      "balanced_accuracy": 0.6520343906524156,
+      "TN": 448,
+      "FP": 691,
+      "FN": 59,
+      "TP": 602,
+      "ROC_AUC": 0.6902198095577111,
+      "PR_AUC_average_precision": 0.4888203552582791
+    },
+    "primary_window_strategy": "max_beat_probability",
+    "high_sensitivity_operating_point": {
+      "decision_threshold": 0.08460966467009777,
+      "window_metrics_including_missed_qrs": {
+        "accuracy": 0.6105555555555555,
+        "precision_abnormal": 0.4845679012345679,
+        "recall_abnormal": 0.9500756429652042,
+        "f1_abnormal": 0.6417986714358712,
+        "f2_abnormal": 0.7969543147208121,
+        "specificity_normal": 0.4135206321334504,
+        "balanced_accuracy": 0.6817981375493273,
+        "TN": 471,
+        "FP": 668,
+        "FN": 33,
+        "TP": 628,
+        "ROC_AUC": 0.7176810616314176,
+        "PR_AUC_average_precision": 0.55004397334206
+      },
+      "beat_metrics_including_missed_qrs": {
+        "accuracy": 0.780645981688708,
+        "precision_abnormal": 0.23537323470073973,
+        "recall_abnormal": 0.6906758756783424,
+        "f1_abnormal": 0.3510971786833856,
+        "f2_abnormal": 0.49800796812749004,
+        "specificity_normal": 0.7891027127289589,
+        "balanced_accuracy": 0.7398892942036507,
+        "TN": 17017,
+        "FP": 4548,
+        "FN": 627,
+        "TP": 1400,
+        "ROC_AUC": 0.725334188318585,
+        "PR_AUC_average_precision": 0.22752964695321423
+      }
+    },
+    "accuracy_oriented_operating_point": {
+      "decision_threshold": 0.9996435308471724,
+      "window_metrics_including_missed_qrs": {
+        "accuracy": 0.6916666666666667,
+        "precision_abnormal": 0.5613425925925926,
+        "recall_abnormal": 0.7337367624810892,
+        "f1_abnormal": 0.6360655737704918,
+        "f2_abnormal": 0.6912770809578107,
+        "specificity_normal": 0.6672519754170325,
+        "balanced_accuracy": 0.7004943689490608,
+        "TN": 760,
+        "FP": 379,
+        "FN": 176,
+        "TP": 485,
+        "ROC_AUC": 0.7176810616314176,
+        "PR_AUC_average_precision": 0.55004397334206
+      }
+    },
+    "decision_threshold": 0.9999661414427806
+  },
+  "test_end_to_end_metrics": {
+    "qrs_detection": {
+      "reference_beats": 23608,
+      "detected_beats": 28022,
+      "matched_beats_within_100ms": 23252,
+      "sensitivity": 0.9849203659776347,
+      "positive_predictivity": 0.8297766040967811
+    },
+    "beat_metrics_including_missed_qrs": {
+      "accuracy": 0.6971580497970036,
+      "precision_abnormal": 0.2320141891142889,
+      "recall_abnormal": 0.5823594880356149,
+      "f1_abnormal": 0.3318271898533492,
+      "f2_abnormal": 0.4472795657562935,
+      "specificity_normal": 0.7141796278724369,
+      "balanced_accuracy": 0.6482695579540259,
+      "TN": 17311,
+      "FP": 6928,
+      "FN": 1501,
+      "TP": 2093,
+      "ROC_AUC": 0.6488689555362968,
+      "PR_AUC_average_precision": 0.24127585345100133
+    },
+    "window_metrics_including_missed_qrs": {
+      "accuracy": 0.7372915819438797,
+      "precision_abnormal": 0.950920245398773,
+      "recall_abnormal": 0.19546027742749053,
+      "f1_abnormal": 0.32426778242677823,
+      "f2_abnormal": 0.23238380809595202,
+      "specificity_normal": 0.9951980792316927,
+      "balanced_accuracy": 0.5953291783295916,
+      "TN": 1658,
+      "FP": 8,
+      "FN": 638,
+      "TP": 155,
+      "ROC_AUC": 0.8174891646444202,
+      "PR_AUC_average_precision": 0.6694198617232735
+    },
+    "note": "End-to-end score runs WFDB XQRS on both leads, merges peaks within 80 ms, matches annotations within 100 ms, and assigns missed annotated beats zero abnormal probability.",
+    "beat_model_max_score_metrics": {
+      "accuracy": 0.5912972753151687,
+      "precision_abnormal": 0.439150401836969,
+      "recall_abnormal": 0.9646910466582598,
+      "f1_abnormal": 0.6035502958579881,
+      "f2_abnormal": 0.7783882783882784,
+      "specificity_normal": 0.4135654261704682,
+      "balanced_accuracy": 0.689128236414364,
+      "TN": 689,
+      "FP": 977,
+      "FN": 28,
+      "TP": 765,
+      "ROC_AUC": 0.8174891646444202,
+      "PR_AUC_average_precision": 0.6694198617232735
+    },
+    "window_model_candidate_metrics": {
+      "accuracy": 0.6754778365189101,
+      "precision_abnormal": 0.49836494440810986,
+      "recall_abnormal": 0.9609079445145019,
+      "f1_abnormal": 0.6563307493540051,
+      "f2_abnormal": 0.8104658583280153,
+      "specificity_normal": 0.5396158463385354,
+      "balanced_accuracy": 0.7502618954265187,
+      "TN": 899,
+      "FP": 767,
+      "FN": 31,
+      "TP": 762,
+      "ROC_AUC": 0.7594778138241425,
+      "PR_AUC_average_precision": 0.5051568496735654
+    },
+    "primary_window_strategy": "max_beat_probability",
+    "high_sensitivity_operating_point": {
+      "decision_threshold": 0.08460966467009777,
+      "window_metrics_including_missed_qrs": {
+        "accuracy": 0.5225701504676697,
+        "precision_abnormal": 0.40165203923593185,
+        "recall_abnormal": 0.9810844892812106,
+        "f1_abnormal": 0.5699633699633699,
+        "f2_abnormal": 0.7614014484243492,
+        "specificity_normal": 0.3043217286914766,
+        "balanced_accuracy": 0.6427031089863436,
+        "TN": 507,
+        "FP": 1159,
+        "FN": 15,
+        "TP": 778,
+        "ROC_AUC": 0.8174891646444202,
+        "PR_AUC_average_precision": 0.6694198617232735
+      },
+      "beat_metrics_including_missed_qrs": {
+        "accuracy": 0.6971580497970036,
+        "precision_abnormal": 0.2320141891142889,
+        "recall_abnormal": 0.5823594880356149,
+        "f1_abnormal": 0.3318271898533492,
+        "f2_abnormal": 0.4472795657562935,
+        "specificity_normal": 0.7141796278724369,
+        "balanced_accuracy": 0.6482695579540259,
+        "TN": 17311,
+        "FP": 6928,
+        "FN": 1501,
+        "TP": 2093,
+        "ROC_AUC": 0.6488689555362968,
+        "PR_AUC_average_precision": 0.24127585345100133
+      }
+    },
+    "accuracy_oriented_operating_point": {
+      "decision_threshold": 0.9996435308471724,
+      "window_metrics_including_missed_qrs": {
+        "accuracy": 0.7421716144774299,
+        "precision_abnormal": 0.6015325670498084,
+        "recall_abnormal": 0.5939470365699874,
+        "f1_abnormal": 0.5977157360406091,
+        "f2_abnormal": 0.595448798988622,
+        "specificity_normal": 0.8127250900360145,
+        "balanced_accuracy": 0.7033360633030009,
+        "TN": 1354,
+        "FP": 312,
+        "FN": 322,
+        "TP": 471,
+        "ROC_AUC": 0.8174891646444202,
+        "PR_AUC_average_precision": 0.6694198617232735
+      }
+    }
+  },
+  "test_window_metrics": {
+    "accuracy": 0.7844652297681984,
+    "precision_abnormal": 0.6027906976744186,
+    "recall_abnormal": 0.8628495339547271,
+    "f1_abnormal": 0.7097480832420592,
+    "f2_abnormal": 0.7943123314537877,
+    "specificity_normal": 0.75,
+    "balanced_accuracy": 0.8064247669773635,
+    "TN": 1281,
+    "FP": 427,
+    "FN": 103,
+    "TP": 648,
+    "ROC_AUC": 0.9089769456493606,
+    "PR_AUC_average_precision": 0.8245274262554366
+  },
+  "test_window_screening_metrics": {
+    "accuracy": 0.7844652297681984,
+    "precision_abnormal": 0.6027906976744186,
+    "recall_abnormal": 0.8628495339547271,
+    "f1_abnormal": 0.7097480832420592,
+    "f2_abnormal": 0.7943123314537877,
+    "specificity_normal": 0.75,
+    "balanced_accuracy": 0.8064247669773635,
+    "TN": 1281,
+    "FP": 427,
+    "FN": 103,
+    "TP": 648,
+    "ROC_AUC": 0.9089769456493606,
+    "PR_AUC_average_precision": 0.8245274262554366
+  },
+  "test_window_accuracy_oriented_metrics": {
+    "accuracy": 0.7991053273688491,
+    "precision_abnormal": 0.6263520157325467,
+    "recall_abnormal": 0.848202396804261,
+    "f1_abnormal": 0.7205882352941176,
+    "f2_abnormal": 0.7920915195225069,
+    "specificity_normal": 0.7775175644028103,
+    "balanced_accuracy": 0.8128599806035357,
+    "TN": 1328,
+    "FP": 380,
+    "FN": 114,
+    "TP": 637,
+    "ROC_AUC": 0.9089769456493606,
+    "PR_AUC_average_precision": 0.8245274262554366
+  },
+  "test_beat_metrics": {
+    "accuracy": 0.8132391502113769,
+    "precision_abnormal": 0.43497460808125415,
+    "recall_abnormal": 0.6790761806273699,
+    "f1_abnormal": 0.5302826379542396,
+    "f2_abnormal": 0.610549804748032,
+    "specificity_normal": 0.8378943367540859,
+    "balanced_accuracy": 0.7584852586907278,
+    "TN": 13227,
+    "FP": 2559,
+    "FN": 931,
+    "TP": 1970,
+    "ROC_AUC": 0.8611237434432519,
+    "PR_AUC_average_precision": 0.5557920636210566
+  },
+  "test_beat_screening_metrics": {
+    "accuracy": 0.8132391502113769,
+    "precision_abnormal": 0.43497460808125415,
+    "recall_abnormal": 0.6790761806273699,
+    "f1_abnormal": 0.5302826379542396,
+    "f2_abnormal": 0.610549804748032,
+    "specificity_normal": 0.8378943367540859,
+    "balanced_accuracy": 0.7584852586907278,
+    "TN": 13227,
+    "FP": 2559,
+    "FN": 931,
+    "TP": 1970,
+    "ROC_AUC": 0.8611237434432519,
+    "PR_AUC_average_precision": 0.5557920636210566
+  },
+  "test_beat_accuracy_oriented_metrics": {
+    "accuracy": 0.826082303205437,
+    "precision_abnormal": 0.4557443570885113,
+    "recall_abnormal": 0.6194415718717684,
+    "f1_abnormal": 0.5251315020455873,
+    "f2_abnormal": 0.5779250016080273,
+    "specificity_normal": 0.8640567591536805,
+    "balanced_accuracy": 0.7417491655127244,
+    "TN": 13640,
+    "FP": 2146,
+    "FN": 1104,
+    "TP": 1797,
+    "ROC_AUC": 0.8611237434432519,
+    "PR_AUC_average_precision": 0.5557920636210566
+  },
+  "interpretation_limit": "MIT-BIH is a research dataset with lead configurations that vary by record. The device electrode geometry must match training leads, and a separate device dataset is needed for validation.",
+  "training_architecture_source": "Original single-lead LightGBM recipe from gpt-offecial1.ipynb retrained with dual-lead ECG features.",
+  "expert_annotation_usage": "MIT-BIH atr reference annotations provide beat positions and binary training/evaluation labels; annotation symbols and labels are excluded from model input features. End-to-end inference and evaluation detect QRS automatically, using annotations only as reference for matching.",
+  "selected_model_configuration": "original_notebook_two_lead_retrain"
+}

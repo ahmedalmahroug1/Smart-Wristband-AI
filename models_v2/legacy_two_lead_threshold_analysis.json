@@ -1,0 +1,62 @@
+{
+  "protocol": "Same record split, annotations, per-record expert template, and two-lead model; only decision threshold is selected from validation.",
+  "validation": {
+    "beats": 4669,
+    "fixed_0.45": {
+      "threshold": 0.45,
+      "accuracy": 0.8132362390233455,
+      "precision_abnormal": 0.29521492295214924,
+      "sensitivity_abnormal": 0.9918256130790191,
+      "specificity_normal": 0.798000929800093,
+      "counts": {
+        "TN": 3433,
+        "FP": 869,
+        "FN": 3,
+        "TP": 364
+      }
+    },
+    "chosen_accuracy_threshold": 0.8025458372946435,
+    "at_chosen_threshold": {
+      "threshold": 0.8025458372946435,
+      "accuracy": 0.9627329192546584,
+      "precision_abnormal": 0.8938775510204081,
+      "sensitivity_abnormal": 0.5967302452316077,
+      "specificity_normal": 0.9939562993956299,
+      "counts": {
+        "TN": 4276,
+        "FP": 26,
+        "FN": 148,
+        "TP": 219
+      }
+    }
+  },
+  "test": {
+    "beats": 4833,
+    "fixed_0.45": {
+      "threshold": 0.45,
+      "accuracy": 0.8638526794951376,
+      "precision_abnormal": 0.689811320754717,
+      "sensitivity_abnormal": 0.7872523686477175,
+      "specificity_normal": 0.8880718954248366,
+      "counts": {
+        "TN": 3261,
+        "FP": 411,
+        "FN": 247,
+        "TP": 914
+      }
+    },
+    "at_validation_accuracy_threshold": {
+      "threshold": 0.8025458372946435,
+      "accuracy": 0.7717773639561349,
+      "precision_abnormal": 0.8536585365853658,
+      "sensitivity_abnormal": 0.06029285099052541,
+      "specificity_normal": 0.9967320261437909,
+      "counts": {
+        "TN": 3660,
+        "FP": 12,
+        "FN": 1091,
+        "TP": 70
+      }
+    }
+  }
+}

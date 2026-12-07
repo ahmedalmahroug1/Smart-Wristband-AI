@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "record": "222",
+      "support": {
+        "normal": 2266,
+        "abnormal": 209
+      },
+      "expert_center": {
+        "accuracy": 0.896969696969697,
+        "macro_f1": 0.7521073574968352,
+        "abnormal_sensitivity": 0.784688995215311,
+        "normal_specificity": 0.9073256840247131
+      },
+      "expert_center_phase_average": {
+        "accuracy": 0.8868686868686869,
+        "macro_f1": 0.7527027837173518,
+        "abnormal_sensitivity": 0.8899521531100478,
+        "normal_specificity": 0.8865842894969108
+      },
+      "cardia_center_matched_only": {
+        "accuracy": 0.8947368421052632,
+        "macro_f1": 0.7588962841044247,
+        "abnormal_sensitivity": 0.8599033816425121,
+        "normal_specificity": 0.897923110914715
+      },
+      "cardia_center_phase_average_matched_only": {
+        "accuracy": 0.8866396761133604,
+        "macro_f1": 0.7532682326784739,
+        "abnormal_sensitivity": 0.9033816425120773,
+        "normal_specificity": 0.8851082633672117
+      },
+      "cardia_matched_beats": 2470,
+      "cardia_median_absolute_offset_ms": 2.7777777777777777
+    },
+    {
+      "record": "119",
+      "support": {
+        "normal": 1538,
+        "abnormal": 443
+      },
+      "expert_center": {
+        "accuracy": 0.9979808177688037,
+        "macro_f1": 0.997097129660565,
+        "abnormal_sensitivity": 0.9977426636568849,
+        "normal_specificity": 0.9980494148244473
+      },
+      "expert_center_phase_average": {
+        "accuracy": 0.7188288743059061,
+        "macro_f1": 0.696439561068382,
+        "abnormal_sensitivity": 1.0,
+        "normal_specificity": 0.6378413524057217
+      },
+      "cardia_center_matched_only": {
+        "accuracy": 0.5073195355880868,
+        "macro_f1": 0.5055352667382743,
+        "abnormal_sensitivity": 1.0,
+        "normal_specificity": 0.36540962288686607
+      },
+      "cardia_center_phase_average_matched_only": {
+        "accuracy": 0.6824835941443715,
+        "macro_f1": 0.6638845167720695,
+        "abnormal_sensitivity": 1.0,
+        "normal_specificity": 0.5910273081924577
+      },
+      "cardia_matched_beats": 1981,
+      "cardia_median_absolute_offset_ms": 13.88888888888889
+    }
+  ],
+  "phase_offsets_samples": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "purpose": "Test-time averaging over the 10 stride phases of Mazder1's 10-sample patch embedding.",
+  "note": "Two-record diagnostic only; it is not a final performance claim and no weights were trained on these records."
+}

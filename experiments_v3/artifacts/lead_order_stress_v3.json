@@ -1,0 +1,50 @@
+{
+  "normal": {
+    "strict_end_to_end_accuracy": 0.9795863550899812,
+    "legacy_alert_accuracy": 0.9797654221505954,
+    "abnormal_sensitivity": 0.9533460803059274,
+    "abnormal_precision": 0.9599537928378898,
+    "normal_recall": 0.9878391019644528,
+    "macro_f1_strict": 0.9720367549107038,
+    "legacy_macro_f1": 0.9717211083864086,
+    "qrs_sensitivity": 0.9988358556461001,
+    "qrs_precision": 0.9998207242739333,
+    "counts": {
+      "TN": 8448,
+      "TP": 2493,
+      "FP": 102,
+      "FN": 111,
+      "missed_normal": 2,
+      "missed_abnormal": 11,
+      "extra_normal": 0,
+      "extra_abnormal": 2,
+      "matched": 11154,
+      "references": 11167,
+      "detections": 11156
+    }
+  },
+  "swapped": {
+    "strict_end_to_end_accuracy": 0.9795863550899812,
+    "legacy_alert_accuracy": 0.9797654221505954,
+    "abnormal_sensitivity": 0.9533460803059274,
+    "abnormal_precision": 0.9599537928378898,
+    "normal_recall": 0.9878391019644528,
+    "macro_f1_strict": 0.9720367549107038,
+    "legacy_macro_f1": 0.9717211083864086,
+    "qrs_sensitivity": 0.9988358556461001,
+    "qrs_precision": 0.9998207242739333,
+    "counts": {
+      "TN": 8448,
+      "TP": 2493,
+      "FP": 102,
+      "FN": 111,
+      "missed_normal": 2,
+      "missed_abnormal": 11,
+      "extra_normal": 0,
+      "extra_abnormal": 2,
+      "matched": 11154,
+      "references": 11167,
+      "detections": 11156
+    }
+  }
+}

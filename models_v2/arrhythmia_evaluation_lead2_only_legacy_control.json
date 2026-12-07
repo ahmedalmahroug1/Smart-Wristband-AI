@@ -1,0 +1,160 @@
+{
+  "protocol": "Exact legacy notebook method, evaluated with the requested number of ECG leads.",
+  "dataset": "PhysioNet MIT-BIH Arrhythmia Database",
+  "records": 48,
+  "channels": 1,
+  "selected_lead_indices_zero_based": [
+    1
+  ],
+  "sampling_rate_hz": 360,
+  "labels": {
+    "normal_symbols": [
+      "L",
+      "N",
+      "R",
+      "e",
+      "j"
+    ],
+    "abnormal_symbols": [
+      "/",
+      "A",
+      "E",
+      "F",
+      "J",
+      "Q",
+      "S",
+      "V",
+      "a",
+      "f"
+    ],
+    "source": "MIT-BIH atr expert reference annotations"
+  },
+  "split_unit": "record_id, matching the original notebook (not subject-separated)",
+  "split_records": {
+    "train": [
+      "108",
+      "103",
+      "106",
+      "221",
+      "213",
+      "114",
+      "118",
+      "232",
+      "116",
+      "109",
+      "117",
+      "208",
+      "212",
+      "233",
+      "100",
+      "210",
+      "209",
+      "105",
+      "112",
+      "214",
+      "101",
+      "231",
+      "123",
+      "102",
+      "217",
+      "215",
+      "200",
+      "223",
+      "111",
+      "124",
+      "119",
+      "234",
+      "122",
+      "107",
+      "228",
+      "115",
+      "207",
+      "220"
+    ],
+    "validation": [
+      "203",
+      "202",
+      "201",
+      "230",
+      "113"
+    ],
+    "test": [
+      "104",
+      "222",
+      "219",
+      "205",
+      "121"
+    ]
+  },
+  "counts": {
+    "train": 37018,
+    "validation": 4669,
+    "test": 4833
+  },
+  "feature_count": 56,
+  "feature_recipe": "Original RR dynamics, QRS/ST morphology, 40-point beat waveform, and per-record normal-template similarity for each selected lead.",
+  "template_recipe": "Median waveform of the first up-to-300 expert-annotated normal beats in each record, as in the original notebook.",
+  "classifier": {
+    "family": "lightgbm.LGBMClassifier",
+    "parameters": {
+      "n_estimators": 700,
+      "learning_rate": 0.03,
+      "num_leaves": 63,
+      "max_depth": 8,
+      "class_weight": "balanced",
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "early_stopping_rounds": 50,
+      "best_iteration": 9
+    }
+  },
+  "validation": {
+    "roc_auc": 0.9544375786181448,
+    "pr_auc_average_precision": 0.6152971899129198
+  },
+  "test": {
+    "threshold": 0.45,
+    "accuracy": 0.702462238775088,
+    "precision_abnormal": 0.30896551724137933,
+    "sensitivity_abnormal": 0.1929371231696813,
+    "specificity_normal": 0.863562091503268,
+    "f1_abnormal": 0.23753976670201485,
+    "roc_auc": 0.7603660590468363,
+    "pr_auc_average_precision": 0.4469663143685222,
+    "confusion_matrix": {
+      "TN": 3171,
+      "FP": 501,
+      "FN": 937,
+      "TP": 224
+    },
+    "classification_report": {
+      "normal": {
+        "precision": 0.7719084712755598,
+        "recall": 0.863562091503268,
+        "f1-score": 0.8151670951156812,
+        "support": 3672.0
+      },
+      "abnormal": {
+        "precision": 0.30896551724137933,
+        "recall": 0.1929371231696813,
+        "f1-score": 0.23753976670201485,
+        "support": 1161.0
+      },
+      "accuracy": 0.702462238775088,
+      "macro avg": {
+        "precision": 0.5404369942584696,
+        "recall": 0.5282496073364746,
+        "f1-score": 0.526353430908848,
+        "support": 4833.0
+      },
+      "weighted avg": {
+        "precision": 0.6606987113679075,
+        "recall": 0.702462238775088,
+        "f1-score": 0.676407457563795,
+        "support": 4833.0
+      }
+    }
+  },
+  "evaluation_note": "Test beats are segmented at expert annotation positions and scored at the notebook's fixed 0.45 threshold; automatic QRS detection is not part of this legacy protocol.",
+  "comparability_note": "This report intentionally reproduces the old protocol. The per-record template uses expert labels from each record, including held-out records, and the split is by record rather than subject."
+}
