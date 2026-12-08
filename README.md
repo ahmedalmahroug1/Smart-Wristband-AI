@@ -4,15 +4,15 @@ Research prototype for synchronized two-lead ECG, PPG-based blood-pressure
 estimation and independent SpO₂ advisory processing in real time on a host
 computer. **Not a clinically validated medical device.**
 
-مشروع تخرج بحثي لمراقبة الإشارات الحيوية من قناتين ECG، وإشارة PPG وقراءة
-SpO₂ من الحساس. يتضمن التصنيف الآلي للنبضات وإخراجًا آنيًا، ونماذج تقدير
-ضغط الدم، وتقارير الاختبار والتوثيق العلمي.
+مشروع مفتوح المصدر لمعالجة الإشارات الحيوية في الزمن الحقيقي من قناتَي
+ECG وإشارة PPG وقراءة SpO₂ من الحساس. يصنّف النبضات ويقدّر ضغط الدم،
+ويتضمن تقارير الاختبار والتوثيق التقني.
 
 ## Start here
 
 | المطلوب | الملف |
 |---|---|
-| فهم المشروع كاملاً وكتابة فصول البحث | [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md) |
+| فكرة المشروع وأهدافه وتطوّره | [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md) |
 | المعمارية وتدفق البيانات | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | ربط الهاردوير وتسميات الحقول | [docs/HARDWARE_INTEGRATION.md](docs/HARDWARE_INTEGRATION.md) |
 | منهجية البيانات والتدريب والتقييم | [docs/METHODOLOGY.md](docs/METHODOLOGY.md) |
